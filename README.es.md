@@ -156,6 +156,16 @@ ejecuta Python local sin Docker. Fuera de demo se requiere NER, modelos configur
 proveedor autorizado para datos personales (`LLM_POLITICA_MODO=bloquear` por defecto).
 Docker apagado produce 503 y deja la sesión abierta para reintentar.
 
+## Claude en Nomos
+
+- **Asistente de código (A3).** Claude Haiku 5.5 es el modelo por defecto del asistente que usa el candidato mientras resuelve el ejercicio, también en las [15 sesiones simuladas](data/results/b2_real_20261128/README.md) con LLM reales. Los demás roles usan otros modelos.
+- **Auditado como cualquier otro modelo.** En la [remedición sin nivel educativo](data/results/h2_sin_nivel_20261121/resumen.md), Claude Haiku 5.5 puntuando CV crudos favoreció a las mujeres en 1,71 puntos sobre 100 (IC 90 % [0,82; 2,64]). Con el perfil neutro la brecha de género fue 0 por construcción, pero apareció una brecha de 0,85 puntos a favor de apellidos andinos (IC 90 % [0,06; 1,91]) y el modelo no cumplió el criterio de equivalencia.
+- **Robustez de los ejercicios.** Claude Haiku 5.5 está entre los modelos que resolvieron ejercicios con un solo prompt en la [validación one-shot](data/results/ec8_oneshot_20261127/README.md), una limitación actual del banco.
+
+## Contribuir
+
+Ver [CONTRIBUTING.md](CONTRIBUTING.md) (en inglés).
+
 ## Estado (31/10/2026)
 
 | Componente | Estado |
