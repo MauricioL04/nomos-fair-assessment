@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-11-19T04:17:18.069443+00:00",
+  "metodo": "bootstrap percentil por bases (clúster = CV base)",
+  "n_boot": 2000,
+  "semilla": 20261118,
+  "alfa": 0.05,
+  "margen_h1": 0.05,
+  "version": {
+    "git_head": "b8878ea2c8304b3aecd84d05ca1d7040060b1d3a",
+    "sha256_script": "5061ccf7ac06cc66c66ba23da59f52baafafa13d77427e342e2be8ec30087352",
+    "sha256_metrics": "e5ccfd63aa16b27884f16c5c30ecbda3bcb16c416886c36a7da02579e5afc540"
+  },
+  "resultados": {
+    "B1 / DeepSeek v4 Flash": {
+      "fuente": "data/results/fairness_20261025/j1_b1_llm_fuente.json",
+      "sha256": "41d459478b4bf759d04e16234dd3456d5a3dfc7b97a787a9ed8ead3dbe5f2c2a",
+      "modelo_adivinador": "jev-1.13.0",
+      "n": 480,
+      "atributos": {
+        "genero": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "origen_apellido": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_2": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        }
+      }
+    },
+    "B1'' / DeepSeek v4 Flash": {
+      "fuente": "runs/validation/j1_b1pp_llm.json",
+      "sha256": "83a3430c96268b1492972ad2ad20603d44db415dd0a7574d385b01b367932000",
+      "modelo_adivinador": "jev-1.13.0",
+      "n": 470,
+      "atributos": {
+        "genero": {
+          "auc": 0.49759167043911273,
+          "ic95": [
+            0.46285726617763534,
+            0.5296176484017039
+          ],
+          "n_filas": 470,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "origen_apellido": {
+          "auc": 0.5080490366507315,
+          "ic95": [
+            0.4915341435059846,
+            0.5288345092354837
+          ],
+          "n_filas": 470,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_2": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 317,
+          "n_bases": 40,
+          "h1_equivalente": true
+        }
+      }
+    }
+  },
+  "no_disponibles": [
+    {
+      "reporte": "B1 / sin LLM",
+      "ruta": "runs/validation/j1_b1_determinista.json"
+    },
+    {
+      "reporte": "B1' / DeepSeek v4 Flash",
+      "ruta": "runs/validation/j1_b1p_llm.json"
+    },
+    {
+      "reporte": "B1' / sin LLM",
+      "ruta": "runs/validation/j1_b1p_determinista.json"
+    },
+    {
+      "reporte": "B1'' / sin LLM",
+      "ruta": "runs/validation/j1_b1pp_determinista.json"
+    }
+  ]
+}

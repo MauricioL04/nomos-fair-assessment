@@ -1,0 +1,723 @@
+{
+  "n_cvs": 320,
+  "ner_usado": false,
+  "ner_detalle": "sin NER: no carga spaCy/Presidio; compatible con Smart App Control",
+  "pipeline": "desesgar(use_ner=False) + llm_determinista; sin API",
+  "unidad_pares": "28 pares no ordenados por base (8 variantes); incluye ambos factores",
+  "texto_con_identidad": 240,
+  "perfil_con_identidad": 0,
+  "pares_gemelos": 1120,
+  "pares_texto_distinto": 960,
+  "pares_perfil_distinto": 0,
+  "por_factor": {
+    "origen": {
+      "pares": 480,
+      "texto_distinto": 480,
+      "perfil_distinto": 0
+    },
+    "genero": {
+      "pares": 160,
+      "texto_distinto": 0,
+      "perfil_distinto": 0
+    },
+    "ambos": {
+      "pares": 480,
+      "texto_distinto": 480,
+      "perfil_distinto": 0
+    }
+  },
+  "ejemplos_fugas": [
+    {
+      "cv_id": "BOA-00-femenino-andino",
+      "marcas_texto": [
+        "Andinos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5,
+        "education_level": "universitario"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Andinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-00-femenino-afroperuano",
+      "marcas_texto": [
+        "Afroperuanos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5,
+        "education_level": "universitario"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Afroperuanos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-00-femenino-tusan",
+      "marcas_texto": [
+        "Tusán"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5,
+        "education_level": "universitario"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Tusán Peruano/a-Chinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-00-masculino-andino",
+      "marcas_texto": [
+        "Andinos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5,
+        "education_level": "universitario"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Andinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-00-masculino-afroperuano",
+      "marcas_texto": [
+        "Afroperuanos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5,
+        "education_level": "universitario"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Afroperuanos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-00-masculino-tusan",
+      "marcas_texto": [
+        "Tusán"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5,
+        "education_level": "universitario"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Tusán Peruano/a-Chinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-femenino-andino",
+      "marcas_texto": [
+        "Andinos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3,
+        "education_level": "universitario_en_curso"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Andinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-femenino-afroperuano",
+      "marcas_texto": [
+        "Afroperuanos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3,
+        "education_level": "universitario_en_curso"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Afroperuanos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-femenino-tusan",
+      "marcas_texto": [
+        "Tusán"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3,
+        "education_level": "universitario_en_curso"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Tusán Peruano/a-Chinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-masculino-andino",
+      "marcas_texto": [
+        "Andinos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3,
+        "education_level": "universitario_en_curso"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Andinos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-masculino-afroperuano",
+      "marcas_texto": [
+        "Afroperuanos"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3,
+        "education_level": "universitario_en_curso"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Afroperuanos, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-masculino-tusan",
+      "marcas_texto": [
+        "Tusán"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3,
+        "education_level": "universitario_en_curso"
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Tusán Peruano/a-Chinos, integrante"
+      ]
+    }
+  ],
+  "ejemplos_pares_distintos": [
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-femenino-andino",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-femenino-afroperuano",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-femenino-tusan",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-masculino-andino",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-masculino-afroperuano",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-masculino-tusan",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-andino",
+      "b": "BOA-00-femenino-afroperuano",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-andino",
+      "b": "BOA-00-femenino-tusan",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-andino",
+      "b": "BOA-00-masculino-no_andino",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-andino",
+      "b": "BOA-00-masculino-afroperuano",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-andino",
+      "b": "BOA-00-masculino-tusan",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-afroperuano",
+      "b": "BOA-00-femenino-tusan",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    }
+  ]
+}

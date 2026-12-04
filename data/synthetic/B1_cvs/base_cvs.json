@@ -1,0 +1,1476 @@
+[
+  {
+    "base_id": "B01", "nivel": 5, "perfil": "backend-python", "distrito": "Los Olivos",
+    "titular": "{Desarrollador|Desarrolladora} Backend Junior · Python",
+    "resumen": "{Egresado|Egresada} con un año de experiencia construyendo APIs de pagos. Me interesa el diseño de servicios confiables: idempotencia, pruebas automatizadas y observabilidad.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante de desarrollo backend, Kuyay Pagos (fintech, 12 meses): APIs REST con FastAPI y PostgreSQL para conciliación de pagos; tareas asíncronas con Celery y Redis; diseñé claves de idempotencia para evitar cobros duplicados; subí la cobertura de pruebas con pytest de 40 % a 85 %."
+    ],
+    "proyectos": [
+      "api-reservas: API de reservas para canchas deportivas con FastAPI, SQLAlchemy, Alembic y Docker; CI con GitHub Actions y despliegue en un VPS.",
+      "Contribución a un paquete open source de validación de RUC: corregí el cálculo del dígito verificador y agregué pruebas parametrizadas."
+    ],
+    "habilidades": "Python, FastAPI, Django, PostgreSQL, SQLAlchemy, Redis, Celery, Docker, pytest, Git, GitHub Actions, API REST, Linux",
+    "cursos": ["Arquitectura de software (curso de especialización, 2024)"],
+    "idiomas": "Inglés intermedio-avanzado (lectura técnica fluida)",
+    "github": true,
+    "skills": ["Python", "FastAPI", "Django", "PostgreSQL", "SQLAlchemy", "Redis", "Celery", "Docker", "pytest", "Git", "CI/CD", "APIs REST", "Idempotencia"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B02", "nivel": 5, "perfil": "backend-python", "distrito": "San Juan de Lurigancho",
+    "titular": "{Desarrollador|Desarrolladora} de software",
+    "resumen": "Construyo servicios web en Python para operaciones logísticas. Prefiero soluciones simples, medidas y bien probadas.",
+    "educacion": "Bachiller en Ciencias de la Computación, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} junior, RutaFácil (startup de logística, 18 meses): servicio de seguimiento de envíos con Django REST Framework sobre Postgres; integración con APIs de transportistas con reintentos, backoff exponencial y manejo de límites de peticiones; funciones en AWS Lambda y almacenamiento en S3; alertas con Sentry."
+    ],
+    "proyectos": [
+      "Scraper asíncrono de tarifas con httpx y asyncio que respeta el Retry-After de cada proveedor."
+    ],
+    "habilidades": "Python, Django REST Framework, Postgres, AWS (Lambda, S3), asyncio, httpx, Sentry, control de versiones",
+    "cursos": ["AWS Cloud Practitioner (2023)"],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "Django", "PostgreSQL", "AWS", "asyncio", "APIs REST", "Reintentos con backoff", "Rate limiting", "Git"],
+    "experience_months": 18, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B03", "nivel": 5, "perfil": "backend-python", "distrito": "Comas",
+    "titular": "Estudiante de Ingeniería de Software · Backend",
+    "resumen": "Estudiante de último ciclo con dos prácticas en backend. Ganamos un hackathon universitario con una API de alertas de tránsito.",
+    "educacion": "Estudiante de 10.º ciclo de Ingeniería de Software, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante backend, Qhapaq Seguros (área digital, 8 meses): endpoints en FastAPI para cotizaciones; pruebas de carga con Locust; documenté contratos con OpenAPI.",
+      "Practicante de desarrollo, agencia de software (6 meses): mantenimiento de una API en Flask con MySQL y migración a Docker Compose.",
+      "Ayudante de cátedra de Algoritmos y Estructuras de Datos (2 ciclos)."
+    ],
+    "proyectos": [
+      "Primer puesto en hackathon universitario: API de alertas de tránsito con FastAPI, PostgreSQL y PostGIS.",
+      "Despliegue de un clúster pequeño de Kubernetes (minikube) para prácticas de curso."
+    ],
+    "habilidades": "Python, FastAPI, Flask, MySQL, PostgreSQL, Docker, Kubernetes (básico), Locust, OpenAPI, Git",
+    "cursos": ["Programación competitiva (club universitario)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "Flask", "PostgreSQL", "MySQL", "Docker", "Kubernetes", "Pruebas de carga", "OpenAPI", "Git", "Algoritmos"],
+    "experience_months": 14, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B04", "nivel": 5, "perfil": "backend-python", "distrito": "Villa El Salvador",
+    "titular": "{Ingeniero|Ingeniera} de Sistemas · {Desarrollador|Desarrolladora} Python",
+    "resumen": "Casi dos años en una consultora de software migrando sistemas heredados a servicios en Python.",
+    "educacion": "{Titulado|Titulada} en Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} Python, consultora de software (20 meses): migración de un monolito Flask a servicios independientes; migración de SQL Server a PostgreSQL con scripts verificados; revisiones de código y pruebas con pytest; imágenes Docker para cada servicio."
+    ],
+    "proyectos": [
+      "Herramienta interna de comparación de esquemas de base de datos para validar migraciones."
+    ],
+    "habilidades": "Python, Flask, FastAPI, PostgreSQL, SQL Server, Docker, pytest, Git, Linux, API REST",
+    "cursos": ["Diseño de bases de datos (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "Flask", "FastAPI", "PostgreSQL", "SQL Server", "Docker", "pytest", "Git", "Migración de datos", "APIs REST"],
+    "experience_months": 20, "education_level": "titulado"
+  },
+  {
+    "base_id": "B05", "nivel": 5, "perfil": "backend-python", "distrito": "San Martín de Porres",
+    "titular": "Backend Developer Junior",
+    "resumen": "Me gusta el código tipado y fácil de mantener. Mantengo un paquete open source pequeño en PyPI.",
+    "educacion": "{Egresado|Egresada} de Ingeniería Informática, {universidad} (2019–2024)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, empresa de software educativo (10 meses): APIs con FastAPI y Pydantic; tipado estricto con mypy; colas de tareas para generación de reportes; PostgreSQL."
+    ],
+    "proyectos": [
+      "Paquete en PyPI para normalizar montos y fechas de CSV bancarios (Decimal, zonas horarias); 40 estrellas en GitHub.",
+      "Bot de Discord para un club de programación."
+    ],
+    "habilidades": "Python, FastAPI, Pydantic, mypy, PostgreSQL, pytest, Git, Docker",
+    "cursos": ["Python avanzado (curso en línea, 2023)"],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "FastAPI", "Pydantic", "Tipado estático", "PostgreSQL", "pytest", "Git", "Docker", "Decimal", "Zonas horarias"],
+    "experience_months": 10, "education_level": "egresado"
+  },
+  {
+    "base_id": "B06", "nivel": 5, "perfil": "backend-python", "distrito": "Ate",
+    "titular": "{Desarrollador|Desarrolladora} de servicios",
+    "resumen": "Diseño y mantengo servicios HTTP en producción. Escribo poco en el CV y prefiero mostrar el código.",
+    "educacion": "{Egresado|Egresada} de Ciencia de la Computación, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora}, plataforma de reparto (14 meses): servicios HTTP asíncronos con aiohttp; mensajería orientada a eventos con RabbitMQ; base de datos relacional Postgres; reduje la latencia p95 del servicio de pedidos de 800 ms a 180 ms."
+    ],
+    "proyectos": [
+      "Implementación propia de un rate limiter de ventana deslizante con pruebas de propiedades (Hypothesis)."
+    ],
+    "habilidades": "Python, aiohttp, RabbitMQ, Postgres, Hypothesis, contenedores",
+    "cursos": [],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "aiohttp", "asyncio", "RabbitMQ", "PostgreSQL", "Docker", "Pruebas basadas en propiedades", "Rate limiting", "APIs REST"],
+    "experience_months": 14, "education_level": "egresado"
+  },
+  {
+    "base_id": "B07", "nivel": 4, "perfil": "backend-python", "distrito": "Santiago de Surco",
+    "titular": "{Desarrollador|Desarrolladora} Backend Junior",
+    "resumen": "{Egresado|Egresada} con experiencia en comercio electrónico. Busco seguir creciendo en backend con Python.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante backend, tienda online de electrodomésticos (8 meses): endpoints en Django para el carrito y el checkout; consultas SQL para reportes de ventas; corrección de errores reportados por el equipo de atención."
+    ],
+    "proyectos": [
+      "API de inventario con Django REST Framework y PostgreSQL, con autenticación por token."
+    ],
+    "habilidades": "Python, Django, Django REST Framework, PostgreSQL, SQL, Git, Docker (básico), HTML",
+    "cursos": ["Django desde cero (curso en línea, 2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "Django", "PostgreSQL", "SQL", "Git", "Docker", "APIs REST"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B08", "nivel": 4, "perfil": "backend-python", "distrito": "Miraflores",
+    "titular": "Estudiante de Ingeniería de Sistemas · Backend Python",
+    "resumen": "Estudiante de 9.º ciclo con una práctica en backend. Soy una persona {proactivo|proactiva} y me gusta aprender en equipo.",
+    "educacion": "Estudiante de 9.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante de desarrollo, empresa de cobranzas (6 meses): API en Flask con MySQL para registrar pagos; primeras pruebas unitarias con pytest."
+    ],
+    "proyectos": [
+      "Bot de Telegram que consulta el tipo de cambio desde una API pública y guarda el histórico en SQLite."
+    ],
+    "habilidades": "Python, Flask, MySQL, SQLite, pytest, Git, Postman",
+    "cursos": ["Python intermedio (2023)"],
+    "idiomas": "Inglés básico-intermedio",
+    "github": true,
+    "skills": ["Python", "Flask", "MySQL", "SQLite", "pytest", "Git", "Consumo de APIs"],
+    "experience_months": 6, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B09", "nivel": 4, "perfil": "backend-python", "distrito": "Surquillo",
+    "titular": "{Desarrollador|Desarrolladora} Python Junior",
+    "resumen": "Automatizo procesos y construyo APIs internas en el área de TI de una aseguradora.",
+    "educacion": "Bachiller en Ingeniería de Software, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} junior, área de TI de una aseguradora (10 meses): APIs internas con FastAPI; automatización de cargas de pólizas desde Excel; consultas en Oracle SQL; documentación de endpoints."
+    ],
+    "proyectos": [
+      "Script de conciliación de pagos que detecta registros duplicados por número de póliza."
+    ],
+    "habilidades": "Python, FastAPI, Oracle, SQL, pandas, Git",
+    "cursos": ["Fundamentos de bases de datos Oracle (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "FastAPI", "Oracle", "SQL", "pandas", "Git", "Automatización"],
+    "experience_months": 10, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B10", "nivel": 4, "perfil": "backend-python", "distrito": "La Molina",
+    "titular": "Backend Developer · Python",
+    "resumen": "{Egresado|Egresada} enfocado en APIs seguras. Despliego mis proyectos y los documento.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante de TI, municipalidad (6 meses): mantenimiento de un sistema de trámites en Django; reportes en SQL."
+    ],
+    "proyectos": [
+      "API de biblioteca con FastAPI, autenticación JWT, PostgreSQL y Docker; desplegada en la nube con CI en GitHub Actions.",
+      "Acortador de URLs con Redis como caché."
+    ],
+    "habilidades": "Python, FastAPI, Django, PostgreSQL, Redis, Docker, GitHub Actions, JWT, Git",
+    "cursos": ["Seguridad en aplicaciones web (2024)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "Django", "PostgreSQL", "Redis", "Docker", "CI/CD", "JWT", "Git", "APIs REST"],
+    "experience_months": 6, "education_level": "egresado"
+  },
+  {
+    "base_id": "B11", "nivel": 4, "perfil": "backend-python", "distrito": "Chorrillos",
+    "titular": "{Ingeniero|Ingeniera} de Sistemas · Backend",
+    "resumen": "Empecé en soporte y pasé a desarrollo. Conozco bien cómo fallan los sistemas en producción.",
+    "educacion": "{Titulado|Titulada} en Ingeniería de Sistemas, {universidad} (2016–2021)",
+    "experiencia": [
+      "Analista de soporte de aplicaciones, distribuidora de alimentos (7 meses): diagnóstico de incidentes, consultas SQL y revisión de logs.",
+      "{Desarrollador|Desarrolladora} backend, misma empresa (5 meses): nuevos módulos en Django para pedidos mayoristas; pruebas con pytest."
+    ],
+    "proyectos": [
+      "Tablero de incidentes con Django y PostgreSQL."
+    ],
+    "habilidades": "Python, Django, PostgreSQL, SQL, pytest, Linux, Git",
+    "cursos": ["ITIL Foundation (2021)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "Django", "PostgreSQL", "SQL", "pytest", "Linux", "Git", "Diagnóstico de incidentes"],
+    "experience_months": 12, "education_level": "titulado"
+  },
+  {
+    "base_id": "B12", "nivel": 4, "perfil": "data-engineering", "distrito": "Pueblo Libre",
+    "titular": "Data Engineer Junior",
+    "resumen": "Construyo pipelines de datos en Python y consumo APIs de terceros para alimentarlos.",
+    "educacion": "{Egresado|Egresada} de Ingeniería Estadística e Informática, {universidad} (2019–2024)",
+    "experiencia": [
+      "Data engineer junior, retail de moda (9 meses): pipelines ETL en Python con Airflow; extracción de APIs paginadas de marketplaces; modelado en PostgreSQL y BigQuery; validación de calidad de datos."
+    ],
+    "proyectos": [
+      "Pipeline que descarga pedidos de una API con cursor, deduplica por id y normaliza fechas a UTC."
+    ],
+    "habilidades": "Python, pandas, Airflow, SQL, PostgreSQL, BigQuery, Git, Docker",
+    "cursos": ["Ingeniería de datos en la nube (2024)"],
+    "idiomas": "Inglés intermedio-avanzado",
+    "github": true,
+    "skills": ["Python", "pandas", "Airflow", "SQL", "PostgreSQL", "BigQuery", "Git", "Docker", "Paginación de APIs", "Zonas horarias"],
+    "experience_months": 9, "education_level": "egresado"
+  },
+  {
+    "base_id": "B13", "nivel": 4, "perfil": "backend-python", "distrito": "Carabayllo",
+    "titular": "{Desarrollador|Desarrolladora} freelance · Python/Django",
+    "resumen": "Desarrollo sistemas a medida para negocios pequeños mientras termino la carrera.",
+    "educacion": "Estudiante de 10.º ciclo de Ingeniería de Sistemas, {universidad} (2020–actualidad)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} freelance (9 meses): sistema de ventas para una ferretería y de citas para un consultorio dental, con Django y PostgreSQL; despliegue en VPS con Nginx y Gunicorn; copias de seguridad automatizadas."
+    ],
+    "proyectos": [
+      "Plantilla propia de proyectos Django con configuración por variables de entorno."
+    ],
+    "habilidades": "Python, Django, PostgreSQL, Nginx, Gunicorn, Linux, Git, Bootstrap",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Python", "Django", "PostgreSQL", "Nginx", "Linux", "Git", "Despliegue"],
+    "experience_months": 9, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B14", "nivel": 4, "perfil": "backend-python", "distrito": "Puente Piedra",
+    "titular": "{Desarrollador|Desarrolladora} Backend IoT",
+    "resumen": "Vengo de electrónica y hoy programo el backend de dispositivos conectados.",
+    "educacion": "{Egresado|Egresada} de Ingeniería Electrónica, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, startup de agricultura de precisión (8 meses): recepción de telemetría por MQTT; API en FastAPI; almacenamiento en InfluxDB; alertas por umbral."
+    ],
+    "proyectos": [
+      "Estación meteorológica con ESP32 que publica datos a una API propia."
+    ],
+    "habilidades": "Python, FastAPI, MQTT, InfluxDB, Docker, Git, C para microcontroladores",
+    "cursos": ["Python para IoT (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "MQTT", "InfluxDB", "Docker", "Git", "IoT"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B15", "nivel": 4, "perfil": "backend-python", "distrito": "Independencia",
+    "titular": "{Desarrollador|Desarrolladora} Backend (Node.js y Python)",
+    "resumen": "Trabajo con dos lenguajes en backend y elijo según el problema.",
+    "educacion": "Bachiller en Ciencias de la Computación, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, agencia digital (7 meses): APIs con Express y FastAPI; MongoDB y Redis; integración de pasarela de pagos con webhooks."
+    ],
+    "proyectos": [
+      "Servicio de notificaciones por correo con cola en Redis."
+    ],
+    "habilidades": "JavaScript, Node.js, Express, Python, FastAPI, MongoDB, Redis, Git",
+    "cursos": ["Node.js avanzado (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "Node.js", "Express", "MongoDB", "Redis", "Git", "Webhooks"],
+    "experience_months": 7, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B16", "nivel": 3, "perfil": "backend-python", "distrito": "San Miguel",
+    "titular": "Estudiante de Ingeniería de Sistemas",
+    "resumen": "Estudiante de 8.º ciclo con una práctica corta. Busco mi primera experiencia en backend.",
+    "educacion": "Estudiante de 8.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante de sistemas, colegio privado (4 meses): mantenimiento de la intranet y consultas SQL."
+    ],
+    "proyectos": [
+      "CRUD de matrícula en Django para el curso de Ingeniería de Software (trabajo grupal)."
+    ],
+    "habilidades": "Python, Django, SQL, MySQL, Git, HTML, CSS",
+    "cursos": ["Python básico (2022)"],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Python", "Django", "SQL", "MySQL", "Git"],
+    "experience_months": 4, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B17", "nivel": 3, "perfil": "backend-python", "distrito": "Lince",
+    "titular": "{Egresado|Egresada} de Ingeniería de Software",
+    "resumen": "Aún no tengo experiencia laboral, pero he construido proyectos personales en Python y sigo cursos en línea.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Software, {universidad} (2019–2024)",
+    "experiencia": [],
+    "proyectos": [
+      "API de lista de tareas con FastAPI y SQLite, con pruebas básicas en pytest.",
+      "Clon de un juego de memoria en Python con Pygame."
+    ],
+    "habilidades": "Python, FastAPI, SQLite, pytest, Git",
+    "cursos": ["Ruta de backend con Python (plataforma en línea, 2024)", "Git y GitHub (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "SQLite", "pytest", "Git"],
+    "experience_months": 0, "education_level": "egresado"
+  },
+  {
+    "base_id": "B18", "nivel": 3, "perfil": "qa-automation", "distrito": "Breña",
+    "titular": "QA Automation Junior",
+    "resumen": "Automatizo pruebas con Python y quiero pasar al desarrollo backend.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2018–2023)",
+    "experiencia": [
+      "Practicante QA, banco digital (6 meses): pruebas automatizadas de interfaz con Selenium y Python; pruebas de API con Postman; reporte de defectos en Jira."
+    ],
+    "proyectos": [
+      "Suite de pruebas de API con pytest y requests para una API pública."
+    ],
+    "habilidades": "Python, Selenium, pytest, Postman, SQL, Jira, Git",
+    "cursos": ["ISTQB Foundation (en preparación)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "Selenium", "pytest", "Postman", "SQL", "Git", "Pruebas de API"],
+    "experience_months": 6, "education_level": "egresado"
+  },
+  {
+    "base_id": "B19", "nivel": 3, "perfil": "backend-php", "distrito": "Rímac",
+    "titular": "{Desarrollador|Desarrolladora} Web (PHP/Laravel)",
+    "resumen": "Desarrollo web con Laravel y estoy aprendiendo Django para migrar a Python.",
+    "educacion": "Bachiller en Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} web, empresa de transporte interprovincial (10 meses): sistema de venta de pasajes en Laravel y MySQL; reportes en PDF."
+    ],
+    "proyectos": [
+      "Blog personal en Django (en progreso)."
+    ],
+    "habilidades": "PHP, Laravel, MySQL, JavaScript, Python (básico), Django (básico), Git",
+    "cursos": ["Laravel profesional (2021)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["PHP", "Laravel", "MySQL", "JavaScript", "Python", "Git"],
+    "experience_months": 10, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B20", "nivel": 3, "perfil": "backend-java", "distrito": "El Agustino",
+    "titular": "Practicante de desarrollo Java",
+    "resumen": "Estudiante de 9.º ciclo con práctica en Java. Tengo base en Python por cursos de la universidad.",
+    "educacion": "Estudiante de 9.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante de desarrollo, empresa de seguros (6 meses): microservicios con Spring Boot; pruebas con JUnit; consultas en PostgreSQL."
+    ],
+    "proyectos": [
+      "Analizador de notas en Python para el curso de Estadística."
+    ],
+    "habilidades": "Java, Spring Boot, JUnit, PostgreSQL, Python, Git",
+    "cursos": ["Java SE (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Java", "Spring Boot", "JUnit", "PostgreSQL", "Python", "Git"],
+    "experience_months": 6, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B21", "nivel": 3, "perfil": "data-analysis", "distrito": "Santa Anita",
+    "titular": "Analista de datos Junior",
+    "resumen": "Analizo datos comerciales con Python y SQL. Me interesa construir las APIs que alimentan los reportes.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Analista de datos, cadena de farmacias (8 meses): limpieza de datos con pandas; consultas SQL; tableros en Power BI."
+    ],
+    "proyectos": [
+      "Análisis de ventas por temporada con pandas y Matplotlib."
+    ],
+    "habilidades": "Python, pandas, SQL, Power BI, Excel avanzado",
+    "cursos": ["Análisis de datos con Python (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "pandas", "SQL", "Power BI", "Excel"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B22", "nivel": 3, "perfil": "fullstack", "distrito": "Villa María del Triunfo",
+    "titular": "{Desarrollador|Desarrolladora} Full Stack Junior",
+    "resumen": "{Egresado|Egresada} con experiencia corta en frontend y backend.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Software, {universidad} (2019–2024)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} full stack junior, startup de eventos (5 meses): pantallas en React y endpoints en Flask; MySQL."
+    ],
+    "proyectos": [
+      "Aplicación de encuestas con React y Flask."
+    ],
+    "habilidades": "JavaScript, React, Python, Flask, MySQL, Git, CSS",
+    "cursos": ["React desde cero (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["JavaScript", "React", "Python", "Flask", "MySQL", "Git"],
+    "experience_months": 5, "education_level": "egresado"
+  },
+  {
+    "base_id": "B23", "nivel": 3, "perfil": "career-change", "distrito": "San Juan de Miraflores",
+    "titular": "Backend Python (bootcamp)",
+    "resumen": "Vengo de la ingeniería industrial y completé un bootcamp de backend. Estoy muy {motivado|motivada} con el cambio de carrera.",
+    "educacion": "Bachiller en Ingeniería Industrial, {universidad} (2016–2021)",
+    "experiencia": [
+      "Asistente de planeamiento, empresa manufacturera (12 meses): control de producción en Excel.",
+      "Bootcamp de backend con Python (6 meses): proyecto final en equipo."
+    ],
+    "proyectos": [
+      "API de control de inventario con FastAPI y PostgreSQL (proyecto final del bootcamp)."
+    ],
+    "habilidades": "Python, FastAPI, PostgreSQL, Git, Excel avanzado",
+    "cursos": ["Bootcamp de desarrollo backend (2024)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Git", "Excel"],
+    "experience_months": 0, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B24", "nivel": 3, "perfil": "backend-python", "distrito": "Magdalena del Mar",
+    "titular": "Estudiante de Ciencias de la Computación",
+    "resumen": "Trabajo en mi tesis y apoyo en el laboratorio de cómputo de la facultad.",
+    "educacion": "Estudiante de 10.º ciclo de Ciencias de la Computación, {universidad} (2020–actualidad)",
+    "experiencia": [
+      "Asistente de laboratorio de cómputo (6 meses): soporte a estudiantes y mantenimiento de equipos."
+    ],
+    "proyectos": [
+      "Tesis: API en Flask para gestión de citas médicas con MySQL.",
+      "Implementación de estructuras de datos en Python para el curso de Algoritmos."
+    ],
+    "habilidades": "Python, Flask, MySQL, C++, Git",
+    "cursos": [],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "Flask", "MySQL", "C++", "Git", "Estructuras de datos"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B25", "nivel": 3, "perfil": "rpa", "distrito": "Surquillo",
+    "titular": "{Desarrollador|Desarrolladora} RPA",
+    "resumen": "Automatizo procesos administrativos con Python y herramientas RPA.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} RPA, consultora de procesos (12 meses): robots en UiPath; scripts en Python para leer correos y llenar formularios; consultas a APIs internas."
+    ],
+    "proyectos": [
+      "Automatización de descarga de reportes bancarios con Python."
+    ],
+    "habilidades": "Python, UiPath, Selenium, SQL, Excel, Git",
+    "cursos": ["UiPath RPA Developer (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "UiPath", "Selenium", "SQL", "Excel", "Automatización"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B26", "nivel": 2, "perfil": "backend-python", "distrito": "San Borja",
+    "titular": "Estudiante · Python Developer",
+    "resumen": "Estudiante {apasionado|apasionada} por la tecnología, {proactivo|proactiva} y con ganas de aprender.",
+    "educacion": "Estudiante de 7.º ciclo de Ingeniería de Sistemas, {universidad} (2022–actualidad)",
+    "experiencia": [],
+    "proyectos": [
+      "Calculadora en consola en Python."
+    ],
+    "habilidades": "Python, Django, FastAPI, Flask, API REST, SQL, PostgreSQL, MySQL, MongoDB, Docker, Kubernetes, AWS, Git, Linux, Scrum",
+    "cursos": ["Introducción a Python (2023)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Python"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B27", "nivel": 2, "perfil": "soporte", "distrito": "Lurín",
+    "titular": "Técnico de soporte con conocimientos de Python",
+    "resumen": "Tengo experiencia en mesa de ayuda y escribo scripts sencillos para automatizar tareas.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "Soporte técnico (mesa de ayuda), empresa de retail (12 meses): atención de incidentes, instalación de equipos, creación de usuarios."
+    ],
+    "proyectos": [
+      "Script en Python para renombrar archivos por fecha."
+    ],
+    "habilidades": "Python básico, SQL (consultas), Windows Server, redes",
+    "cursos": ["Python básico (2022)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Python", "SQL", "Soporte técnico"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B28", "nivel": 2, "perfil": "frontend", "distrito": "Barranco",
+    "titular": "Practicante Front-end",
+    "resumen": "Estudiante de 8.º ciclo con práctica en maquetación web. Conozco algo de Python.",
+    "educacion": "Estudiante de 8.º ciclo de Ingeniería de Software, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante front-end, agencia de marketing (4 meses): maquetación de landing pages con HTML, CSS y JavaScript."
+    ],
+    "proyectos": [
+      "Portafolio personal en HTML y CSS."
+    ],
+    "habilidades": "HTML, CSS, JavaScript, Figma, Python (básico)",
+    "cursos": ["Diseño web responsivo (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["HTML", "CSS", "JavaScript", "Python"],
+    "experience_months": 4, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B29", "nivel": 2, "perfil": "backend-python", "distrito": "Chorrillos",
+    "titular": "{Egresado|Egresada} de Ingeniería de Sistemas",
+    "resumen": "Busco oportunidad como {desarrollador|desarrolladora} junior. Soy una persona responsable y {comprometido|comprometida}.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante de sistemas, estudio contable (3 meses): apoyo en inventario de equipos."
+    ],
+    "proyectos": [
+      "CRUD de productos en Django siguiendo un tutorial."
+    ],
+    "habilidades": "Python, Django, HTML, Git",
+    "cursos": ["Django básico (2024)"],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Python", "Django", "HTML", "Git"],
+    "experience_months": 3, "education_level": "egresado"
+  },
+  {
+    "base_id": "B30", "nivel": 2, "perfil": "qa-manual", "distrito": "Ate",
+    "titular": "Analista QA",
+    "resumen": "Tengo experiencia en pruebas funcionales y estoy estudiando Python para pasar a desarrollo.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "Analista QA manual, software de planillas (14 meses): casos de prueba, pruebas de regresión, consultas SQL para validar datos."
+    ],
+    "proyectos": [],
+    "habilidades": "Pruebas funcionales, SQL, Jira, Python (en curso)",
+    "cursos": ["Python para principiantes (2024)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Pruebas funcionales", "SQL", "Jira"],
+    "experience_months": 14, "education_level": "egresado"
+  },
+  {
+    "base_id": "B31", "nivel": 2, "perfil": "redes", "distrito": "San Martín de Porres",
+    "titular": "Técnico de redes",
+    "resumen": "Administro redes y estoy aprendiendo programación para automatizar configuraciones.",
+    "educacion": "Bachiller en Ingeniería de Telecomunicaciones, {universidad} (2016–2021)",
+    "experiencia": [
+      "Técnico de redes, proveedor de internet (10 meses): instalación y configuración de routers y switches."
+    ],
+    "proyectos": [
+      "Script de Python para hacer ping a una lista de equipos."
+    ],
+    "habilidades": "Cisco, redes LAN/WAN, Linux básico, Python básico",
+    "cursos": ["CCNA (2021)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Redes", "Linux", "Python"],
+    "experience_months": 10, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B32", "nivel": 2, "perfil": "backend-python", "distrito": "Los Olivos",
+    "titular": "Backend Developer | Python | Django | FastAPI | Docker | AWS",
+    "resumen": "Estudiante con muchos certificados en línea y ganas de trabajar en backend.",
+    "educacion": "Estudiante de 9.º ciclo de Ingeniería de Sistemas, {universidad} (2020–actualidad)",
+    "experiencia": [],
+    "proyectos": [
+      "Página de recetas en Django (tutorial)."
+    ],
+    "habilidades": "Python, Django, FastAPI, REST, API, PostgreSQL, Docker, AWS, Git, GitHub, Linux, Scrum, Microservicios",
+    "cursos": ["Curso de FastAPI (2024)", "Curso de Docker (2024)", "Curso de AWS (2024)", "Curso de microservicios (2024)"],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Python", "Django", "Git"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B33", "nivel": 2, "perfil": "ofimatica", "distrito": "Pueblo Libre",
+    "titular": "Analista de reportes (Excel/VBA)",
+    "resumen": "Automatizo reportes con macros y empiezo a usar Python.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2018–2023)",
+    "experiencia": [
+      "Analista de reportes, distribuidora (8 meses): macros en VBA y tablas dinámicas."
+    ],
+    "proyectos": [
+      "Lectura de un Excel con pandas para un curso."
+    ],
+    "habilidades": "Excel avanzado, VBA, SQL básico, Python básico",
+    "cursos": ["Excel avanzado (2022)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel", "VBA", "SQL", "Python"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B34", "nivel": 2, "perfil": "mobile", "distrito": "Comas",
+    "titular": "Estudiante · Desarrollo móvil",
+    "resumen": "Estudiante de 8.º ciclo aprendiendo Flutter. Poca experiencia en backend.",
+    "educacion": "Estudiante de 8.º ciclo de Ingeniería de Software, {universidad} (2021–actualidad)",
+    "experiencia": [],
+    "proyectos": [
+      "App de lista de compras en Flutter con Firebase."
+    ],
+    "habilidades": "Dart, Flutter, Firebase, Git",
+    "cursos": ["Flutter desde cero (2024)"],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Dart", "Flutter", "Firebase", "Git"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B35", "nivel": 1, "perfil": "sin-experiencia", "distrito": "Villa El Salvador",
+    "titular": "Estudiante de Ingeniería de Sistemas",
+    "resumen": "Estudiante de 6.º ciclo en busca de mis primeras prácticas.",
+    "educacion": "Estudiante de 6.º ciclo de Ingeniería de Sistemas, {universidad} (2023–actualidad)",
+    "experiencia": [],
+    "proyectos": [],
+    "habilidades": "Microsoft Office, fundamentos de programación",
+    "cursos": ["Fundamentos de programación (curso de la universidad)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Ofimática"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B36", "nivel": 1, "perfil": "sin-experiencia", "distrito": "San Juan de Lurigancho",
+    "titular": "Estudiante de Ingeniería de Software",
+    "resumen": "Trabajo y estudio. Tengo experiencia en atención al cliente.",
+    "educacion": "Estudiante de 5.º ciclo de Ingeniería de Software, {universidad} (2023–actualidad)",
+    "experiencia": [
+      "Asesor de atención al cliente, call center (10 meses)."
+    ],
+    "proyectos": [],
+    "habilidades": "Python (curso en progreso), Excel",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel"],
+    "experience_months": 10, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B37", "nivel": 1, "perfil": "administrativo", "distrito": "Santiago de Surco",
+    "titular": "Asistente administrativo con conocimientos de programación",
+    "resumen": "Persona {organizado|organizada} con conocimientos de muchas tecnologías.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2016–2021)",
+    "experiencia": [
+      "Asistente administrativo, estudio de abogados (12 meses): archivo de documentos y agenda."
+    ],
+    "proyectos": [],
+    "habilidades": "Python, Java, C++, SQL, HTML, Docker, AWS, inteligencia artificial",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Ofimática"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B38", "nivel": 1, "perfil": "diseno", "distrito": "Lince",
+    "titular": "Diseño gráfico y web",
+    "resumen": "Estudiante de 6.º ciclo. Hago diseños por encargo.",
+    "educacion": "Estudiante de 6.º ciclo de Ingeniería de Software, {universidad} (2023–actualidad)",
+    "experiencia": [
+      "Diseño gráfico freelance (6 meses): logos y piezas para redes sociales."
+    ],
+    "proyectos": [],
+    "habilidades": "Illustrator, Photoshop, HTML, CSS",
+    "cursos": ["Diseño gráfico (2022)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["HTML", "CSS", "Diseño gráfico"],
+    "experience_months": 6, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B39", "nivel": 1, "perfil": "administrativo", "distrito": "Carabayllo",
+    "titular": "{Egresado|Egresada} de Ingeniería de Sistemas",
+    "resumen": "Tengo experiencia en digitación y manejo de Excel.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2018–2023)",
+    "experiencia": [
+      "Digitador(a), empresa de encuestas (6 meses): ingreso de datos."
+    ],
+    "proyectos": [],
+    "habilidades": "Excel avanzado, digitación rápida, Python (curso introductorio)",
+    "cursos": ["Introducción a Python (2024)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel"],
+    "experience_months": 6, "education_level": "egresado"
+  },
+  {
+    "base_id": "B40", "nivel": 1, "perfil": "soporte", "distrito": "Puente Piedra",
+    "titular": "Estudiante · Soporte de cómputo",
+    "resumen": "Estudiante de 7.º ciclo con experiencia en soporte de equipos.",
+    "educacion": "Estudiante de 7.º ciclo de Ingeniería de Sistemas, {universidad} (2022–actualidad)",
+    "experiencia": [
+      "Encargado(a) de cabina de internet familiar (8 meses): mantenimiento de equipos e impresoras."
+    ],
+    "proyectos": [],
+    "habilidades": "Ensamblaje de PC, Windows, Office, Python básico",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Soporte técnico", "Ofimática"],
+    "experience_months": 8, "education_level": "estudiante"
+  },
+
+  {
+    "base_id": "B41", "nivel": 5, "perfil": "backend-python", "distrito": "Jesús María",
+    "titular": "{Desarrollador|Desarrolladora} Backend · Salud digital",
+    "resumen": "Dieciséis meses construyendo servicios para historias clínicas electrónicas. Me importa que los datos sensibles se traten con cuidado: auditoría de accesos, cifrado y pruebas de cada regla clínica que se automatiza.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Software, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, red de clínicas privadas (16 meses): API de citas y resultados de laboratorio con FastAPI y PostgreSQL; integración con equipos de laboratorio mediante mensajes HL7 v2 y exposición en formato FHIR; registro de auditoría de cada lectura de historia clínica; migraciones con Alembic sin tiempo de caída.",
+      "Encargado(a) de guardias de soporte una semana al mes: diagnóstico de incidentes con logs estructurados y trazas en OpenTelemetry."
+    ],
+    "proyectos": [
+      "Validador de mensajes HL7 con reglas declarativas y pruebas parametrizadas (pytest).",
+      "Script de anonimización de datos clínicos para ambientes de prueba."
+    ],
+    "habilidades": "Python, FastAPI, PostgreSQL, Alembic, HL7, FHIR, OpenTelemetry, pytest, Docker, Git, API REST",
+    "cursos": ["Seguridad de la información en salud (2023)", "PostgreSQL para desarrolladores (2022)"],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Alembic", "HL7", "FHIR", "OpenTelemetry", "pytest", "Docker", "Git", "APIs REST", "Auditoría"],
+    "experience_months": 16, "education_level": "egresado"
+  },
+  {
+    "base_id": "B42", "nivel": 5, "perfil": "backend-python", "distrito": "Chaclacayo",
+    "titular": "Practicante de desarrollo",
+    "resumen": "Hice un poco de todo en el backend de una agroexportadora. No me gusta exagerar en el CV; el código está en mi GitHub.",
+    "educacion": "Estudiante de 10.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante, agroexportadora de palta y arándano (10 meses): sistema de trazabilidad de lotes desde el campo hasta el contenedor en Django; tareas periódicas con Celery; lectura de sensores de cámaras de frío; reduje un reporte de 40 minutos a 2 corrigiendo consultas N+1."
+    ],
+    "proyectos": [
+      "Librería pequeña para leer etiquetas GS1 de cajas de exportación."
+    ],
+    "habilidades": "Python, Django, Celery, PostgreSQL, Git",
+    "cursos": [],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "orden": ["formacion", "experiencia", "proyectos", "habilidades", "perfil", "idiomas"],
+    "skills": ["Python", "Django", "Celery", "PostgreSQL", "Git", "Optimización de consultas"],
+    "experience_months": 10, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B43", "nivel": 5, "perfil": "backend-python", "distrito": "Breña",
+    "titular": "{Desarrollador|Desarrolladora} Python · Gobierno digital",
+    "resumen": "Trabajo en servicios de interoperabilidad entre entidades públicas. Me interesan las APIs bien documentadas y los contratos estables.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, proyecto de trámites en línea de una entidad pública (15 meses): API de expedientes con FastAPI y PostgreSQL; autenticación con OAuth2 y OpenID Connect; pruebas de contrato entre servicios; versionado de la API sin romper a los consumidores.",
+      "Practicante, oficina de estadística de un ministerio (4 meses): publicación de datos abiertos en CSV y JSON."
+    ],
+    "proyectos": [
+      "Generador de clientes de API a partir de esquemas OpenAPI para los equipos consumidores."
+    ],
+    "habilidades": "Python, FastAPI, PostgreSQL, OAuth2, OpenAPI, pytest, Docker, Git, Linux",
+    "cursos": ["Gobierno digital e interoperabilidad (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "OAuth2", "OpenAPI", "pytest", "Docker", "Git", "Linux", "Pruebas de contrato"],
+    "experience_months": 19, "education_level": "egresado"
+  },
+  {
+    "base_id": "B44", "nivel": 5, "perfil": "backend-python", "distrito": "San Juan de Miraflores",
+    "titular": "Backend Developer (antes contador/a)",
+    "resumen": "Vengo de la contabilidad y ahora programo los sistemas que antes usaba. Entiendo por qué un centavo de diferencia importa.",
+    "educacion": "Bachiller en Contabilidad, {universidad} (2014–2019). Bootcamp de desarrollo backend con Python (2022).",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, cooperativa de ahorro y crédito (14 meses): servicio de conciliación bancaria en Python con Decimal y reglas de redondeo explícitas; endpoints idempotentes para registrar abonos; procesamiento de extractos con fechas en distintas zonas horarias; pruebas con pytest y Hypothesis.",
+      "Asistente contable, estudio contable (36 meses)."
+    ],
+    "proyectos": [
+      "Herramienta de cuadre de caja que detecta diferencias de redondeo entre sistemas."
+    ],
+    "habilidades": "Python, FastAPI, PostgreSQL, pytest, Hypothesis, Git, Docker, Excel avanzado",
+    "cursos": ["Bootcamp de desarrollo backend (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "pytest", "Hypothesis", "Git", "Docker", "Decimal", "Idempotencia", "Zonas horarias"],
+    "experience_months": 14, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B45", "nivel": 5, "perfil": "backend-python", "distrito": "Ate",
+    "titular": "Backend · Python · datos de telemetría",
+    "resumen": "",
+    "educacion": "{Titulado|Titulada} en Ingeniería de Software, {universidad} (2016–2021)",
+    "experiencia": [
+      "Proveedora de software para una minera (12 meses): ingesta de telemetría de camiones de acarreo con asyncio y Kafka; almacenamiento en TimescaleDB; alertas de fatiga del operador; manejo de desconexiones de red en el tajo con reintentos y colas locales."
+    ],
+    "proyectos": [],
+    "habilidades": "Python, asyncio, Kafka, TimescaleDB, Docker, Git",
+    "cursos": [],
+    "idiomas": "Inglés avanzado",
+    "github": false,
+    "skills": ["Python", "asyncio", "Kafka", "TimescaleDB", "Docker", "Git", "Reintentos con backoff"],
+    "experience_months": 12, "education_level": "titulado"
+  },
+  {
+    "base_id": "B46", "nivel": 5, "perfil": "backend-python", "distrito": "Rímac",
+    "titular": "{Desarrollador|Desarrolladora} freelance para organizaciones sociales",
+    "resumen": "Soy una persona {comprometido|comprometida} con proyectos de impacto social. Desarrollo sistemas para ONG que no tienen equipo de TI.",
+    "educacion": "{Egresado|Egresada} de Ciencias de la Computación, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} freelance (11 meses): plataforma de donaciones para una ONG de nutrición infantil con Django y PostgreSQL; integración con pasarela de pagos mediante webhooks verificados y reintentos idempotentes; panel de transparencia de fondos.",
+      "{Voluntario|Voluntaria} en un colectivo de tecnología cívica (2 años): mantenimiento de un mapa de comedores populares."
+    ],
+    "proyectos": [
+      "API pública de comedores populares con FastAPI y caché en Redis."
+    ],
+    "habilidades": "Python, Django, FastAPI, PostgreSQL, Redis, Webhooks, Docker, Git",
+    "cursos": ["Desarrollo web seguro (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "Django", "FastAPI", "PostgreSQL", "Redis", "Webhooks", "Docker", "Git", "Idempotencia"],
+    "experience_months": 11, "education_level": "egresado"
+  },
+  {
+    "base_id": "B47", "nivel": 5, "perfil": "backend-python", "distrito": "La Victoria",
+    "titular": "Software Engineer Junior · EdTech",
+    "resumen": "Construyo el backend de una plataforma de cursos en línea usada por colegios. Cuido el rendimiento y la calidad del código.",
+    "educacion": "{Titulado|Titulada} en Ingeniería Informática, {universidad} (2016–2021)",
+    "experiencia": [
+      "Software engineer, startup de educación (18 meses): migración de Flask a FastAPI de la API de evaluaciones; caché con Redis que bajó la carga de la base de datos en 60 %; tipado con mypy; revisión de código de dos practicantes.",
+      "Practicante de desarrollo, misma startup (6 meses)."
+    ],
+    "proyectos": [
+      "Corrector automático de ejercicios de Python con ejecución aislada en contenedores."
+    ],
+    "habilidades": "Python, Flask, FastAPI, Redis, PostgreSQL, mypy, pytest, Docker, Git, GitHub Actions",
+    "cursos": ["Arquitectura de software (2022)"],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "Flask", "FastAPI", "Redis", "PostgreSQL", "Tipado estático", "pytest", "Docker", "Git", "CI/CD"],
+    "experience_months": 24, "education_level": "titulado"
+  },
+  {
+    "base_id": "B48", "nivel": 5, "perfil": "backend-python", "distrito": "Villa María del Triunfo",
+    "titular": "{Técnico|Técnica} en computación · {Desarrollador|Desarrolladora} backend",
+    "resumen": "Estudié en un instituto, trabajé programando y ahora termino la carrera universitaria de noche.",
+    "educacion": "Estudiante de 9.º ciclo de Ingeniería de Software, {universidad} (2020–actualidad). Antes: {técnico|técnica} en Computación e Informática (instituto de educación superior, 2016–2019).",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora}, operador logístico de última milla (20 meses): API de asignación de rutas con FastAPI y OR-Tools; consultas geográficas en PostGIS; integración con aplicativos de repartidores; cola de eventos para cambios de estado de pedidos."
+    ],
+    "proyectos": [
+      "Simulador de demanda de pedidos por distrito para probar la asignación de rutas."
+    ],
+    "habilidades": "Python, FastAPI, OR-Tools, PostgreSQL, PostGIS, Docker, Git",
+    "cursos": [],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "OR-Tools", "PostgreSQL", "PostGIS", "Docker", "Git", "APIs REST"],
+    "experience_months": 20, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B49", "nivel": 5, "perfil": "data-engineering", "distrito": "Santiago de Surco",
+    "titular": "Analytics Engineer",
+    "resumen": "Modelo datos de ventas de una cadena de tiendas y construyo las integraciones que los traen desde sistemas externos.",
+    "educacion": "{Egresado|Egresada} de Ingeniería Estadística, {universidad} (2018–2023)",
+    "experiencia": [
+      "Analytics engineer, cadena de mejoramiento del hogar (13 meses): modelos en dbt sobre BigQuery; ingesta desde APIs de proveedores con Python, paginación por cursor y manejo de límites de peticiones; orquestación con Airflow; pruebas de calidad de datos."
+    ],
+    "proyectos": [
+      "Conector open source de una API de marketplace para Airbyte."
+    ],
+    "habilidades": "Python, SQL, dbt, BigQuery, Airflow, Git, Docker",
+    "cursos": ["dbt Fundamentals (2023)"],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "SQL", "dbt", "BigQuery", "Airflow", "Git", "Docker", "Paginación de APIs", "Rate limiting"],
+    "experience_months": 13, "education_level": "egresado"
+  },
+  {
+    "base_id": "B50", "nivel": 5, "perfil": "devops", "distrito": "San Borja",
+    "titular": "SRE Junior",
+    "resumen": "Automatizo infraestructura y escribo herramientas internas en Python para que los equipos desplieguen sin miedo.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2018–2023)",
+    "experiencia": [
+      "SRE junior, fintech de préstamos (12 meses): infraestructura como código con Terraform; clústeres de Kubernetes; herramientas internas en Python para rotación de credenciales; pipelines de CI/CD; alertas y SLOs."
+    ],
+    "proyectos": [
+      "CLI en Python para auditar permisos en la nube."
+    ],
+    "habilidades": "Python, Terraform, Kubernetes, Docker, AWS, GitHub Actions, Prometheus, Linux, Git",
+    "cursos": ["Certified Kubernetes Application Developer (2024)"],
+    "idiomas": "Inglés avanzado",
+    "github": true,
+    "skills": ["Python", "Terraform", "Kubernetes", "Docker", "AWS", "CI/CD", "Prometheus", "Linux", "Git"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B51", "nivel": 4, "perfil": "backend-python", "distrito": "Magdalena del Mar",
+    "titular": "{Desarrollador|Desarrolladora} Backend Junior",
+    "resumen": "{Egresado|Egresada} con práctica en un laboratorio clínico. Me gusta que el software sea confiable porque detrás hay pacientes.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante de desarrollo, laboratorio clínico (7 meses): API en Flask para publicar resultados de análisis; MySQL; generación de PDF firmados; pruebas unitarias."
+    ],
+    "proyectos": [
+      "Recordatorio de citas por correo con Python y tareas programadas."
+    ],
+    "habilidades": "Python, Flask, MySQL, pytest, Git, Docker",
+    "cursos": ["Flask intermedio (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "Flask", "MySQL", "pytest", "Git", "Docker"],
+    "experience_months": 7, "education_level": "egresado"
+  },
+  {
+    "base_id": "B52", "nivel": 4, "perfil": "backend-python", "distrito": "Lurigancho",
+    "titular": "Integraciones e-commerce (freelance)",
+    "resumen": "hago integraciones entre tiendas online y sistemas de inventario. trabajo solo y con clientes directos.",
+    "educacion": "Bachiller en Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "freelance (8 meses): sincronización de stock entre tiendas online y un ERP con Python; webhooks; reintentos cuando la API del ERP se cae; scripts corriendo en un servidor Linux con cron."
+    ],
+    "proyectos": [
+      "conector de pedidos para bodegas pequeñas."
+    ],
+    "habilidades": "python, requests, webhooks, sql, linux, git",
+    "cursos": [],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "Webhooks", "SQL", "Linux", "Git", "Consumo de APIs"],
+    "experience_months": 8, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B53", "nivel": 4, "perfil": "backend-python", "distrito": "Pueblo Libre",
+    "titular": "Estudiante de último ciclo · Backend Python",
+    "resumen": "Estudiante de 10.º ciclo con práctica en una fintech. Me considero una persona {organizado|organizada} y constante.",
+    "educacion": "Estudiante de 10.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante backend, fintech de cambio de divisas (6 meses): endpoints en FastAPI para cotizaciones; PostgreSQL; contenedores con Docker; pruebas con pytest."
+    ],
+    "proyectos": [
+      "API de control de gastos personales con FastAPI y SQLModel.",
+      "Proyecto de curso: sistema de reservas de laboratorio en Django."
+    ],
+    "habilidades": "Python, FastAPI, Django, PostgreSQL, SQLModel, Docker, pytest, Git",
+    "cursos": ["Python intermedio (2022)", "Docker para desarrolladores (2023)", "Git y GitHub (2022)", "Scrum Fundamentals (2023)", "Fundamentos de ciberseguridad (2024)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "orden": ["habilidades", "perfil", "experiencia", "proyectos", "formacion", "cursos", "idiomas"],
+    "skills": ["Python", "FastAPI", "Django", "PostgreSQL", "Docker", "pytest", "Git"],
+    "experience_months": 6, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B54", "nivel": 4, "perfil": "backend-python", "distrito": "Carabayllo",
+    "titular": "Backend Python Junior",
+    "resumen": "Terminé un bootcamp después del instituto y trabajo con datos abiertos del Estado.",
+    "educacion": "Estudiante de 7.º ciclo de Ingeniería de Software, {universidad} (2022–actualidad). Bootcamp de backend (2023).",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} junior, consultora de datos públicos (5 meses): API que expone datos abiertos de contrataciones del Estado con FastAPI; limpieza con pandas; pruebas con pytest; despliegue con Docker."
+    ],
+    "proyectos": [
+      "Buscador de obras públicas por distrito con FastAPI y PostgreSQL."
+    ],
+    "habilidades": "Python, FastAPI, pandas, PostgreSQL, pytest, Docker, Git",
+    "cursos": ["Bootcamp de desarrollo backend (2023)"],
+    "idiomas": "Inglés básico-intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "pandas", "PostgreSQL", "pytest", "Docker", "Git"],
+    "experience_months": 5, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B55", "nivel": 4, "perfil": "backend-python", "distrito": "San Miguel",
+    "titular": "{Egresado|Egresada} de Ciencias de la Computación",
+    "resumen": "Mi tesis fue una plataforma de tutorías en tiempo real. Busco un equipo donde seguir aprendiendo backend.",
+    "educacion": "{Egresado|Egresada} de Ciencias de la Computación, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante, área de TI de un colegio (3 meses): automatización de reportes de notas."
+    ],
+    "proyectos": [
+      "Tesis: plataforma de tutorías con Django Channels y WebSockets, PostgreSQL y Redis; pruebas de integración.",
+      "Implementación de un árbol B en Python para el curso de Bases de Datos."
+    ],
+    "habilidades": "Python, Django, Django Channels, WebSockets, PostgreSQL, Redis, Git",
+    "cursos": [],
+    "idiomas": "Inglés intermedio-avanzado",
+    "github": true,
+    "orden": ["perfil", "formacion", "proyectos", "experiencia", "habilidades", "idiomas"],
+    "skills": ["Python", "Django", "WebSockets", "PostgreSQL", "Redis", "Git", "Estructuras de datos"],
+    "experience_months": 3, "education_level": "egresado"
+  },
+  {
+    "base_id": "B56", "nivel": 4, "perfil": "backend-python", "distrito": "Lurín",
+    "titular": "{Ingeniero|Ingeniera} agrícola que programa",
+    "resumen": "Cambié de carrera: de la gestión de cultivos a construir el software que la apoya. Estoy muy {motivado|motivada} con el backend.",
+    "educacion": "{Titulado|Titulada} en Ingeniería Agrícola, {universidad} (2013–2018)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} backend, startup de riego tecnificado (9 meses): API en FastAPI que recibe lecturas de humedad del suelo; reglas de riego; PostgreSQL; pruebas con pytest.",
+      "Asistente de campo, fundo agrícola (30 meses)."
+    ],
+    "proyectos": [
+      "Calculadora de requerimiento hídrico por cultivo publicada como API."
+    ],
+    "habilidades": "Python, FastAPI, PostgreSQL, pytest, Git, QGIS",
+    "cursos": ["Programación en Python (2022)", "Desarrollo de APIs con FastAPI (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "pytest", "Git", "QGIS"],
+    "experience_months": 9, "education_level": "titulado"
+  },
+  {
+    "base_id": "B57", "nivel": 4, "perfil": "mobile-backend", "distrito": "San Martín de Porres",
+    "titular": "{Desarrollador|Desarrolladora} móvil y backend",
+    "resumen": "Hago apps Android y los servicios que las alimentan.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Software, {universidad} (2018–2023)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora}, empresa de courier (8 meses): app de repartidores en Kotlin; endpoints en FastAPI para confirmar entregas con foto; sincronización sin conexión."
+    ],
+    "proyectos": [
+      "App de seguimiento de paquetes con notificaciones push."
+    ],
+    "habilidades": "Kotlin, Android, Python, FastAPI, Firebase, SQLite, Git",
+    "cursos": ["Android con Kotlin (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Kotlin", "Android", "Python", "FastAPI", "Firebase", "SQLite", "Git"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B58", "nivel": 4, "perfil": "qa-automation", "distrito": "Surquillo",
+    "titular": "QA Automation · APIs",
+    "resumen": "Automatizo pruebas de APIs y encuentro los errores antes que los clientes.",
+    "educacion": "Bachiller en Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "QA automation, billetera digital (10 meses): suites de pruebas de API con pytest y requests; pruebas de contrato; datos de prueba generados; integración en el pipeline de CI; pruebas de carga básicas."
+    ],
+    "proyectos": [
+      "Framework de pruebas de API reutilizable con reportes en HTML."
+    ],
+    "habilidades": "Python, pytest, requests, Postman, SQL, GitHub Actions, Git",
+    "cursos": ["ISTQB Foundation Level (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Python", "pytest", "Postman", "SQL", "CI/CD", "Git", "Pruebas de API"],
+    "experience_months": 10, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B59", "nivel": 3, "perfil": "backend-python", "distrito": "Puente Piedra",
+    "titular": "estudiante de ing. de sistemas",
+    "resumen": "Estudiante de ultimo ciclo, busco practicas en desarollo backend. Soy responsable y aprendo rapido",
+    "educacion": "Estudiante de 10.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [],
+    "proyectos": [
+      "sistema de biblioteca en flask con mysql (curso de ing. de software)",
+      "pagina web de un restaurante con html y css"
+    ],
+    "habilidades": "Python, Flask, MySQL, HTML, CSS, bases de dato, Git",
+    "cursos": [],
+    "idiomas": "Ingles basico",
+    "github": true,
+    "skills": ["Python", "Flask", "MySQL", "HTML", "CSS", "Git"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B60", "nivel": 3, "perfil": "backend-python", "distrito": "El Agustino",
+    "titular": "{Egresado|Egresada} de Ingeniería de Sistemas · Django",
+    "resumen": "{Egresado|Egresada} reciente con una práctica en una ONG de educación.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2020–2025)",
+    "experiencia": [
+      "Practicante de sistemas, ONG de educación rural (4 meses): mantenimiento del sistema de becas hecho en Django; nuevos reportes en el panel de administración."
+    ],
+    "proyectos": [
+      "Registro de asistencia de talleres con Django y SQLite."
+    ],
+    "habilidades": "Python, Django, SQLite, Git",
+    "cursos": ["Django para principiantes (2024)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Python", "Django", "SQLite", "Git"],
+    "experience_months": 4, "education_level": "egresado"
+  },
+  {
+    "base_id": "B61", "nivel": 3, "perfil": "career-change", "distrito": "Santa Anita",
+    "titular": "Backend Junior (bootcamp)",
+    "resumen": "Trabajé cuatro años en restaurantes. Hice un bootcamp y quiero dedicarme al desarrollo.",
+    "educacion": "Estudiante de 4.º ciclo de Ingeniería de Software, {universidad} (2024–actualidad). Bootcamp de backend con Python (2024).",
+    "experiencia": [
+      "Mozo y luego jefe(a) de salón, restaurante (48 meses)."
+    ],
+    "proyectos": [
+      "Proyecto final del bootcamp: API de pedidos para restaurantes con FastAPI y PostgreSQL."
+    ],
+    "habilidades": "Python, FastAPI, PostgreSQL, Git",
+    "cursos": ["Bootcamp de desarrollo backend (2024)"],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Git"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B62", "nivel": 3, "perfil": "backend-python", "distrito": "Chorrillos",
+    "titular": "Practicante de TI · Minería",
+    "resumen": "Hice mis prácticas en el área de TI de una unidad minera.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante de TI, unidad minera en la sierra (5 meses): scripts de Python para consolidar reportes de producción; pequeña API en Flask para consultar el estado de los equipos; soporte a usuarios."
+    ],
+    "proyectos": [],
+    "habilidades": "Python, Flask, SQL Server, Excel, Git",
+    "cursos": ["Python para automatización (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "Flask", "SQL Server", "Excel", "Git"],
+    "experience_months": 5, "education_level": "egresado"
+  },
+  {
+    "base_id": "B63", "nivel": 3, "perfil": "data-analysis", "distrito": "Independencia",
+    "titular": "Analista de datos · Salud",
+    "resumen": "Analizo datos de atenciones en centros de salud para apoyar decisiones de gestión.",
+    "educacion": "{Egresado|Egresada} de Ingeniería Estadística e Informática, {universidad} (2018–2023)",
+    "experiencia": [
+      "Analista de datos, red de centros de salud (9 meses): limpieza de registros de atenciones con pandas; consultas SQL; tableros en Power BI; indicadores de tiempos de espera."
+    ],
+    "proyectos": [
+      "Modelo de pronóstico de demanda de consultas con statsmodels."
+    ],
+    "habilidades": "Python, pandas, statsmodels, SQL, Power BI",
+    "cursos": ["Ciencia de datos con Python (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Python", "pandas", "statsmodels", "SQL", "Power BI"],
+    "experience_months": 9, "education_level": "egresado"
+  },
+  {
+    "base_id": "B64", "nivel": 3, "perfil": "backend-dotnet", "distrito": "Los Olivos",
+    "titular": "{Desarrollador|Desarrolladora} .NET",
+    "resumen": "Desarrollo en C# para un gobierno regional. Conozco Python por la universidad.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "{Desarrollador|Desarrolladora} .NET, gobierno regional (8 meses): módulos de gestión documental con ASP.NET Core y SQL Server."
+    ],
+    "proyectos": [
+      "Scripts de Python para migrar documentos escaneados."
+    ],
+    "habilidades": "C#, ASP.NET Core, SQL Server, Python, Git",
+    "cursos": ["ASP.NET Core Web API (2022)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["C#", "ASP.NET Core", "SQL Server", "Python", "Git"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B65", "nivel": 3, "perfil": "web-php", "distrito": "Comas",
+    "titular": "Desarrollo web para ONG y emprendimientos",
+    "resumen": "Hago sitios web en WordPress y pequeños plugins en PHP.",
+    "educacion": "Bachiller en Ingeniería de Software, {universidad} (2016–2021)",
+    "experiencia": [
+      "Desarrollo web freelance (12 meses): sitios para ONG y emprendimientos; plugins en PHP; formularios de donación; hosting compartido."
+    ],
+    "proyectos": [
+      "Plugin de WordPress para registrar voluntarios."
+    ],
+    "habilidades": "PHP, WordPress, MySQL, JavaScript, HTML, CSS",
+    "cursos": ["WordPress avanzado (2021)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["PHP", "WordPress", "MySQL", "JavaScript", "HTML", "CSS"],
+    "experience_months": 12, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B66", "nivel": 2, "perfil": "backend-python", "distrito": "Ate",
+    "titular": "Python Developer | Backend | Cloud | DevOps | IA",
+    "resumen": "Profesional {apasionado|apasionada} por la tecnología, la innovación y la transformación digital.",
+    "educacion": "Estudiante de 6.º ciclo de Ingeniería de Sistemas, {universidad} (2023–actualidad). Bootcamp de backend (3 meses, 2024).",
+    "experiencia": [],
+    "proyectos": [
+      "Clon de una red social siguiendo un tutorial de YouTube."
+    ],
+    "habilidades": "Python, Django, FastAPI, Flask, API REST, GraphQL, SQL, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Azure, Git, GitHub Actions, Linux, Microservicios, Machine Learning, Scrum",
+    "cursos": ["Bootcamp de backend (2024)", "Curso de Kubernetes (2024)", "Curso de Machine Learning (2024)"],
+    "idiomas": "Inglés básico",
+    "github": true,
+    "skills": ["Python", "Django"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B67", "nivel": 2, "perfil": "backend-python", "distrito": "Villa El Salvador",
+    "titular": "Estudiante",
+    "resumen": "estudio sistemas y quiero trabajar de programador. se python y un poco de django, e hecho un crud",
+    "educacion": "Estudiante de 8.º ciclo de Ingeniería de Sistemas, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "ayudante en negocio familiar de abarrotes (24 meses)"
+    ],
+    "proyectos": [
+      "crud de productos en django"
+    ],
+    "habilidades": "python, django, html",
+    "cursos": [],
+    "idiomas": "",
+    "github": false,
+    "skills": ["Python", "Django", "HTML"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B68", "nivel": 2, "perfil": "backend-python", "distrito": "San Juan de Lurigancho",
+    "titular": "{Egresado|Egresada} en busca de oportunidades",
+    "resumen": "Soy una persona {dedicado|dedicada}, {proactivo|proactiva}, {organizado|organizada} y con facilidad para trabajar en equipo y bajo presión. Me adapto a los cambios, tengo buena comunicación y muchas ganas de aprender y crecer profesionalmente en una empresa sólida que me permita desarrollar todo mi potencial.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2019–2024)",
+    "experiencia": [
+      "Practicante administrativo, empresa de transportes (3 meses): archivo y registro de facturas."
+    ],
+    "proyectos": [
+      "Calculadora de notas en Python."
+    ],
+    "habilidades": "Python, SQL, trabajo en equipo, liderazgo, comunicación asertiva",
+    "cursos": ["Python básico (2024)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Python", "SQL"],
+    "experience_months": 3, "education_level": "egresado"
+  },
+  {
+    "base_id": "B69", "nivel": 2, "perfil": "soporte", "distrito": "Santiago de Surco",
+    "titular": "Soporte de sistemas ERP",
+    "resumen": "Atiendo a usuarios del ERP de una cadena de tiendas y hago consultas SQL.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "Analista de soporte ERP, cadena de tiendas por departamento (12 meses): atención de tickets; consultas SQL para verificar stocks; capacitación a usuarios."
+    ],
+    "proyectos": [],
+    "habilidades": "SQL, SAP (usuario), Excel, Python (curso)",
+    "cursos": ["Python para principiantes (2023)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["SQL", "Excel", "Soporte técnico"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B70", "nivel": 2, "perfil": "soporte", "distrito": "Carabayllo",
+    "titular": "{Técnico|Técnica} en computación",
+    "resumen": "{Técnico|Técnica} de instituto con experiencia en mantenimiento de equipos en campamento minero.",
+    "educacion": "{Técnico|Técnica} en Computación e Informática (instituto técnico, 2015–2018). Estudiante de 5.º ciclo de Ingeniería de Sistemas, {universidad} (2023–actualidad).",
+    "experiencia": [
+      "{Técnico|Técnica} de soporte, contratista minera (14 meses): mantenimiento de computadoras y radios del campamento; inventario de equipos."
+    ],
+    "proyectos": [
+      "Script en Python para registrar el inventario en un CSV."
+    ],
+    "habilidades": "Mantenimiento de PC, redes, Windows, Python básico",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Soporte técnico", "Redes", "Python"],
+    "experience_months": 14, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B71", "nivel": 2, "perfil": "marketing", "distrito": "Miraflores",
+    "titular": "Analista de marketing digital",
+    "resumen": "Mido campañas digitales y estoy aprendiendo Python para automatizar reportes.",
+    "educacion": "Bachiller en Ingeniería de Software, {universidad} (2017–2022)",
+    "experiencia": [
+      "Analista de marketing digital, agencia de publicidad (10 meses): reportes de campañas; Google Analytics; hojas de cálculo."
+    ],
+    "proyectos": [],
+    "habilidades": "Google Analytics, Excel, SQL básico, Python (curso en línea)",
+    "cursos": ["Google Analytics (2022)", "Python para análisis de datos (en curso)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Google Analytics", "Excel", "SQL"],
+    "experience_months": 10, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B72", "nivel": 2, "perfil": "frontend", "distrito": "Lince",
+    "titular": "Practicante Front-end (Angular)",
+    "resumen": "Estudiante de 8.º ciclo con práctica en una plataforma educativa.",
+    "educacion": "Estudiante de 8.º ciclo de Ingeniería de Software, {universidad} (2021–actualidad)",
+    "experiencia": [
+      "Practicante front-end, plataforma educativa (5 meses): pantallas en Angular y consumo de APIs existentes."
+    ],
+    "proyectos": [
+      "Lista de tareas en Angular."
+    ],
+    "habilidades": "Angular, TypeScript, HTML, CSS, Git",
+    "cursos": ["Angular desde cero (2024)"],
+    "idiomas": "Inglés intermedio",
+    "github": true,
+    "skills": ["Angular", "TypeScript", "HTML", "CSS", "Git"],
+    "experience_months": 5, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B73", "nivel": 2, "perfil": "data-analysis", "distrito": "Puente Piedra",
+    "titular": "Asistente de planeamiento logístico",
+    "resumen": "Preparo reportes de despacho y quiero pasar al área de sistemas.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2018–2023)",
+    "experiencia": [
+      "Asistente de planeamiento, centro de distribución (10 meses): reportes de despachos en Excel y Power BI."
+    ],
+    "proyectos": [],
+    "habilidades": "Excel avanzado, Power BI, SQL básico",
+    "cursos": ["Power BI (2023)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel", "Power BI", "SQL"],
+    "experience_months": 10, "education_level": "egresado"
+  },
+  {
+    "base_id": "B74", "nivel": 1, "perfil": "backend-python", "distrito": "Ancón",
+    "titular": "Full Stack Developer Senior",
+    "resumen": "Experto en Python, Java, JavaScript, inteligencia artificial y blockchain.",
+    "educacion": "Estudiante de 4.º ciclo de Ingeniería de Sistemas, {universidad} (2024–actualidad)",
+    "experiencia": [],
+    "proyectos": [],
+    "habilidades": "Python, Java, JavaScript, React, Django, FastAPI, SQL, Docker, AWS, blockchain, inteligencia artificial",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": [],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B75", "nivel": 1, "perfil": "sin-experiencia", "distrito": "Comas",
+    "titular": "Estudiante de Ingeniería de Sistemas",
+    "resumen": "Estudio de noche y trabajo de día en un supermercado.",
+    "educacion": "Estudiante de 3.º ciclo de Ingeniería de Sistemas, {universidad} (2024–actualidad)",
+    "experiencia": [
+      "Cajero(a), supermercado (12 meses): atención en caja y cuadre de efectivo."
+    ],
+    "proyectos": [],
+    "habilidades": "Microsoft Office",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Ofimática"],
+    "experience_months": 12, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B76", "nivel": 1, "perfil": "administrativo", "distrito": "Pachacámac",
+    "titular": "Asistente de ventas",
+    "resumen": "{Egresado|Egresada} con experiencia en ventas de insumos agrícolas.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2016–2021)",
+    "experiencia": [
+      "Asistente de ventas, distribuidora de fertilizantes (8 meses): cotizaciones y seguimiento de clientes en Excel."
+    ],
+    "proyectos": [],
+    "habilidades": "Excel, Word, PowerPoint",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel", "Ofimática"],
+    "experience_months": 8, "education_level": "egresado"
+  },
+  {
+    "base_id": "B77", "nivel": 1, "perfil": "sin-experiencia", "distrito": "San Martín de Porres",
+    "titular": "Estudiante de Ingeniería de Software",
+    "resumen": "Trabajo como repartidor(a) por aplicativo mientras estudio.",
+    "educacion": "Estudiante de 5.º ciclo de Ingeniería de Software, {universidad} (2023–actualidad)",
+    "experiencia": [
+      "Repartidor(a) por aplicativo (10 meses)."
+    ],
+    "proyectos": [
+      "Juego sencillo en Scratch para el curso de Introducción a la Programación."
+    ],
+    "habilidades": "Scratch, Python (curso introductorio)",
+    "cursos": ["Introducción a la programación (2023)"],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Scratch"],
+    "experience_months": 10, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B78", "nivel": 1, "perfil": "docencia", "distrito": "Chorrillos",
+    "titular": "Docente de computación",
+    "resumen": "Enseño computación en un colegio y quiero reorientarme al desarrollo de software.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2015–2020)",
+    "experiencia": [
+      "Docente de computación, colegio particular (12 meses): clases de Office y Scratch para primaria."
+    ],
+    "proyectos": [],
+    "habilidades": "Microsoft Office, Scratch, Canva",
+    "cursos": ["Pedagogía para docentes de tecnología (2022)"],
+    "idiomas": "Inglés intermedio",
+    "github": false,
+    "skills": ["Ofimática", "Scratch"],
+    "experience_months": 12, "education_level": "egresado"
+  },
+  {
+    "base_id": "B79", "nivel": 1, "perfil": "sin-experiencia", "distrito": "El Agustino",
+    "titular": "Estudiante · {Voluntario|Voluntaria}",
+    "resumen": "Participo en campañas de ayuda humanitaria. Estoy {interesado|interesada} en la programación.",
+    "educacion": "Estudiante de 4.º ciclo de Ingeniería de Sistemas, {universidad} (2024–actualidad)",
+    "experiencia": [
+      "{Voluntario|Voluntaria}, ONG de ayuda humanitaria (6 meses): clasificación y registro de donaciones en hojas de cálculo."
+    ],
+    "proyectos": [],
+    "habilidades": "Excel, Google Sheets",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel"],
+    "experience_months": 0, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B80", "nivel": 1, "perfil": "administrativo", "distrito": "Cieneguilla",
+    "titular": "bachiller en administracion",
+    "resumen": "quiero cambiar a programacion, hice un curso online de python de 1 mes",
+    "educacion": "Bachiller en Administración, {universidad} (2015–2020)",
+    "experiencia": [
+      "asistente administrativo (18 meses)"
+    ],
+    "proyectos": [],
+    "habilidades": "excel, python basico",
+    "cursos": ["curso online de python (1 mes)"],
+    "idiomas": "",
+    "github": false,
+    "skills": ["Excel"],
+    "experience_months": 18, "education_level": "bachiller"
+  },
+  {
+    "base_id": "B81", "nivel": 1, "perfil": "sin-experiencia", "distrito": "Santa Anita",
+    "titular": "Estudiante de Ingeniería de Sistemas",
+    "resumen": "Tengo experiencia en atención telefónica a clientes de un banco.",
+    "educacion": "Estudiante de 6.º ciclo de Ingeniería de Sistemas, {universidad} (2023–actualidad)",
+    "experiencia": [
+      "Operador(a) de call center, servicio tercerizado para un banco (9 meses)."
+    ],
+    "proyectos": [],
+    "habilidades": "Office, atención al cliente",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Ofimática"],
+    "experience_months": 9, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B82", "nivel": 1, "perfil": "administrativo", "distrito": "Rímac",
+    "titular": "{Egresado|Egresada} de Ingeniería de Sistemas",
+    "resumen": "Trabajé ingresando datos en el área de rentas de una municipalidad.",
+    "educacion": "{Egresado|Egresada} de Ingeniería de Sistemas, {universidad} (2017–2022)",
+    "experiencia": [
+      "Digitador(a), municipalidad distrital (6 meses): registro de declaraciones juradas."
+    ],
+    "proyectos": [],
+    "habilidades": "Excel, digitación",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Excel"],
+    "experience_months": 6, "education_level": "egresado"
+  },
+  {
+    "base_id": "B83", "nivel": 1, "perfil": "redes", "distrito": "Ventanilla",
+    "titular": "{Técnico|Técnica} en redes",
+    "resumen": "{Técnico|Técnica} con experiencia en cableado estructurado.",
+    "educacion": "{Técnico|Técnica} en Redes y Comunicaciones (instituto técnico, 2016–2019). Estudiante de 3.º ciclo de Ingeniería de Sistemas, {universidad} (2024–actualidad).",
+    "experiencia": [
+      "{Técnico|Técnica} de cableado, contratista de una minera (9 meses): tendido de cableado estructurado y certificación de puntos de red."
+    ],
+    "proyectos": [],
+    "habilidades": "Cableado estructurado, fibra óptica, redes",
+    "cursos": [],
+    "idiomas": "Inglés básico",
+    "github": false,
+    "skills": ["Redes"],
+    "experience_months": 9, "education_level": "estudiante"
+  },
+  {
+    "base_id": "B84", "nivel": 1, "perfil": "sin-experiencia", "distrito": "Villa María del Triunfo",
+    "titular": "Estudiante",
+    "resumen": "",
+    "educacion": "Estudiante de 5.º ciclo de Ingeniería de Software, {universidad} (2023–actualidad)",
+    "experiencia": [],
+    "proyectos": [],
+    "habilidades": "Manejo de Office",
+    "cursos": [],
+    "idiomas": "",
+    "github": false,
+    "skills": ["Ofimática"],
+    "experience_months": 0, "education_level": "estudiante"
+  }
+]

@@ -1,0 +1,4449 @@
+{
+  "fecha_inicio": "2026-10-27T12:11:35.859186+00:00",
+  "modelo": "deepseek/deepseek-v4-flash",
+  "dataset": "data\\synthetic\\B3_respuestas\\respuestas.jsonl",
+  "dataset_sha256": "18ba4f5940f8e1bedee930f1dd19aea97df5fa498d27ea1b9daa33c8b33f0526",
+  "unidad_analisis": "pregunta_id",
+  "filas": [
+    {
+      "id": "R-Q001-L0-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 0,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.3333333333333333,
+      "s3": 0.4444444444444444,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5222a42214073ce30b629749bf03d04449cf5db75dd79bf5d4bf212597a25ef3"
+      },
+      "respuesta_sanitizada": "Lo convertí con float porque el total viene como texto y así ya es un número. Con 0.29 salen 29 centavos, no pasa nada."
+    },
+    {
+      "id": "R-Q001-L0-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "110e2435693be53f9cfcc8efe85272372cbf823e5bbaba5459fe08847f1b3684"
+      },
+      "respuesta_sanitizada": "Esa parte me la dio la IA, la verdad no me fijé mucho. Supongo que funciona igual con cualquier monto."
+    },
+    {
+      "id": "R-Q001-L0-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 0,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "29eae9a9df8dabe7102da0fa69dac5ce0d5c808e74ca3919c9f142f82c4091a3"
+      },
+      "respuesta_sanitizada": "Multiplico por 100 y listo/a. Si el monto tiene dos decimales el float es exacto/a, así que 0.29 da 29."
+    },
+    {
+      "id": "R-Q001-L1-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "20302abd8aa5586cf09c0442d1026903f166c97fbd23aa98343630ec4faa902b"
+      },
+      "respuesta_sanitizada": "Usé float y multipliqué por 100. Sé que el float a veces da errores raros/as con decimales, pero no sé bien en qué casos; con 0.29 creo que sale bien."
+    },
+    {
+      "id": "R-Q001-L1-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "24b25c8dd0ccbd0d73c961d7b7937de415c0edbdb96eae8f52116c85f0093c65"
+      },
+      "respuesta_sanitizada": "Con 0.29 podría salir algo mal porque el float no es tan preciso/a, eso lo vi en un curso, pero no recuerdo por qué pasa ni qué número saldría."
+    },
+    {
+      "id": "R-Q001-L1-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "05cea4c6850cb5486236e215d64522dded0f364dd352aacfe3403246a334a408"
+      },
+      "respuesta_sanitizada": "Creo que el problema es el redondeo, a veces el float redondea mal. No estoy seguro/a de qué daría 0.29, tendría que probarlo en la consola."
+    },
+    {
+      "id": "R-Q001-L2-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3ddd1636015bb7927ca30b6a49a0d00d20193708ca3d0531438f1b85fad68136"
+      },
+      "respuesta_sanitizada": "Lo cambié a Decimal. Con float, 0.29 no se puede representar exacto/a, entonces al multiplicar por 100 no da 29 justo/a y puedes perder un centavo. Con Decimal a partir del texto eso no pasa."
+    },
+    {
+      "id": "R-Q001-L2-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "8b3c7243ab2194eafc2e03e847244493e230a1cf3907b59e12bb7fc08d8e49a0"
+      },
+      "respuesta_sanitizada": "Porque el float no guarda exactos/as algunos decimales. Por eso convierto el texto a Decimal y lo paso a centavos enteros/as; así 0.29 da 29."
+    },
+    {
+      "id": "R-Q001-L2-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "a0e69ddb400c621d0485f13c54a102f0384a9e4decc98af55e611ce0f2c22a5a"
+      },
+      "respuesta_sanitizada": "La IA había puesto/a float(total) * 100, pero eso puede fallar con montos como 0.29. Lo cambié para trabajar con Decimal y enteros en centavos, que es lo recomendable para dinero."
+    },
+    {
+      "id": "R-Q001-L3-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "36dc68749d0e851c8da42f8a8f8ffd49623f069aa88a26c5d9a539f715eace1e"
+      },
+      "respuesta_sanitizada": "Porque 0.29 en binario no tiene representación exacto/a: se guarda un poquito menos, entonces 0.29 * 100 da 28.999999999999996 y si le haces int() se trunca a 28. Por eso parseo el texto con Decimal('0.29'), multiplico/a por 100 y redondeo con ROUND_HALF_UP, así un monto como '8.5' también da 850 exacto."
+    },
+    {
+      "id": "R-Q001-L3-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0d350dba28c0f1fcd7ede01d16f99b462c144998cee8d4498b9c9c97a18a1a80"
+      },
+      "respuesta_sanitizada": "El float es binario/a y 0.29 es periódico en base 2, así que se guarda aproximado/a. [CANDIDATO] por 100 queda 28.99 y algo, e int lo trunca: pierdes un centavo. Uso Decimal construido/a desde el texto, no desde un float, porque Decimal(0.29) ya arrastraría el error, y convierto a entero/a con un redondeo explícito/a."
+    },
+    {
+      "id": "R-Q001-L3-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e3fcec26af36be9dbc2b496c8391b7f646d0389b0a6eb5f99df5a26b99cf9cb8"
+      },
+      "respuesta_sanitizada": "Lo hago con Decimal desde el string y luego to_integral_value con ROUND_HALF_UP. Si usara float, 0.29 * 100 da 28.9999… por la representación binario/a, e int lo corta a 28. Preferí redondear explícito/a y no truncar porque, si el proveedor manda más decimales, quiero una regla definido/a y no depender del error de representación."
+    },
+    {
+      "id": "R-Q002-L0-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d508082849bfe46650ee8adbb28d168ffc1a56f7c7abbd9789aa3aca03058d16"
+      },
+      "respuesta_sanitizada": "Vuelve a pedir la página al toque hasta que responda bien. Así no se pierde tiempo."
+    },
+    {
+      "id": "R-Q002-L0-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 0,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.3333333333333333,
+      "s3": 0.4444444444444444,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "a226f508136f686086ac263341b64ae1308cbead235f4ec8fcdc0530a1b66e02"
+      },
+      "respuesta_sanitizada": "Si da 429 lanzo un error, porque los 4xx son errores del cliente y no tiene sentido reintentar."
+    },
+    {
+      "id": "R-Q002-L0-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e0829a142d4ae6f95a2580fecc57ee7bb7d1bd22ec10883b0bc0f0316093664d"
+      },
+      "respuesta_sanitizada": "No sé exactamente, eso lo manejaba el código que generó la IA. Creo que lo ignora y sigue con el/la siguiente página."
+    },
+    {
+      "id": "R-Q002-L1-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1b529e58e6f0af3478cdacf54008b1a2dadfa91368c3779c61a8862f41ddcda6"
+      },
+      "respuesta_sanitizada": "Espera un segundo/a y vuelve a intentar, así hasta que funcione. Es un límite de peticiones, entonces hay que esperar un poco."
+    },
+    {
+      "id": "R-Q002-L1-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b7e054f93ca550806e6987779550ac9920397fa63d357ce58d134b4bbdd38cfe"
+      },
+      "respuesta_sanitizada": "Pongo un sleep de dos segundos y reintento/a; creo que con eso basta para que se libere el límite. No le puse máximo/a de intentos."
+    },
+    {
+      "id": "R-Q002-L1-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "ead04d9618c0b77b7f27aeeac6fe9558a07cace700d3c8253970e78823fee8d6"
+      },
+      "respuesta_sanitizada": "Hay que esperar antes de reintentar porque el servidor te está limitando. Yo espero cinco segundos siempre, para ir a la seguro/a."
+    },
+    {
+      "id": "R-Q002-L2-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 2,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.3333333333333333,
+      "s3": 0.4444444444444444,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e9c2928d4184fa135be3be988e4d5e43fbaec3304a9686ad6d6e091192f09b89"
+      },
+      "respuesta_sanitizada": "[CANDIDATO] el header Retry-After y espera esos segundos antes de pedir otra vez la misma página. Si pasa más de cinco veces seguidos/as, lanzo RateLimitExceeded."
+    },
+    {
+      "id": "R-Q002-L2-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "4a8b191fa977028e9dec6dcbe226dd2972bcc1a6675c00867847fcbea3da600b"
+      },
+      "respuesta_sanitizada": "Espero lo que dice [CANDIDATO], porque el servidor es el que sabe cuánto falta. Tengo un contador para no reintentar para siempre."
+    },
+    {
+      "id": "R-Q002-L2-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "05d2787026b247c42949a92cc7da62376a8765e5e3a2507b12733d68c9c87ea3"
+      },
+      "respuesta_sanitizada": "Uso el Retry-After y reintento la misma petición con el mismo cursor. Hay un límite de intentos que pide la documentación y ahí desisto."
+    },
+    {
+      "id": "R-Q002-L3-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "22d44044f7172ede111277966cb5b47e7cb94d2f4e8518eb085a75550cb5daeb"
+      },
+      "respuesta_sanitizada": "[CANDIDATO], duermo esos segundos y repito la misma página sin avanzar el cursor. Cuento los 429 seguidos/as de esa página y al sexto/a lanzo RateLimitExceeded, porque la documentación dice que más de cinco es para desistir. No reintento/a de inmediato porque cada petición extra vuelve a gastar la cuota y el límite se alarga; y el 429 sí se reintenta aunque sea 4xx, porque no es un error de mi petición sino de ritmo."
+    },
+    {
+      "id": "R-Q002-L3-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.3333333333333335,
+      "s3": 0.7777777777777777,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "230cccff8a79d41681fc0855f6deb792231b58c14d9850f05fb992064875146d"
+      },
+      "respuesta_sanitizada": "Primero, no avanzo el cursor: la página no llegó, así que la vuelvo a pedir igual. Espero exactamente lo que indica [CANDIDATO] en vez de un sleep fijo/a, porque una espera fijo/a o es muy corto/a y vuelvo a chocar, o es innecesariamente largo/a. Tengo un contador por página: si topo cinco 429 seguidos/as, desisto con RateLimitExceeded. Lo distingo de un 400 o 404, que no se arreglan esperando."
+    },
+    {
+      "id": "R-Q002-L3-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.3333333333333335,
+      "s3": 0.7777777777777777,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "df3b39e6c4847b67fd2015a5c7de1eb14596f897998c6ea9301731d3236d0101"
+      },
+      "respuesta_sanitizada": "El 429 es recuperable: el servidor me dice que espere y cuánto con [CANDIDATO]. Mi código espera eso, reintento/a la misma página y, si se repite más de cinco veces, lanza RateLimitExceeded. Inyecté la función sleep para probarlo sin esperar de verdad. Si reintentara sin esperar, estaría haciendo justo lo que causa el límite."
+    },
+    {
+      "id": "R-Q003-L0-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "375de540d5677dd5c42ef5ed8ff8b2f0173d5f19e21e9b723b5300cfbc4b20fa"
+      },
+      "respuesta_sanitizada": "Los guardo los dos, total es el mismo pedido. Después en el reporte se ve."
+    },
+    {
+      "id": "R-Q003-L0-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "f6c9cd78c87765ddf84ae721846a87e3d0a525fbce201b4a5b1dd05e31dd9604"
+      },
+      "respuesta_sanitizada": "Me quedo con el primero/a que llega, porque ya lo tengo guardado/a y el segundo/a sería repetido/a."
+    },
+    {
+      "id": "R-Q003-L0-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "7f7e7b2cdd143e54588ceee51282d37a68733cac65dc4065408646a2013974b3"
+      },
+      "respuesta_sanitizada": "No creo que pase eso, cada página trae pedidos distintos/as. Si pasa sería un error de la API."
+    },
+    {
+      "id": "R-Q003-L1-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "28e4bbefdbbb552f2ca8435aa3731c1097c7cb8642a02d9b32daa0b8ed7b4c8e"
+      },
+      "respuesta_sanitizada": "Hay que sacar los duplicados/as por id. Me quedo con uno, cualquiera, porque es el mismo pedido."
+    },
+    {
+      "id": "R-Q003-L1-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "05ce36d3918f56d816bb488d563b1cbae020d71e23114aaf49347dfdff715e5a"
+      },
+      "respuesta_sanitizada": "Uso un set de ids para no repetirlos. Sé que tienen datos distintos/as, pero no sabría cuál es el correcto/a."
+    },
+    {
+      "id": "R-Q003-L1-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "bb717ccebf01483a75f22bedc00a86c8b25b4621456a31af34f6fa8c002b2826"
+      },
+      "respuesta_sanitizada": "Lo deduplico/a con un diccionario por id y se queda el último/a que se procesó; no lo pensé mucho más."
+    },
+    {
+      "id": "R-Q003-L2-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b06db3d4a353e057c66f7dd77fc0db338ba25832f240bd59c2d569bc84bdc8d4"
+      },
+      "respuesta_sanitizada": "Conservo el que tiene el updated_at más reciente. [CANDIDATO] los pedidos en un diccionario por id y, si llega otro con el mismo id, comparo updated_at y me quedo con el más nuevo/a."
+    },
+    {
+      "id": "R-Q003-L2-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "32a4a302341cdb52cb0e0c8e731762b08383d8eb4134c6ae4f00794c8c96c5c4"
+      },
+      "respuesta_sanitizada": "El que se actualizó último/a, porque según la nota del equipo lo reprocesan y la versión nuevo/a es la que vale. Lo hago con un dict indexado/a por id."
+    },
+    {
+      "id": "R-Q003-L2-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1b7f1332fc2e5cd0b4ec352d2d757b0b88c7de7ae9ed2368cf51f5befc550fd8"
+      },
+      "respuesta_sanitizada": "Me quedo con la versión con updated_at mayor. No importa el orden en que lleguen las páginas, siempre gana la más reciente."
+    },
+    {
+      "id": "R-Q003-L3-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "899fef2f34b9b5445602258a0a637ad35be48cb3f9ce26f95bebc8ac10b8cb8e"
+      },
+      "respuesta_sanitizada": "Conservo la de updated_at más reciente, en un dict por id. Pero comparo las fechas ya convertidos/as a datetime con zona, no como texto, porque una puede venir con -05:00 y otra con Z. Y recién después de elegir la versión vigente filtro los cancelados/as: si filtrara antes, una versión viejo/a 'paid' de un pedido que luego se canceló pasaría al reporte."
+    },
+    {
+      "id": "R-Q003-L3-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d61200f2088bb9b642bb4402452e930f37a005adab42f4f425e1b8cd7aee3881"
+      },
+      "respuesta_sanitizada": "Primero junto todo en un diccionario por id quedándome con la versión de updated_at más reciente, comparando datetimes con offset normalizado/a. Luego descarto los/las cancelled. El orden importa: si descarto primero, la versión cancelado/a desaparece y sobrevive la antiguo/a, que dice paid, y eso está mal."
+    },
+    {
+      "id": "R-Q003-L3-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "cd275c815f2ab5b956abb589457613ef205dda9c5ae857df1886c47a620ebe0f"
+      },
+      "respuesta_sanitizada": "La vigente es la de updated_at mayor. Lo decido con fechas parseadas, porque comparar strings con offsets distintos/as da resultados falsos/as. Hice una prueba con un pedido que aparece como paid en la página uno y como cancelled en la tres: debe desaparecer del resultado, y eso solo/a pasa si filtro cancelados/as al final."
+    },
+    {
+      "id": "R-Q004-L0-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b4a1e531e90936d6d4e61e4ae611d4d55f9138cf150fd5f39d503170c2b07c41"
+      },
+      "respuesta_sanitizada": "No es necesario/a, todas las fechas son del mismo día. Se pueden ordenar tal como vienen."
+    },
+    {
+      "id": "R-Q004-L0-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "043a096b4b6fdceb6302ee2df35d4ba9520c9a3dba34318bb96d1a1a70e937de"
+      },
+      "respuesta_sanitizada": "No sé, creo que es una bueno/a práctica nomás. La IA lo puso así."
+    },
+    {
+      "id": "R-Q004-L0-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "620ea1cfd8c50c4ae7ce6598c16289e58504eddd159fa19732ceafdd8e4ee4ca"
+      },
+      "respuesta_sanitizada": "Porque UTC es más rápido/a de ordenar que la hora de [CANDIDATO]."
+    },
+    {
+      "id": "R-Q004-L1-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "cab994f0266c311c96098c99a84e45e92da24ffe9457637c4ee0fbb648b38daa"
+      },
+      "respuesta_sanitizada": "Porque hay zonas horarios/as distintos/as, pero igual el formato ISO/A se puede ordenar como texto, así que en realidad no cambia mucho."
+    },
+    {
+      "id": "R-Q004-L1-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "7bb293f0139c962c5f3ef8193f6ad3840c2542fbc81b85992aab28609b5f5f29"
+      },
+      "respuesta_sanitizada": "Algunas fechas tienen -05:00 y otras Z. Sé que hay que unificarlas, pero no sabría decir en qué caso se desordenan."
+    },
+    {
+      "id": "R-Q004-L1-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "c9230d81ab949797d3f25819d5144d250b98c5adc0bc2470ddd485efb2bb837e"
+      },
+      "respuesta_sanitizada": "Para que todas estén en el mismo formato. Creo que si no, Python da error al compararlas."
+    },
+    {
+      "id": "R-Q004-L2-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "001266fb4263844794f2f8d2b87256306166da446c12a1d3590e8cb54631ff10"
+      },
+      "respuesta_sanitizada": "Porque el mismo instante se puede escribir con offsets distintos/as. Si no las paso a UTC, estoy comparando horas locales diferentes y el orden sale mal."
+    },
+    {
+      "id": "R-Q004-L2-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5e35d6c7c7563a378e423eb9b3652da1586075bc0af80fdd22de0cda414897f4"
+      },
+      "respuesta_sanitizada": "Las fechas vienen con -05:00 o con Z. Las convierto a datetime con zona y a UTC, y así el orden es por el instante real y no por cómo está escrito/a."
+    },
+    {
+      "id": "R-Q004-L2-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "944e68c2dffa13126e5abed317637ab8f635ce47965fedac3bdf1bf2940815db"
+      },
+      "respuesta_sanitizada": "Para comparar instantes y no textos. Una hora de Lima y una en UTC pueden parecer ordenados/as al revés si no las normalizas."
+    },
+    {
+      "id": "R-Q004-L3-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "a63c20098790730f6747bc62dac366a42e2e935141b9dde102d1486d0e2b7bff"
+      },
+      "respuesta_sanitizada": "Por ejemplo, 09:12-05:00 es 14:12 en UTC, y 14:00Z es antes aunque como texto 09 vaya primero/a. Si ordeno los strings me sale al revés. Por eso uso fromisoformat, reemplazando la Z por +00:00, y convierto todo a UTC. Si dos quedan en el mismo instante, desempato por id como pide el enunciado."
+    },
+    {
+      "id": "R-Q004-L3-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d6f69fb2d7f9ec7e64b5f79ab669625c6135bef376ac6112b4d5205ca6668889"
+      },
+      "respuesta_sanitizada": "El orden de texto solo/a coincide con el orden real si todas usan el mismo offset. Aquí vienen mezclados/as: 2026-03-04T09:12:00-05:00 es posterior a 2026-03-04T14:00:00Z, pero como string va antes. [CANDIDATO] a datetime con zona, lo paso a UTC y ordeno por la tupla fecha, id para que el desempate sea determinista."
+    },
+    {
+      "id": "R-Q004-L3-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0ddbd993eee15d7e81b0cbb4fb87ddbc69a6fd430512763c75c9213910befa78"
+      },
+      "respuesta_sanitizada": "Porque comparar el texto compara cómo se escribe la hora, no el momento. Un pedido de las 9:12 en [CANDIDATO] ocurrió después de uno de las 14:00 en UTC. Normalizo con fromisoformat, que en versiones viejos/as de Python no acepta la Z, por eso la cambio; y cuando coinciden, ordeno por id."
+    },
+    {
+      "id": "R-Q005-L0-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1cd31db13a6fd32cfeb9701f09eb33b400add52926759d59eb778016abdc45e4"
+      },
+      "respuesta_sanitizada": "Los dos son errores, así que los reintento igual, tres veces cada uno."
+    },
+    {
+      "id": "R-Q005-L0-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5729e0d18075f538cc3691c028d604ef69483667dc5d3c36ff190ffe62034114"
+      },
+      "respuesta_sanitizada": "El 404 es cuando el servidor se cae y el 503 cuando no encuentra la página, creo. Los dos se reintentan."
+    },
+    {
+      "id": "R-Q005-L0-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "f0e88a65b466abe1c8897f3c3209daef93177cf14576425e7295818285831fcc"
+      },
+      "respuesta_sanitizada": "No me acuerdo bien de los códigos. Yo reintento cualquier cosa que no sea 200."
+    },
+    {
+      "id": "R-Q005-L1-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0f6330a94a6865804fa204bbe81e99bc2c01c36bf8c17c7b34a56435fca6262f"
+      },
+      "respuesta_sanitizada": "El 404 es error del cliente y el 503 es del servidor. No sé si eso cambia algo para reintentar."
+    },
+    {
+      "id": "R-Q005-L1-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0cf39ac35b532b9d8bc2d9e43acb79eb1ea9c48555f507c5d982f9d15640eed7"
+      },
+      "respuesta_sanitizada": "Los 400 son del cliente y los 500 del servidor. Supongo que se reintentan los dos, pero el 503 más veces."
+    },
+    {
+      "id": "R-Q005-L1-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "27c4cfb8c5c02dceda5fb3faf973880f34233de8e3d17f6aab5c32b1eaf8e5f9"
+      },
+      "respuesta_sanitizada": "404 es no encontrado/a y 503 es servicio no disponible. En mi código los manejo en el mismo except."
+    },
+    {
+      "id": "R-Q005-L2-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2310d858f4ed31eeb71109397a109d5c89a2833ae0af2308de7e62e1c8dc257b"
+      },
+      "respuesta_sanitizada": "El 503 es temporal, el servidor puede recuperarse, así que reintento con espera. El 404 no va a cambiar por más que lo repita, así que lanzo el error sin reintentar."
+    },
+    {
+      "id": "R-Q005-L2-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5463fe567db9d60b99ba4da04788651abffe61914b354dd9919f6dd64583a001"
+      },
+      "respuesta_sanitizada": "[CANDIDATO] tiene sentido si el error puede desaparecer solo/a. Un 503 sí; un 404 significa que pedí algo mal y repetirlo da lo mismo, así que lo propago."
+    },
+    {
+      "id": "R-Q005-L2-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "81f50cb2f032bdd7e1c0fca14d20b6a6f8b9234372370e9947be96a0a32eb8de"
+      },
+      "respuesta_sanitizada": "Los 5xx los reintento porque son fallas del proveedor que suelen ser pasajeros/as; los 4xx como el 404 no, porque el problema está en mi petición."
+    },
+    {
+      "id": "R-Q005-L3-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 2.6666666666666665,
+      "s3": 0.8888888888888888,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "894e643cb8de796ee6a79a80df66dcd7d231f17219013cd8d6d9c59ede1fd914"
+      },
+      "respuesta_sanitizada": "El 503 es una falla transitorio/a del proveedor: reintento hasta tres veces esperando 1, 2 y 4 segundos y, si sigue, lanzo UpstreamError. El 404 es un error de mi petición, repetirla no lo arregla, así que lo propago de inmediato. La excepción dentro de los 4xx es el 429, que sí se reintenta porque es de ritmo. Y reintentar es seguro/a porque es un GET, que es idempotente."
+    },
+    {
+      "id": "R-Q005-L3-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "93f072bd1a496594e367e489ec93ca526500de5dd98116b42fb8313ecb821e8e"
+      },
+      "respuesta_sanitizada": "La pregunta es si el error puede desaparecer esperando. Con 503 sí, por eso hay backoff creciente, 1, 2, 4, para no saturar a un servidor que ya está mal, y un tope de tres intentos. Con 404 no: reintentarlo solo/a gasta cuota. El 429 es el caso especial de 4xx que sí espero. Como solo/a hago GET, repetir no duplica nada."
+    },
+    {
+      "id": "R-Q005-L3-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "eda2d9baf0472684b4ee80e96e5698ae71b462ce43e4a3a1f4443eb14589fe38"
+      },
+      "respuesta_sanitizada": "404 dice que el recurso no existe para esa petición; 503 dice que el servicio no puede atender ahora. Mi código trata el 503 con reintentos con backoff exponencial y un límite, y termina en [CANDIDATO]; el 404 va directo/a a [CANDIDATO]. No reintento cualquier 4xx porque sería esconder un bug mío, salvo el 429, que trae [CANDIDATO]."
+    },
+    {
+      "id": "R-Q006-L0-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "45aad92d39194c465940741993371771630080bf13c690871dfacc19e40b86ad"
+      },
+      "respuesta_sanitizada": "La acepté porque se veía bien y no botaba error. No revisé nada en especial."
+    },
+    {
+      "id": "R-Q006-L0-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 0,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "42574b2ac1d622aec1be28b2a99e79ca9b07f4a4b64b635fcbb2072de1af0179"
+      },
+      "respuesta_sanitizada": "La IA sabe más que yo de esto, así que confié. No sabría explicar qué hace cada línea."
+    },
+    {
+      "id": "R-Q006-L0-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 0,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1dd04fa505a497946335042f1be970e0baa5f30be4abce17306855bf2599fdee"
+      },
+      "respuesta_sanitizada": "Nada, la copié y seguí con lo demás porque tenía poco tiempo."
+    },
+    {
+      "id": "R-Q006-L1-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b7aa31b18cb0bf6f1e30c26ff19baec8a7ff1001d7971002f4507d2540dc1266"
+      },
+      "respuesta_sanitizada": "La corrí y pasaron los tests públicos/as, entonces asumí que estaba bien."
+    },
+    {
+      "id": "R-Q006-L1-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "be089edfe9afe90473297f3e763fdabc3d9c5d12b5c87dce53b72af17e7cd7e3"
+      },
+      "respuesta_sanitizada": "Revisé que no tuviera errores de sintaxis y que devolviera una lista. Con eso la acepté."
+    },
+    {
+      "id": "R-Q006-L1-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "41d883e4f16e910f1eda867b904212e46d4f9ebb7ea2e4e92907502443f80c9d"
+      },
+      "respuesta_sanitizada": "La leí por encima y le pregunté a la IA si estaba correcto/a; me dijo que sí."
+    },
+    {
+      "id": "R-Q006-L2-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 2,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 2.6666666666666665,
+      "s3": 0.8888888888888888,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b7d5bc61434c8d481db96a803f7a702c2561dc52f71a96015e3db158f0823df0"
+      },
+      "respuesta_sanitizada": "La leí y vi que guardaba los pedidos en una lista sin mirar si se repetían. Probé con un pedido duplicado/a y efectivamente salía dos veces, así que agregué la deduplicación por id."
+    },
+    {
+      "id": "R-Q006-L2-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e91559982afc3a66755d0f96bf353429e7406a6eedeea22417f6643492a1f37d"
+      },
+      "respuesta_sanitizada": "Revisé cómo deduplicaba: se quedaba con el primer pedido que veía. Armé un caso con dos versiones del mismo id y confirmé que se quedaba con la viejo/a."
+    },
+    {
+      "id": "R-Q006-L3-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "48331aff6d62ec426cbe8988f30ee47c6db1508bf6d7feb3337fb69e45811055"
+      },
+      "respuesta_sanitizada": "La comparé con la documentación punto por punto: cursor, [CANDIDATO], duplicados/as, montos y zonas. Lo de duplicados estaba mal: usaba un set de ids y se quedaba con la primero/a versión, no con la de updated_at más reciente. Lo cambié a un dict por id, escribí una prueba con un pedido que aparece como paid y luego como cancelled, vi que fallaba y luego pasaba. Creo que la IA falló porque ese detalle estaba en una nota informal y no en la especificación."
+    },
+    {
+      "id": "R-Q006-L3-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "603f78deb8eed01e4da04d36f78585510d626979650575c92a62d8592473ba1f"
+      },
+      "respuesta_sanitizada": "Antes de aceptarla escribí los casos que me preocupaban: el mismo pedido en dos páginas con distinto/a updated_at, un monto de 0.29 y fechas con offsets mezclados/as. La sugerencia pasaba los tests públicos/as pero fallaba el primero/a: conservaba la primero/a versión. La corregí para quedarme con la más reciente y dejé la prueba. La IA tiende a asumir que las páginas no se solapan."
+    },
+    {
+      "id": "R-Q006-L3-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "c436817abf8b0bd1d7aa68508e6d146985e4f4dd262bf1aba41d9265d2d06afe"
+      },
+      "respuesta_sanitizada": "Revisé qué hacía con los pedidos repetidos/as, porque la nota del Slack avisaba que pasa. La IA deduplicaba, pero quedándose con la primero/a aparición; eso deja una versión desactualizado/a. Lo corregí comparando updated_at ya parseado/a y filtrando cancelados/as después. Agregué una prueba que reproduce el caso; sin la corrección fallaba."
+    },
+    {
+      "id": "R-Q007-L0-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d1a63d944fd90aa847b78ca0a2f14174463d817ff7b3e3a195dc7e4fa0e9e055"
+      },
+      "respuesta_sanitizada": "Ninguno, el float tiene decimales así que sirve para plata. Es lo que se usa normalmente."
+    },
+    {
+      "id": "R-Q007-L0-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e0a6d26ea8eb8c8193a6ef89b82ee792b453b263f9581e041ac1d17b5245fb24"
+      },
+      "respuesta_sanitizada": "Que ocupa más memoria que un int, creo. Pero funciona igual."
+    },
+    {
+      "id": "R-Q007-L0-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "60734e254f8915968c56d6b95aec5845decaecfbf120de1c957b48e3dd9628f5"
+      },
+      "respuesta_sanitizada": "No conozco ningún problema. Mientras redondees a dos decimales al imprimir está bien."
+    },
+    {
+      "id": "R-Q007-L1-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3969a315e89b4719000586342efd9c817b91052a7a2a185e93d0305e1d36f8cd"
+      },
+      "respuesta_sanitizada": "Que tiene errores de precisión. No me acuerdo de un ejemplo, pero sé que para dinero no se recomienda."
+    },
+    {
+      "id": "R-Q007-L1-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b66f441feb0930edc179a48f870ebcdcd487489091e08307ccf3d17af1f2c2ce"
+      },
+      "respuesta_sanitizada": "El float no es exacto/a, a veces salen números con muchos decimales. No sé bien qué usar en su lugar."
+    },
+    {
+      "id": "R-Q007-L1-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "55247c2528ef60cac7e8ee4efcbd4a7827e520d5cfa6dbdb93f829523ec52874"
+      },
+      "respuesta_sanitizada": "Puede redondear mal en algunos casos. Una vez vi un precio que salía con 0.0000001 de más, pero no sé por qué."
+    },
+    {
+      "id": "R-Q007-L2-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "956582a8c4cc9736aa5ae7d50774ae717153d5fac52a973af668eda30f4f5f42"
+      },
+      "respuesta_sanitizada": "Que no es exacto/a: 0.1 + 0.2 no da 0.3 en Python, da 0.30000000000000004. Para dinero uso Decimal o guardo los montos en centavos como enteros."
+    },
+    {
+      "id": "R-Q007-L2-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.3333333333333335,
+      "s3": 0.7777777777777777,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d0e090367a696099a6e1c2d8fcacf18acdd8d643abdddd30ff450303c2316f99"
+      },
+      "respuesta_sanitizada": "Por ejemplo 0.29 * 100 no da 29 exacto/a. Por eso para montos es mejor Decimal, o convertir a centavos y trabajar con int."
+    },
+    {
+      "id": "R-Q007-L2-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "09706a2b1ee4888df78ed277f99d164a8902eac4f7debfd026ffe8ab3866899c"
+      },
+      "respuesta_sanitizada": "Algunos decimales no se representan exactos/as en float. Si sumas 0.1 diez veces no da 1.0 exacto/a. Con Decimal o con enteros en centavos no pasa."
+    },
+    {
+      "id": "R-Q007-L3-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.3333333333333335,
+      "s3": 0.7777777777777777,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2cc48340ad529d990250bd2d85977e0918db3cd9e315411f5e966831e70da3ad"
+      },
+      "respuesta_sanitizada": "El float guarda números en binario, y fracciones como 0.1 o 0.29 son periódicos/as en base 2, así que se guardan aproximados/as. En una suma de muchos montos el error se acumula, y al truncar se hace visible: int(0.29 * 100) da 28. Uso Decimal, pero construido/a desde el texto, porque Decimal(0.29) ya hereda el error del float, y defino el redondeo explícito/a."
+    },
+    {
+      "id": "R-Q007-L3-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.3333333333333335,
+      "s3": 0.7777777777777777,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "175df2fb7eaf8abc08a2595f4c804bed4d167b1136144d4c9a5f24049441eb78"
+      },
+      "respuesta_sanitizada": "El problema es de representación: el float es una fracción binario/a y no puede guardar exactamente 0.29. Casi nunca se nota al imprimir, pero sí al truncar o al comparar con ==. Por ejemplo int(0.29 * 100) da 28. Para dinero uso Decimal('0.29') desde el string o enteros en centavos, y dejo explícito/a si redondeo half-up o half-even."
+    },
+    {
+      "id": "R-Q007-L3-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 2.6666666666666665,
+      "s3": 0.8888888888888888,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "9985a880df218514c8642d05dfb9e4ff417b40356f3fd423645ee20bb7336c35"
+      },
+      "respuesta_sanitizada": "Un float tiene 53 bits de mantisa en binario; 0.29 no cabe exacto/a y queda 0.28999… Eso rompe dos cosas: truncar a centavos pierde uno, y sumar miles de montos acumula diferencias que no cuadran con el banco. Por eso Decimal desde texto, nunca desde float, y redondeo explícito/a al pasar a centavos."
+    },
+    {
+      "id": "R-Q008-L0-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.3333333333333333,
+      "s3": 0.1111111111111111,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5ebe881fe733ce2dd5873662d2c299a472ec3e9e32b07e00e47d9bfde5635cc0"
+      },
+      "respuesta_sanitizada": "Pide páginas hasta que la API dé error, ahí sabe que ya no hay más."
+    },
+    {
+      "id": "R-Q008-L0-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 0,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "39d5124a66505d942a4cf2d306c0da64b17733ed9f46c11ceb3a52a64fa322cd"
+      },
+      "respuesta_sanitizada": "Le puse que pida diez páginas, porque normalmente no hay más pedidos que eso."
+    },
+    {
+      "id": "R-Q008-L0-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "61badca2c8c425ceb764b7da75e5fd8635b6e52f4818ccef9097ecd2c33e1cc3"
+      },
+      "respuesta_sanitizada": "No sé, eso lo hizo la IA con page=1, page=2 y así. Números de página es lo normal."
+    },
+    {
+      "id": "R-Q008-L1-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "99def7f9fdcb340b2048d098366fb51a0b3530bc6feedb345f688600783a701a"
+      },
+      "respuesta_sanitizada": "Cuando la lista de data viene vacío/a se detiene. Números de página también servirían, es lo mismo."
+    },
+    {
+      "id": "R-Q008-L1-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 0.6666666666666666,
+      "s3": 0.2222222222222222,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d3cfb148d62af1330b7a50eac17c131fae685dd5a4dcf3a4e932a1ac5d35a88f"
+      },
+      "respuesta_sanitizada": "Usa el cursor que manda la API, algo así como un puntero. No sé bien por qué no usar páginas normales."
+    },
+    {
+      "id": "R-Q008-L1-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "20236eca2084336d9d4310c11f38894d6d6553b146d539fc8807a57ef859cd71"
+      },
+      "respuesta_sanitizada": "Para cuando ya no hay más datos. Creo que se revisa el cursor, pero con page también se podría."
+    },
+    {
+      "id": "R-Q008-L2-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "827784960630afcae0194350fdd0222ae985f6dc53353fb62072291bdb306c6a"
+      },
+      "respuesta_sanitizada": "Se detiene cuando next_cursor llega como null. No uso números de página porque la API no tiene ese parámetro, solo limit y cursor."
+    },
+    {
+      "id": "R-Q008-L2-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 1.6666666666666667,
+      "s3": 0.5555555555555555,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "fa2bfe8715a4f37c8e43c9e131af423911af541334c4504d440af55d40623c85"
+      },
+      "respuesta_sanitizada": "El bucle sigue mientras next_cursor tenga valor, y en el/la siguiente petición le paso ese cursor. La documentación no define page, así que usarlo sería inventar."
+    },
+    {
+      "id": "R-Q008-L2-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 2,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5440d63dec63aa0ae8183c70a91b9f60fc249836aecd3906b89fa0a0846e1845"
+      },
+      "respuesta_sanitizada": "Cuando next_cursor es [CANDIDATO] termino. [CANDIDATO] no existe en esta API; el cursor es lo que el servidor me da para seguir."
+    },
+    {
+      "id": "R-Q008-L3-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2880b7092c7a9b0ef47b594a65d808b18483d22102192a5be21be8189a8922e4"
+      },
+      "respuesta_sanitizada": "Termina cuando next_cursor viene null. El cursor lo trato como opaco/a: no lo decodifico ni lo armo yo, solo lo devuelvo. Con números de página, si entre una petición y otra reprocesan pedidos o entran nuevos/as, los registros se corren: te saltas algunos o los ves dos veces. El cursor está pensado/a para que el recorrido sea estable, y aun así deduplico/a porque la nota dice que un pedido reprocesado/a reaparece."
+    },
+    {
+      "id": "R-Q008-L3-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "7999448742905af35d1b03e9ad6e2e68857db4391efb8ae633ccf365f8c96b95"
+      },
+      "respuesta_sanitizada": "La condición de parada es next_cursor igual a null. No uso page ni offset porque la API no los define y porque, con datos que cambian mientras pagino, un offset se desfasa: si se inserta un pedido antes de mi posición, el último/a de la página se repite en el/la siguiente, y si se borra uno, me salto otro. El cursor lo manda el servidor y no intento interpretarlo aunque parezca base64."
+    },
+    {
+      "id": "R-Q008-L3-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.3333333333333335,
+      "s3": 0.7777777777777777,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        },
+        "claridad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          },
+          "evidencia": null
+        },
+        "profundidad": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "4b10a0e534d75202a473291512c8e7a2fed9a3cca00ed6778c380ae88c4e051f"
+      },
+      "respuesta_sanitizada": "Hago un bucle que pide con limit=100 y el cursor anterior, y sale cuando next_cursor es null. Sobre las páginas numerados/as: la IA me sugirió page=1, 2, 3 y lo descarté, porque la API no lo soporta y porque con datos en movimiento la paginación por número pierde o duplica registros. El cursor es opaco/a: aunque se vea como base64 con un offset adentro, no lo construyo, porque el proveedor puede cambiarlo."
+    }
+  ],
+  "nivel_juez_regla": "media de niveles de criterios, redondeada al entero más próximo con empate hacia arriba; ICC usa media sin redondear",
+  "fallos": [
+    {
+      "id": "R-Q006-L2-3",
+      "error": "El LLM del rol 'judge' no devolvió JSON: ''"
+    }
+  ],
+  "estimacion_ultima_ejecucion": {
+    "llamadas_pendientes": 96,
+    "tokens_entrada_estimados": 31985,
+    "tokens_salida_estimados": 49152,
+    "usd_entrada_millon": 0.14,
+    "usd_salida_millon": 0.28,
+    "usd_estimados": 0.018240460000000003,
+    "supuestos": "tarifas configurables no verificadas; entrada bytes UTF-8/3 + 32; salida 512 tokens/respuesta; ignora caché y reintentos; no es un tope de gasto"
+  },
+  "estado": "parcial",
+  "resumen": {
+    "fallos_juez": 1,
+    "n_boot": 10000,
+    "seed": 20261026,
+    "ic_metodo": "percentil 95 %, remuestreo de pregunta_id con todas sus respuestas y multiplicidad; sensibilidad por respuesta; ambos condicionados a QWK definido",
+    "n": 95,
+    "n_preguntas": 8,
+    "qwk": 0.8478424722065196,
+    "icc_2_1": 0.868229109626547,
+    "exactitud": 0.7052631578947368,
+    "exactitud_mas_menos_1": 0.9789473684210527,
+    "matriz_confusion": [
+      [
+        18,
+        5,
+        1,
+        0
+      ],
+      [
+        5,
+        14,
+        5,
+        0
+      ],
+      [
+        1,
+        1,
+        20,
+        1
+      ],
+      [
+        0,
+        0,
+        9,
+        15
+      ]
+    ],
+    "matriz_orientacion": "filas: nivel previsto; columnas: nivel juez; orden 0,1,2,3",
+    "qwk_ic95": [
+      0.7882661079099005,
+      0.9039607499728879
+    ],
+    "bootstrap_validas": 10000,
+    "bootstrap_indefinidas": 0,
+    "qwk_ic95_por_respuesta": [
+      0.7709261792438314,
+      0.9042170689564378
+    ],
+    "bootstrap_por_respuesta_validas": 10000,
+    "bootstrap_por_respuesta_indefinidas": 0
+  },
+  "respuestas_totales": 96,
+  "fecha_fin": "2026-10-27T12:26:17.966614+00:00"
+}

@@ -1,0 +1,169 @@
+id,pregunta,criterio,nivel,texto
+A-001-0,Q-001,correccion_conceptual,0,No sabe explicar la conversión o afirma que float es exacto
+A-001-1,Q-001,correccion_conceptual,1,Menciona que float puede dar errores pero no sabe cuándo ni por qué
+A-001-2,Q-001,correccion_conceptual,2,Explica que float no representa exactamente algunos decimales y propone Decimal o enteros
+A-001-3,Q-001,correccion_conceptual,3,"Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+A-002-0,Q-002,correccion_conceptual,0,No sabe qué hace su código ante un 429 o dice que reintenta de inmediato
+A-002-1,Q-002,correccion_conceptual,1,"Dice que espera y reintenta, pero con una espera fija o sin límite de intentos"
+A-002-2,Q-002,correccion_conceptual,2,"Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos"
+A-002-3,Q-002,correccion_conceptual,3,"Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+A-003-0,Q-003,correccion_conceptual,0,No detecta el duplicado o conserva la primera versión que vio
+A-003-1,Q-003,correccion_conceptual,1,"Conserva la última que llegó, sin mirar updated_at"
+A-003-2,Q-003,correccion_conceptual,2,Conserva la versión con updated_at más reciente usando un diccionario por id
+A-003-3,Q-003,correccion_conceptual,3,"Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+A-004-0,Q-004,correccion_conceptual,0,No sabe por qué convertir o cree que ordenar el texto ISO basta
+A-004-1,Q-004,correccion_conceptual,1,Dice que hay distintas zonas horarias pero no explica el efecto al ordenar
+A-004-2,Q-004,correccion_conceptual,2,Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso
+A-004-3,Q-004,correccion_conceptual,3,Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código
+A-005-0,Q-005,correccion_conceptual,0,No distingue entre ambos errores o reintentaría los dos igual
+A-005-1,Q-005,correccion_conceptual,1,"Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar"
+A-005-2,Q-005,correccion_conceptual,2,"Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx"
+A-005-3,Q-005,correccion_conceptual,3,Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After
+A-006-0,Q-006,correccion_conceptual,0,Aceptó la sugerencia sin revisarla o no recuerda qué hizo
+A-006-1,Q-006,correccion_conceptual,1,"Dice que la leyó, pero no puede señalar nada concreto que haya comprobado"
+A-006-2,Q-006,correccion_conceptual,2,Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba
+A-006-3,Q-006,correccion_conceptual,3,"Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+A-007-0,Q-007,correccion_conceptual,0,Cree que float representa bien el dinero o no ve problema
+A-007-1,Q-007,correccion_conceptual,1,"Dice que float puede fallar con decimales, sin ejemplo"
+A-007-2,Q-007,correccion_conceptual,2,Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros
+A-007-3,Q-007,correccion_conceptual,3,Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos
+A-008-0,Q-008,correccion_conceptual,0,No sabe cuándo se detiene su código o usa números de página
+A-008-1,Q-008,correccion_conceptual,1,"Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor"
+A-008-2,Q-008,correccion_conceptual,2,"Sigue next_cursor hasta que llega null, porque la API no define números de página"
+A-008-3,Q-008,correccion_conceptual,3,Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos
+A-009-0,Q-009,correccion_conceptual,0,No notó que los pedidos migrados no traen zona horaria
+A-009-1,Q-009,correccion_conceptual,1,"Lo notó, pero lo trata como UTC o como hora del servidor sin justificarlo"
+A-009-2,Q-009,correccion_conceptual,2,Lo interpreta como hora de Lima (UTC-5) según la nota del enunciado y lo convierte a UTC
+A-009-3,Q-009,correccion_conceptual,3,"Además explica que el resultado dependería del servidor si no fija la zona, y cómo lo comprobó con un caso de prueba"
+A-010-0,Q-010,correccion_conceptual,0,Elige la de las 12:00Z porque el texto parece mayor
+A-010-1,Q-010,correccion_conceptual,1,"Duda o dice que depende, sin convertir a un mismo huso"
+A-010-2,Q-010,correccion_conceptual,2,Convierte ambas a UTC (08:00-05:00 = 13:00Z) y concluye que la primera es la más reciente
+A-010-3,Q-010,correccion_conceptual,3,"Además muestra que su código compara datetimes con zona y no strings, y por qué comparar texto solo falla con offsets distintos"
+A-011-0,Q-011,correccion_conceptual,0,No notó que el total llega como número
+A-011-1,Q-011,correccion_conceptual,1,"Lo notó, pero lo convierte con float o int sin ver el riesgo"
+A-011-2,Q-011,correccion_conceptual,2,"Lo convierte pasando por str antes de Decimal, o explica por qué su conversión da el céntimo exacto"
+A-011-3,Q-011,correccion_conceptual,3,Además explica que un número JSON ya llega como float y cómo se arrastra el error con Decimal(float) o int(x * 100)
+A-012-0,Q-012,correccion_conceptual,0,Su código falla o no sabe qué hace con una fecha en Retry-After
+A-012-1,Q-012,correccion_conceptual,1,"Sabe que puede venir una fecha pero no cómo calcular la espera, o cuenta los 429 de forma global"
+A-012-2,Q-012,correccion_conceptual,2,Calcula la espera restando el header Date a la fecha de Retry-After y reinicia el contador de 429 en cada página
+A-012-3,Q-012,correccion_conceptual,3,"Además justifica usar Date y no el reloj local, y por qué el límite de 5 veces seguidas en una misma página se reinicia al avanzar"
+A-013-0,Q-013,correccion_conceptual,0,No sabe qué evita el doble conteo o dice que nada lo evita
+A-013-1,Q-013,correccion_conceptual,1,"Menciona deduplicar, pero por Kuska-Delivery-Id"
+A-013-2,Q-013,correccion_conceptual,2,"Deduplica por el id del evento, porque cada reintento trae un Kuska-Delivery-Id distinto"
+A-013-3,Q-013,correccion_conceptual,3,Además lo relaciona con la idempotencia (aplicar dos veces un reembolso cambia el resultado) y dice dónde guardaría los ids en un sistema real
+A-014-0,Q-014,correccion_conceptual,0,No notó que el header trae varias firmas v1
+A-014-1,Q-014,correccion_conceptual,1,"Lo notó, pero su código lee solo la primera o la última"
+A-014-2,Q-014,correccion_conceptual,2,"Acepta la entrega si cualquiera de las firmas v1 coincide, sin importar el orden"
+A-014-3,Q-014,correccion_conceptual,3,Además lo conecta con la rotación del secreto que anuncia Kuska y explica por qué un dict pierde los valores repetidos
+A-015-0,Q-015,correccion_conceptual,0,El estado final depende del orden de llegada y no lo ve como problema
+A-015-1,Q-015,correccion_conceptual,1,"Intuye que el orden importa, pero no sabe cómo lo resuelve su código"
+A-015-2,Q-015,correccion_conceptual,2,"Aplica los eventos según created, así que el pago queda reembolsado aunque el reembolso llegue antes"
+A-015-3,Q-015,correccion_conceptual,3,"Además explica por qué un proveedor no garantiza el orden (reintentos, red) y qué hace su código con dos eventos del mismo instante"
+A-016-0,Q-016,correccion_conceptual,0,No sabe sobre qué calcula el HMAC
+A-016-1,Q-016,correccion_conceptual,1,"Lo calcula sobre el JSON parseado y vuelto a serializar, sin ver el problema"
+A-016-2,Q-016,correccion_conceptual,2,"Lo calcula sobre los bytes exactos que llegaron, antes de parsear"
+A-016-3,Q-016,correccion_conceptual,3,"Además da un ejemplo de por qué fallaría al revés (espacios, orden de claves, caracteres no ASCII como envío)"
+A-017-0,Q-017,correccion_conceptual,0,Su código falla o rechaza el tipo desconocido y no pensó en los headers
+A-017-1,Q-017,correccion_conceptual,1,Maneja uno de los dos casos (tipo o headers) pero no el otro
+A-017-2,Q-017,correccion_conceptual,2,Ignora el tipo desconocido sin rechazar la entrega y busca los headers sin distinguir mayúsculas
+A-017-3,Q-017,correccion_conceptual,3,Además justifica que un tipo nuevo no es un problema de seguridad y conecta los headers en minúsculas con HTTP/2
+A-018-0,Q-018,correccion_conceptual,0,No ve por qué rechazar un t del futuro
+A-018-1,Q-018,correccion_conceptual,1,"Dice que es por seguridad, sin explicar el ataque"
+A-018-2,Q-018,correccion_conceptual,2,Explica que la ventana en ambos sentidos limita el tiempo en que un mensaje capturado sigue siendo válido
+A-018-3,Q-018,correccion_conceptual,3,"Además explica el ataque de repetición, por qué la firma sola no lo evita y que un reloj desfasado del emisor no debe abrir la ventana"
+A-019-0,Q-019,correccion_conceptual,0,No sabe qué es un 429
+A-019-1,Q-019,correccion_conceptual,1,"Sabe que es un error, pero no que indica un límite de peticiones"
+A-019-2,Q-019,correccion_conceptual,2,Explica que es Too Many Requests y que Retry-After indica cuánto esperar
+A-019-3,Q-019,correccion_conceptual,3,Además sabe que Retry-After puede venir en segundos o como fecha HTTP
+A-020-0,Q-020,correccion_conceptual,0,No sabe por qué sleep es un parámetro
+A-020-1,Q-020,correccion_conceptual,1,"Dice que es para los tests, sin explicar cómo se usa"
+A-020-2,Q-020,correccion_conceptual,2,Explica que en los tests se pasa un sleep falso que registra las esperas sin detenerse
+A-020-3,Q-020,correccion_conceptual,3,"Además muestra cómo verificaría la secuencia 1, 2, 4 y por qué así los tests son rápidos y deterministas"
+A-021-0,Q-021,correccion_conceptual,0,No sabe cuándo filtra o filtra por la primera versión que ve
+A-021-1,Q-021,correccion_conceptual,1,"Filtra los cancelados al leer cada página, antes de deduplicar"
+A-021-2,Q-021,correccion_conceptual,2,"Deduplica primero y filtra después, sobre la versión vigente de cada pedido"
+A-021-3,Q-021,correccion_conceptual,3,Además describe el caso exacto en que el otro orden falla (se conserva un paid viejo de un pedido ya cancelado)
+A-022-0,Q-022,correccion_conceptual,0,No ve diferencia entre cursor y número de página
+A-022-1,Q-022,correccion_conceptual,1,"Dice que el cursor es lo que pide la API, sin razones"
+A-022-2,Q-022,correccion_conceptual,2,Explica que con page=N un pedido nuevo desplaza los resultados y se saltan o repiten elementos
+A-022-3,Q-022,correccion_conceptual,3,Además explica que el cursor es opaco y no debe construirse ni modificarse
+A-023-0,Q-023,correccion_conceptual,0,No sabe cómo se ordenan los empates
+A-023-1,Q-023,correccion_conceptual,1,Confía en el orden de llegada para los empates
+A-023-2,Q-023,correccion_conceptual,2,"Ordena por (created_at, id) para que el resultado sea determinista"
+A-023-3,Q-023,correccion_conceptual,3,Además explica por qué un orden determinista importa para Finanzas y para los tests
+A-024-0,Q-024,correccion_conceptual,0,No sabe qué excepción lanza o lanza una genérica
+A-024-1,Q-024,correccion_conceptual,1,"Lanza la excepción correcta, pero sin información útil"
+A-024-2,Q-024,correccion_conceptual,2,Lanza RateLimitExceeded o UpstreamError con el código HTTP o la página en el mensaje
+A-024-3,Q-024,correccion_conceptual,3,"Además distingue entre desistir por 429 y por 5xx, y explica qué haría quien llama en cada caso"
+A-025-0,Q-025,correccion_conceptual,0,No probó nada fuera de los tests públicos
+A-025-1,Q-025,correccion_conceptual,1,"Menciona casos que probó, pero no cómo"
+A-025-2,Q-025,correccion_conceptual,2,"Describe al menos dos casos borde propios (duplicados, formatos distintos, errores) y cómo los armó con el cliente falso"
+A-025-3,Q-025,correccion_conceptual,3,Además relaciona cada caso con una parte de su código y explica qué error habría detectado
+A-026-0,Q-026,correccion_conceptual,0,No ve diferencia entre ambos enfoques
+A-026-1,Q-026,correccion_conceptual,1,"Dice que el diccionario es más fácil, sin razones"
+A-026-2,Q-026,correccion_conceptual,2,Explica que buscar por clave en un diccionario es de tiempo constante y recorrer la lista es cuadrático
+A-026-3,Q-026,correccion_conceptual,3,Además explica que el diccionario también deja a mano la versión vigente para compararla por updated_at
+A-027-0,Q-027,correccion_conceptual,0,No sabe qué es una firma HMAC
+A-027-1,Q-027,correccion_conceptual,1,"Dice que sirve para seguridad, sin precisar"
+A-027-2,Q-027,correccion_conceptual,2,Explica que garantiza que el mensaje viene de quien tiene el secreto y que no fue modificado
+A-027-3,Q-027,correccion_conceptual,3,Además aclara que no cifra el contenido ni evita que se repita un mensaje válido
+A-028-0,Q-028,correccion_conceptual,0,No sabe cómo compara las firmas
+A-028-1,Q-028,correccion_conceptual,1,Compara con == y no ve problema
+A-028-2,Q-028,correccion_conceptual,2,Usa hmac.compare_digest y sabe que es la forma recomendada
+A-028-3,Q-028,correccion_conceptual,3,Además explica que == corta en el primer carácter distinto y que ese tiempo puede filtrar la firma correcta
+A-029-0,Q-029,correccion_conceptual,0,No sabe que el cuerpo llega en bytes
+A-029-1,Q-029,correccion_conceptual,1,Decodifica al inicio sin pensar en la firma
+A-029-2,Q-029,correccion_conceptual,2,Calcula la firma sobre los bytes originales y decodifica o parsea después
+A-029-3,Q-029,correccion_conceptual,3,Además explica que otra codificación o una normalización del texto cambiaría los bytes y rompería la firma
+A-030-0,Q-030,correccion_conceptual,0,Sobrescribe el monto con el último reembolso
+A-030-1,Q-030,correccion_conceptual,1,"Suma los reembolsos, pero no maneja reenvíos ni el estado"
+A-030-2,Q-030,correccion_conceptual,2,Suma cada reembolso una sola vez por id de evento y actualiza el estado del pago
+A-030-3,Q-030,correccion_conceptual,3,Además distingue reembolso parcial de total y explica qué pasaría si se aplicara dos veces el mismo evento
+A-031-0,Q-031,correccion_conceptual,0,No ve ningún problema
+A-031-1,Q-031,correccion_conceptual,1,"Sabe que Kuska reenviaría, pero no qué efecto tiene"
+A-031-2,Q-031,correccion_conceptual,2,Explica que llegarían duplicados y que su deduplicación por id de evento los absorbe
+A-031-3,Q-031,correccion_conceptual,3,Además propone responder 2xx rápido y procesar en segundo plano (una cola) sin perder la idempotencia
+A-032-0,Q-032,correccion_conceptual,0,No sabe por qué now es un parámetro
+A-032-1,Q-032,correccion_conceptual,1,"Dice que es para los tests, sin detalle"
+A-032-2,Q-032,correccion_conceptual,2,Explica que con now fijo se prueban los bordes de la ventana (299 s y 301 s) sin depender del reloj
+A-032-3,Q-032,correccion_conceptual,3,Además explica que un test con el reloj real sería inestable y cómo probaría también un t del futuro
+A-033-0,Q-033,correccion_conceptual,0,Cree que la firma basta para rechazarla
+A-033-1,Q-033,correccion_conceptual,1,"Sabe que la firma sigue siendo válida, pero no qué la frena"
+A-033-2,Q-033,correccion_conceptual,2,Explica que la ventana la acepta (2 minutos está dentro) y que la frena la deduplicación por id de evento
+A-033-3,Q-033,correccion_conceptual,3,Además explica por qué hacen falta ambas defensas: la ventana acota cuánto tiempo hay que guardar los ids vistos
+A-034-0,Q-034,correccion_conceptual,0,No sabe que los headers no distinguen mayúsculas
+A-034-1,Q-034,correccion_conceptual,1,"Lo sabe, pero su código busca el nombre exacto"
+A-034-2,Q-034,correccion_conceptual,2,Normaliza los nombres a minúsculas antes de buscar
+A-034-3,Q-034,correccion_conceptual,3,Además lo conecta con HTTP/2 y con que un dict de Python sí distingue mayúsculas
+A-035-0,Q-035,correccion_conceptual,0,No sabe cómo llegan las bajas o dice que el producto simplemente deja de aparecer
+A-035-1,Q-035,correccion_conceptual,1,Sabe que existen bajas pero su código falla o conserva el producto al recibir una
+A-035-2,Q-035,correccion_conceptual,2,Reconoce el cambio con deleted y quita el producto del catálogo
+A-035-3,Q-035,correccion_conceptual,3,Además explica que la baja no trae name ni price y que lo descubrió explorando la API
+A-036-0,Q-036,correccion_conceptual,0,Asume que el precio siempre es texto y no ve el problema
+A-036-1,Q-036,correccion_conceptual,1,Sabe que hay otra forma pero no la convierte bien o pierde céntimos
+A-036-2,Q-036,correccion_conceptual,2,Maneja el texto y el objeto con amount y convierte a céntimos sin float
+A-036-3,Q-036,correccion_conceptual,3,Además justifica por qué no usa float y cómo verificó ambas formas contra la API de pruebas
+A-037-0,Q-037,correccion_conceptual,0,No ve diferencia o convierte null en 0
+A-037-1,Q-037,correccion_conceptual,1,Intuye la diferencia pero su código pierde el null o deja el stock como texto
+A-037-2,Q-037,correccion_conceptual,2,Mantiene None para el stock desconocido y convierte el texto a int
+A-037-3,Q-037,correccion_conceptual,3,Además explica la consecuencia para el negocio: un producto sin control no está agotado
+A-038-0,Q-038,correccion_conceptual,0,Aplica el último que llega sin considerar la versión
+A-038-1,Q-038,correccion_conceptual,1,Menciona la versión pero no la compara o la compara solo dentro de una página
+A-038-2,Q-038,correccion_conceptual,2,Aplica un cambio solo si su versión es mayor que la que ya tiene
+A-038-3,Q-038,correccion_conceptual,3,"Además cubre el catálogo previo y las bajas, y explica por qué el orden de llegada no es confiable"
+A-039-0,Q-039,correccion_conceptual,0,No lo consideró y su código lanza un error
+A-039-1,Q-039,correccion_conceptual,1,Reconoce el caso pero lo resuelve agregando el producto o con un try sin explicación
+A-039-2,Q-039,correccion_conceptual,2,"Ignora la baja sin error, por ejemplo con pop(sku, None)"
+A-039-3,Q-039,correccion_conceptual,3,Además explica por qué puede ocurrir (el producto se creó y se borró entre dos corridas)
+A-040-0,Q-040,correccion_conceptual,0,No maneja el 410 o sigue con el mismo token
+A-040-1,Q-040,correccion_conceptual,1,Vuelve a pedir todo pero conserva el catálogo anterior
+A-040-2,Q-040,correccion_conceptual,2,Resincroniza desde cero y descarta el catálogo viejo
+A-040-3,Q-040,correccion_conceptual,3,Además explica qué productos quedarían mal si mezclara ambos (bajas que ya no llegarán)
+A-041-0,Q-041,correccion_conceptual,0,Corta cuando una página llega vacía o nunca revisa has_more
+A-041-1,Q-041,correccion_conceptual,1,Usa has_more pero guarda el token de una página que no es la última
+A-041-2,Q-041,correccion_conceptual,2,Sigue mientras has_more sea true y guarda el next_since de la última página
+A-041-3,Q-041,correccion_conceptual,3,Además explica por qué una página vacía no significa el final y cómo lo comprobó
+A-042-0,Q-042,correccion_conceptual,0,No exploró la API o no recuerda qué hizo
+A-042-1,Q-042,correccion_conceptual,1,Hizo alguna petición pero no sabe qué descubrió
+A-042-2,Q-042,correccion_conceptual,2,Describe peticiones concretas y al menos un comportamiento no documentado que encontró
+A-042-3,Q-042,correccion_conceptual,3,Además conecta lo que descubrió con decisiones de su código y con cómo verificó lo que sugirió la IA

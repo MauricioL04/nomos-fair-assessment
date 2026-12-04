@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomos · Sesión de evaluación</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Markdown del enunciado (contenido propio), servido en local (web/vendor/VENDOR.md). -->
+  <script defer src="vendor/marked.min.js"></script>
+</head>
+<body>
+  <header id="barra" class="barra">
+    <h1>Nomos</h1>
+    <p id="estado" class="estado" role="status" aria-live="polite"></p>
+    <p id="tiempo" class="estado" hidden></p>
+    <!-- «Quedan n minutos»: región aparte para no pisar el aviso de la cámara en #estado -->
+    <p id="aviso-tiempo" class="estado alerta" role="status" aria-live="polite"></p>
+    <!-- C8: indicador visible mientras la cámara está encendida, con la vista previa y el conteo -->
+    <div id="camara" class="camara" role="group" aria-label="Cámara" hidden>
+      <video id="camara-video" class="camara-video" muted playsinline aria-hidden="true"></video>
+      <span class="camara-activa"><span class="punto" aria-hidden="true"></span>Cámara activa</span>
+      <span id="camara-rostros" class="sutil" aria-live="off">Rostros: —</span>
+      <button type="button" id="btn-apagar-camara">Apagar</button>
+    </div>
+  </header>
+  <!-- Se mueve junto a la acción que falló (app.js, error()) -->
+  <p id="error" class="error" role="alert" tabindex="-1" hidden></p>
+
+  <!-- 1 · Consentimiento y CV -->
+  <main id="pantalla-inicio" class="pantalla">
+    <section class="tarjeta">
+      <h2 tabindex="-1">Antes de empezar</h2>
+      <ul class="claves">
+        <li>Resuelves un ejercicio y luego explicas tu código.</li>
+        <li>Puedes usar el asistente de IA: medimos cómo lo usas.</li>
+        <li>Tu CV solo elige el ejercicio; antes, le quitamos tu nombre y tus datos.</li>
+        <li>Registramos cuánto pegas, tu ritmo al escribir y si sales de la página; no guardamos tus teclas ni lo que pegas. Sin micrófono; si se ofrece la cámara, es opcional. Detalle en el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad<span class="oculto"> (se abre en otra pestaña)</span></a>.</li>
+        <li>Nada de esto baja tu nota: si algo llama la atención, lo revisa una persona.</li>
+      </ul>
+      <details>
+      <summary>Leer el consentimiento completo</summary>
+      <p>
+        Vas a resolver un ejercicio de programación. Puedes usar el asistente de IA todo lo que
+        quieras: registramos cómo lo usas, porque eso también se evalúa. Al final te haremos
+        algunas preguntas sobre tu código.
+      </p>
+      <p>
+        Tu CV solo sirve para elegir qué se evalúa, nunca para calificarte. Antes de que lo lea
+        cualquier agente, se le quitan tu nombre, tus datos de contacto, tu universidad y tu
+        distrito. Los datos que declares abajo son opcionales y solo se usan para medir si la
+        plataforma trata igual a todos los grupos.
+      </p>
+      <p>
+        Para comprobar que el trabajo es tuyo, registramos dentro de esta página cuánto pegas y desde dónde (el asistente, el enunciado, tu propio código o fuera de la página), la velocidad de escritura y cuándo sales de la pestaña o de la pantalla completa. No guardamos lo que pegas ni las teclas que pulsas. No usamos el micrófono. Si se ofrece la cámara, es opcional y se pide aparte, en el paso siguiente. Al final te preguntaremos por algunas funciones de tu código. Nada de esto cambia tu nota: si algo llama la atención, una persona revisa tu sesión. Si prefieres escribir en otro editor y pegar aquí, puedes hacerlo; solo explícalo en la entrevista. Más información en el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad<span class="oculto"> (se abre en otra pestaña)</span></a>.
+      </p>
+      </details>
+      <form id="form-inicio">
+        <label class="check">
+          <input type="checkbox" id="consentimiento" required>
+          Leí y acepto el consentimiento informado.
+        </label>
+
+        <fieldset>
+          <legend>Opcional · solo para medir si tratamos igual a todos</legend>
+          <label>Género
+            <select id="genero">
+              <option value="">Prefiero no decir</option>
+              <option value="femenino">Femenino</option>
+              <option value="masculino">Masculino</option>
+              <option value="otro">Otro</option>
+            </select>
+          </label>
+          <label>Origen de tu apellido
+            <select id="origen">
+              <option value="">Prefiero no decir</option>
+              <option value="andino">Andino (quechua o aimara)</option>
+              <option value="no_andino">Otro</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <label for="vacante">Puesto al que postulas</label>
+        <select id="vacante">
+          <option value="">Sin puesto específico</option>
+        </select>
+
+        <fieldset class="columna">
+          <legend>Tu CV</legend>
+          <label for="cv-archivo">Súbelo (PDF con texto o DOCX, hasta 5 MB)</label>
+          <input type="file" id="cv-archivo" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain">
+          <label for="cv">o pega aquí su texto</label>
+          <textarea id="cv" rows="8"></textarea>
+        </fieldset>
+        <button type="submit" id="btn-empezar" class="primario">Empezar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 1b · Cámara opcional (solo con INTEGRIDAD_CAMARA=1): consentimiento propio y separado (C1) -->
+  <main id="pantalla-camara" class="pantalla" hidden>
+    <section class="tarjeta" aria-labelledby="t-camara">
+      <h2 id="t-camara" tabindex="-1">¿Activas la cámara? (opcional)</h2>
+      <ul class="vinetas">
+        <li>Mientras rindes, un programa <strong>dentro de tu navegador</strong> mira la imagen de la cámara. Tú eliges qué anota:
+          <ul class="vinetas">
+            <li><strong>Solo contar rostros:</strong> si no hay ningún rostro o si hay más de uno.</li>
+            <li><strong>Contar rostros y orientación:</strong> además, si giras la cabeza lejos de la pantalla o si tus ojos miran a un costado, fuera de ella, por varios segundos.</li>
+          </ul>
+        </li>
+        <li><strong>No grabamos</strong> imagen, video ni audio, y <strong>no identificamos a nadie</strong>. La imagen nunca sale de tu navegador.</li>
+        <li><strong>Si no la activas, no pierdes nada:</strong> la prueba, el tiempo y la nota son los mismos.</li>
+        <li>Verás tu imagen en un recuadro mientras la cámara esté activa, y puedes apagarla cuando quieras.</li>
+      </ul>
+      <details id="aviso-camara">
+        <summary>Leer el detalle</summary>
+        <p><strong>Para qué:</strong> ayudar a una persona a revisar que el trabajo sea tuyo. Si hay
+          más de un rostro durante 3 segundos o más, esa persona revisa tu sesión. Si no hay ningún
+          rostro, o si la cabeza o la mirada están fuera de la pantalla, durante 10 segundos o más,
+          solo se anota como contexto para esa persona: no pide revisión.
+          La persona puede descartarlo: mirar a otro lado no prueba nada, y el programa se equivoca
+          más con poca luz o con gafas. <strong>Nada de esto cambia tu nota.</strong></p>
+        <p><strong>Qué se calcula y qué no:</strong> con «Solo contar rostros», el programa solo
+          cuenta cuántos rostros hay. Con «Contar rostros y orientación», calcula además la posición
+          de cientos de puntos de tu rostro (solo se usan los de los ojos y la orientación de la
+          cabeza) para saber hacia dónde apuntan tu cabeza y tu mirada, y los borra enseguida.
+          Durante los primeros 30 segundos toma como referencia tu posición habitual frente a la
+          pantalla. En ningún caso reconoce quién eres ni estima tu edad, género o tono de piel, y
+          <strong>no calcula tus expresiones, tus parpadeos ni tus emociones</strong>.</p>
+        <p><strong>Qué se guarda:</strong> solo el tipo de cada episodio, su hora y cuánto duró. No
+          se guardan imágenes, video, medidas de tu rostro ni la dirección de tu mirada.</p>
+        <p><strong>La imagen no sale de tu navegador:</strong> la librería intenta enviar
+          métricas de uso a Google, y esta página lo bloquea.</p>
+        <p><strong>Si tu equipo es lento:</strong> contar la orientación usa más procesador y puede
+          hacer que el editor vaya más lento. En ese caso, elige «Solo contar rostros» o continúa
+          sin cámara.</p>
+        <p><strong>Cuánto tiempo:</strong> lo registrado se borra con el resto de tu sesión, 30 días
+          después de la sustentación y nunca después del 31/07/2027, o antes si lo pides.</p>
+        <p><strong>Tus derechos:</strong> si apagas la cámara, desde ese momento no se registra nada
+          más. Para borrar lo ya registrado o para pedir acceso, rectificación, cancelación u
+          oposición (ARCO), usa el canal que figura en el consentimiento informado que firmaste. Más
+          información en el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad<span class="oculto"> (se abre en otra pestaña)</span></a>.</p>
+        <p class="sutil">Texto del consentimiento: versión <span id="version-camara">camara-2026-11-21.2</span>.</p>
+      </details>
+      <!-- Sin submit: Enter en la casilla no activa nada (app.js anula el envío); decide cada botón. -->
+      <form id="form-camara" data-version="camara-2026-11-21.2">
+        <label class="check">
+          <input type="checkbox" id="consentimiento-camara">
+          Acepto que la cámara detecte durante la prueba las situaciones del nivel que elija.
+        </label>
+        <div class="tres-botones">
+          <button type="button" id="btn-camara-rostros" disabled>Solo contar rostros</button>
+          <button type="button" id="btn-camara-orientacion" disabled>Contar rostros y orientación</button>
+          <button type="button" id="btn-sin-camara">Continuar sin cámara</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- 2 · Ejercicio: enunciado, editor, asistente, tests y exploración -->
+  <main id="pantalla-trabajo" class="pantalla trabajo" hidden>
+    <section class="panel enunciado" aria-labelledby="t-enunciado">
+      <h2 id="t-enunciado" tabindex="-1">Enunciado</h2>
+      <!-- Plegable: en el celular el editor no queda a 2000 px -->
+      <details open class="plegable">
+        <summary>Mostrar u ocultar el enunciado</summary>
+        <div id="enunciado" class="markdown"></div>
+      </details>
+    </section>
+
+    <section class="panel codigo" aria-labelledby="t-codigo">
+      <div class="cabecera">
+        <h2 id="t-codigo">solution.py</h2>
+        <span id="guardado" class="sutil" aria-live="polite"></span>
+      </div>
+      <div id="editor" class="editor"></div>
+      <div class="acciones">
+        <button id="btn-tests">Correr tests públicos</button>
+        <button id="btn-pantalla-completa">Pantalla completa (recomendada)</button>
+        <button id="btn-entregar" class="primario">Entregar</button>
+      </div>
+      <pre id="resultado-tests" class="salida" aria-live="polite" hidden></pre>
+
+      <details id="explorar" class="explorar" hidden>
+        <summary>Explorar la API de pruebas</summary>
+        <p class="sutil">
+          Hace un <code>GET</code> a la API de pruebas del ejercicio. Guarda estado durante toda
+          la sesión, como la API real.
+        </p>
+        <form id="form-explorar" class="fila">
+          <label>Ruta <input id="ruta" required></label>
+          <label>Parámetros <input id="params" placeholder="limit=100&amp;cursor=..."></label>
+          <button type="submit" id="btn-explorar">Enviar</button>
+        </form>
+        <pre id="salida-explorar" class="salida" aria-live="polite"></pre>
+      </details>
+    </section>
+
+    <section class="panel chat" aria-labelledby="t-chat">
+      <h2 id="t-chat">Asistente de IA</h2>
+      <ol id="mensajes" class="mensajes" aria-live="polite"></ol>
+      <form id="form-chat" class="fila">
+        <label class="oculto" for="prompt">Mensaje para el asistente</label>
+        <textarea id="prompt" rows="3" placeholder="Escribe tu pregunta… (Ctrl+Enter para enviar)" required></textarea>
+        <button type="submit" id="btn-enviar-chat">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 3 · Entrevista -->
+  <main id="pantalla-entrevista" class="pantalla" hidden>
+    <section class="tarjeta">
+      <h2 tabindex="-1">Preguntas sobre tu código</h2>
+      <p id="progreso" class="sutil">Sin límite de tiempo</p>
+      <p class="sutil">Responde con tus palabras. Hasta 10 000 caracteres.</p>
+      <p id="pregunta" class="pregunta"></p>
+      <form id="form-respuesta">
+        <label class="oculto" for="respuesta">Tu respuesta</label>
+        <textarea id="respuesta" rows="6" maxlength="10000" required aria-describedby="progreso pregunta"></textarea>
+        <button type="submit" id="btn-responder" class="primario">Responder</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 4 · Fin (sin puntaje: el candidato nunca lo ve) -->
+  <main id="pantalla-fin" class="pantalla" hidden>
+    <section class="tarjeta">
+      <h2 tabindex="-1">¡Listo! Terminaste.</h2>
+      <p>Tus respuestas se guardaron y una persona revisará la sesión. Ya puedes cerrar esta pestaña.</p>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

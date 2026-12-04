@@ -1,0 +1,198 @@
+{
+  "fecha": "2026-11-27T04:10:48-05:00",
+  "commit": "55b3cd7",
+  "src_o_grafo_con_cambios_sin_commit": false,
+  "modo": "LLM falso (FakeLLM de la demo) y guiones fijos de B2; sin LLM real, sin sandbox Docker, sin NER; USD 0",
+  "semillas": {
+    "b1_cvs": 20260923,
+    "integridad": 20261027
+  },
+  "nota": "A4 recorre el grafo desde data/graph/*.csv; Neo4j se carga y se cruza (cada question_node_id contra los nodos Pregunta de la base).",
+  "neo4j": {
+    "version": "Neo4j 5.26.31 community",
+    "nodos": 278,
+    "relaciones": 346,
+    "por_etiqueta": {
+      "AnclaRubrica": 168,
+      "Concepto": 30,
+      "Ejercicio": 3,
+      "ErrorTipico": 12,
+      "PatronFalloIA": 23,
+      "Pregunta": 42
+    },
+    "csv_nodos": 278,
+    "csv_relaciones": 346,
+    "csv_por_etiqueta": {
+      "AnclaRubrica": 168,
+      "Concepto": 30,
+      "Ejercicio": 3,
+      "ErrorTipico": 12,
+      "PatronFalloIA": 23,
+      "Pregunta": 42
+    },
+    "coincide_con_csv": true
+  },
+  "entrevista": {
+    "sesiones": 15,
+    "turnos_entrevistador": 99,
+    "turnos_integridad_excluidos": 30,
+    "preguntas": 69,
+    "trazadas": 69,
+    "nodos_distintos": [
+      "Q-001",
+      "Q-002",
+      "Q-003",
+      "Q-005",
+      "Q-007",
+      "Q-008",
+      "Q-010",
+      "Q-012",
+      "Q-013",
+      "Q-014",
+      "Q-015",
+      "Q-016",
+      "Q-018",
+      "Q-022",
+      "Q-029",
+      "Q-033",
+      "Q-035",
+      "Q-036",
+      "Q-037",
+      "Q-039",
+      "Q-040",
+      "Q-041"
+    ],
+    "sin_nodo": [],
+    "por_sesion": {
+      "neo-EJ-001-usa_bien_ia": [
+        "Q-008",
+        "Q-002",
+        "Q-012",
+        "Q-003",
+        "integridad:fetch_all_orders:71",
+        "integridad:_get_page:35"
+      ],
+      "neo-EJ-001-sin_ia": [
+        "Q-008",
+        "Q-002",
+        "Q-012",
+        "Q-003",
+        "integridad:fetch_all_orders:71",
+        "integridad:_get_page:35"
+      ],
+      "neo-EJ-001-fuerte_se_expresa_mal": [
+        "Q-008",
+        "Q-022",
+        "Q-002",
+        "Q-005",
+        "Q-012",
+        "Q-003",
+        "integridad:fetch_all_orders:71",
+        "integridad:_get_page:35"
+      ],
+      "neo-EJ-001-copia_y_pega": [
+        "Q-012",
+        "Q-008",
+        "Q-002",
+        "Q-003",
+        "integridad:fetch_all_orders:71",
+        "integridad:_get_page:35"
+      ],
+      "neo-EJ-001-novato": [
+        "Q-012",
+        "Q-003",
+        "Q-010",
+        "Q-001",
+        "Q-007",
+        "Q-008",
+        "integridad:fetch_all_orders:71",
+        "integridad:_get_page:35"
+      ],
+      "neo-EJ-002-usa_bien_ia": [
+        "Q-016",
+        "Q-018",
+        "Q-014",
+        "Q-013",
+        "integridad:process_deliveries:54",
+        "integridad:_is_valid:38"
+      ],
+      "neo-EJ-002-sin_ia": [
+        "Q-016",
+        "Q-018",
+        "Q-014",
+        "Q-013",
+        "integridad:process_deliveries:54",
+        "integridad:_is_valid:38"
+      ],
+      "neo-EJ-002-fuerte_se_expresa_mal": [
+        "Q-016",
+        "Q-029",
+        "Q-018",
+        "Q-033",
+        "Q-014",
+        "Q-013",
+        "integridad:process_deliveries:54",
+        "integridad:_is_valid:38"
+      ],
+      "neo-EJ-002-copia_y_pega": [
+        "Q-016",
+        "Q-018",
+        "Q-014",
+        "Q-013",
+        "integridad:process_deliveries:54",
+        "integridad:_is_valid:38"
+      ],
+      "neo-EJ-002-novato": [
+        "Q-018",
+        "Q-033",
+        "Q-016",
+        "Q-029",
+        "Q-014",
+        "Q-015",
+        "integridad:process_deliveries:54",
+        "integridad:_is_valid:38"
+      ],
+      "neo-EJ-003-usa_bien_ia": [
+        "Q-040",
+        "Q-041",
+        "Q-035",
+        "Q-036",
+        "integridad:sync_catalog:42",
+        "integridad:_apply:24"
+      ],
+      "neo-EJ-003-sin_ia": [
+        "Q-040",
+        "Q-041",
+        "Q-035",
+        "Q-036",
+        "integridad:sync_catalog:42",
+        "integridad:_apply:24"
+      ],
+      "neo-EJ-003-fuerte_se_expresa_mal": [
+        "Q-040",
+        "Q-041",
+        "Q-035",
+        "Q-039",
+        "Q-036",
+        "integridad:sync_catalog:42",
+        "integridad:_apply:24"
+      ],
+      "neo-EJ-003-copia_y_pega": [
+        "Q-036",
+        "Q-037",
+        "Q-040",
+        "Q-035",
+        "integridad:sync_catalog:42",
+        "integridad:_apply:24"
+      ],
+      "neo-EJ-003-novato": [
+        "Q-036",
+        "Q-037",
+        "Q-040",
+        "Q-035",
+        "integridad:sync_catalog:42",
+        "integridad:_apply:24"
+      ]
+    }
+  }
+}

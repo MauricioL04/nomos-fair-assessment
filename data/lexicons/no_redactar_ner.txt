@@ -1,0 +1,70 @@
+# Palabras que el NER (spaCy es_core_news_lg) confunde con personas o lugares en los CV y que
+# NO se deben borrar: herramientas técnicas y verbos en primera persona al inicio de una frase.
+# Se comparan sin tildes ni mayúsculas contra el texto exacto que marcó el NER.
+# NO agregar términos que también sean nombres de pila (Julia, Ruby, Ada, Rosa…): un nombre que
+# coincida con esta lista llegaría sin borrar al perfil. Ampliar solo con casos observados.
+#
+# --- Herramientas y tecnologías ---
+pytest
+unittest
+FastAPI
+Flask
+Django
+SQLAlchemy
+PostgreSQL
+MySQL
+SQLite
+MongoDB
+Redis
+Docker
+Kubernetes
+Git
+GitHub
+GitLab
+Python
+JavaScript
+TypeScript
+Node
+React
+Angular
+Vue
+Linux
+Ubuntu
+AWS
+Azure
+Postman
+Jira
+Pandas
+NumPy
+#
+# --- Verbos en primera persona frecuentes en un CV ---
+Construí
+Desarrollé
+Diseñé
+Implementé
+Programé
+Trabajé
+Lideré
+Participé
+Automaticé
+Migré
+Optimicé
+Colaboré
+Programo
+Desarrollo
+Trabajo
+Uso
+Manejo
+Domino
+#
+# --- Rótulos de campos de contacto (el NER los tomaba por lugares en unas variantes y no en otras) ---
+Celular
+Cel
+Correo
+Teléfono
+Dirección
+Distrito
+Email
+Portafolio
+LinkedIn
+Disponibilidad

@@ -1,0 +1,126 @@
+# Lenguajes, frameworks y herramientas que el extractor sin LLM reconoce como `technologies`.
+# Lista general de desarrollo backend/web, NO derivada de B1: no ajustar a un conjunto de prueba.
+# Se compara sin tildes ni mayúsculas y por palabra completa.
+#
+# --- Lenguajes ---
+Python
+Java
+JavaScript
+TypeScript
+Go
+C#
+C++
+PHP
+Ruby
+Kotlin
+Swift
+SQL
+Bash
+# --- Frameworks y librerías ---
+Django
+Flask
+FastAPI
+Spring
+Spring Boot
+Express
+NestJS
+Laravel
+Rails
+React
+Angular
+Vue
+Next.js
+Node.js
+SQLAlchemy
+Pydantic
+Celery
+Pandas
+NumPy
+pytest
+unittest
+JUnit
+Jest
+# --- Bases de datos y colas ---
+PostgreSQL
+MySQL
+SQLite
+MariaDB
+MongoDB
+Redis
+Elasticsearch
+RabbitMQ
+Kafka
+DynamoDB
+Oracle
+SQL Server
+# --- Infraestructura y herramientas ---
+Docker
+Kubernetes
+Linux
+Git
+GitHub
+GitHub Actions
+GitLab
+GitLab CI
+Jenkins
+AWS
+Azure
+GCP
+Google Cloud
+Terraform
+Nginx
+Postman
+Swagger
+OpenAPI
+GraphQL
+Jira
+# --- Java, .NET, móvil, pruebas y datos ---
+JPA
+Hibernate
+Maven
+Gradle
+.NET
+ASP.NET
+Entity Framework
+Blazor
+Kotlin
+Android
+iOS
+Flutter
+Dart
+React Native
+Retrofit
+Firebase
+Selenium
+Cypress
+Cucumber
+JMeter
+TestRail
+Playwright
+Power BI
+Tableau
+Excel
+Airflow
+Spark
+Jupyter
+Scikit-learn
+TensorFlow
+Figma
+Scrum
+Trello
+# --- Términos que el NER tomaba por personas o lugares (F3-ANO-07, 19/11) ---
+Rust
+Actix
+Gin
+Deno
+Svelte
+Supabase
+Firestore
+Vercel
+Netlify
+Salesforce
+Kotlin Multiplatform
+Grafana
+Prometheus
+Unity
+Actix Web

@@ -1,0 +1,44 @@
+{
+  "prueba": "Fugas literales de identidad en B1″ (perfiles de J1 con DeepSeek v4 Flash)",
+  "fecha": "2026-11-19T18:11:24.473711+00:00",
+  "fuente": "runs/validation/j1_b1pp_llm.json",
+  "sha256_fuente": "83a3430c96268b1492972ad2ad20603d44db415dd0a7574d385b01b367932000",
+  "costo_usd": 0,
+  "n": 470,
+  "criterio_viejo": {
+    "perfiles_con_fuga": 335,
+    "por_etiqueta": {
+      "[CANDIDATO]": 60,
+      "[GENERO]": 295,
+      "[UBICACION]": 72
+    }
+  },
+  "criterio_identidad": {
+    "perfiles_con_fuga": 0,
+    "por_etiqueta": {}
+  },
+  "verdad_dataset": {
+    "perfiles_con_fuga": 0,
+    "por_tipo": {
+      "nombre": 0,
+      "apellido": 0,
+      "universidad": 0
+    }
+  },
+  "ner_sin_ancla": {
+    "perfiles": 144,
+    "terminos": {
+      "Rust": 48,
+      "Cloud": 48,
+      "Firestore": 24,
+      "Sistemas": 20,
+      "Grafana": 16,
+      "Salesforce": 12,
+      "App": 12,
+      "Gin": 12,
+      "Actix": 6,
+      "Web": 6
+    }
+  },
+  "casos": []
+}

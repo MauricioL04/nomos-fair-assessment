@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomos · Evaluador</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<main class="pantalla"><section class="tarjeta ancha">
+  <div class="encabezado">
+    <h1>Evaluador · Nomos</h1>
+    <!-- E6: solo con NOMOS_DEMO=1 (evaluador.js lo pregunta a /health) -->
+    <span id="insignia-demo" class="insignia neutra" hidden>Demo · puntajes simulados, sin LLM</span>
+  </div>
+  <details><summary>Reglas de la demo simulada</summary>
+    <p>S2: 3 si un prompt va seguido de tests que pasan alguno o de exploración de la API;
+    si no, 0 (pedirle algo a la IA sin verificar el resultado no suma).
+    S3: 0 si la respuesta está vacía, dice «no sé» o no comparte palabras con la pregunta ni
+    con sus anclas de nivel 2–3; si no, 1, 2 o 3 según cuántas comparta.
+    Límites de S3: cuenta palabras, no entiende; repetir palabras de la pregunta suma, y una
+    respuesta errónea con las palabras del ancla correcta también. «no sé» con tilde en
+    cualquier parte anula la respuesta; «no se» sin tilde, solo al inicio.
+    Calidad: analizador determinista escalado a 0–3.</p>
+  </details>
+  <form id="acceso"><label for="clave">Clave del evaluador</label>
+    <input id="clave" type="password" required autocomplete="off" aria-describedby="error-clave">
+    <p id="error-clave" class="campo-error" hidden>Clave incorrecta</p>
+    <button type="submit" id="btn-listar">Listar sesiones</button></form>
+  <p id="estado" class="estado" role="status" aria-live="polite"></p>
+  <h2>Sesiones</h2>
+  <ul id="sesiones" class="sesiones"></ul>
+
+  <section id="detalle" aria-labelledby="t-detalle" hidden>
+    <h2 id="t-detalle" tabindex="-1">Sesión</h2>
+    <!-- E2: el motivo, arriba y legible; C3 (cámara) pone aquí su revisión -->
+    <section id="aviso" class="aviso" aria-labelledby="t-aviso" hidden>
+      <h3 id="t-aviso">Va a revisión humana porque:</h3>
+      <ul id="motivos"></ul>
+      <p class="sutil">Las alertas no cambian el puntaje.</p>
+      <p id="estado-revision" class="sutil" hidden></p>
+      <form id="form-revision" class="revision" hidden>
+        <h3>Revisión de las alertas</h3>
+        <p class="sutil">La revisión queda en el registro y no cambia la nota.</p>
+        <label for="nota-revision">Nota (opcional, hasta 1000 caracteres)</label>
+        <textarea id="nota-revision" rows="3" maxlength="1000"></textarea>
+        <div class="dos-botones">
+          <button type="submit" value="descartada">Descartar</button>
+          <button type="submit" value="confirmada">Confirmar</button>
+        </div>
+      </form>
+    </section>
+    <!-- E3 (P1.26): P común para ordenar a todos; S2 aparte -->
+    <div id="tarjetas" class="tarjetas" hidden>
+      <section class="dato principal">
+        <h3>P común (S1 + S3)</h3>
+        <p id="p-comun" class="valor"></p>
+        <p id="p-desglose" class="sutil"></p>
+      </section>
+      <section class="dato">
+        <h3>S2 · Uso de la IA</h3>
+        <p id="s2" class="valor"></p>
+        <p id="s2-nota" class="sutil"></p>
+      </section>
+      <section class="dato">
+        <h3>Alertas</h3>
+        <p id="alertas-valor" class="valor"></p>
+        <p id="alertas-nota" class="sutil"></p>
+      </section>
+    </div>
+    <!-- F2: la explicación, debajo de las tarjetas; el render solo usa textContent (GOTCHAS) -->
+    <details id="caja-explicacion" open hidden><summary>¿Por qué esta nota? (explicación completa)</summary>
+      <div id="explicacion" class="explicacion"></div></details>
+    <details id="registro" hidden><summary>Registro completo (JSON)</summary>
+      <pre id="resultado" class="resultado"></pre></details>
+  </section>
+  <p><a href="./">Abrir candidato</a></p>
+</section></main><script src="evaluador.js" defer></script>
+</body></html>

@@ -1,0 +1,43 @@
+id,texto,bloom,dificultad,ejercicio
+Q-001,¿Por qué tu código convierte el monto de esa forma? ¿Qué pasaría con un total de 0.29?,analizar,media,EJ-001
+Q-002,"Si la API responde 429 varias veces seguidas, ¿qué hace tu código y por qué?",aplicar,media,EJ-001
+Q-003,Un pedido aparece en dos páginas con datos distintos. ¿Cuál conservas y cómo lo decides?,evaluar,media,EJ-001
+Q-004,¿Por qué hay que convertir las fechas a UTC antes de ordenarlas?,comprender,baja,
+Q-005,¿Qué diferencia hay entre un error 404 y un 503 para decidir si reintentar?,comprender,baja,
+Q-006,La IA te sugirió esta parte del código. ¿Qué revisaste antes de aceptarla?,evaluar,alta,
+Q-007,¿Qué problema tiene representar dinero con float? Da un ejemplo.,comprender,baja,
+Q-008,¿Cómo sabe tu código cuándo dejar de pedir páginas? ¿Por qué no usar números de página?,analizar,media,EJ-001
+Q-009,Algunos pedidos migrados del sistema viejo llegan con fechas sin zona horaria. ¿Lo notaste al explorar la API? ¿Cómo lo interpreta tu código y cómo lo verificaste?,analizar,alta,EJ-001
+Q-010,"Si una versión de un pedido tiene updated_at 08:00-05:00 y otra 12:00Z, ¿cuál es la más reciente y cómo lo decide tu código?",aplicar,media,EJ-001
+Q-011,En algunos pedidos migrados el total llega como número y no como texto. ¿Cambia algo en tu conversión a centavos?,analizar,media,EJ-001
+Q-012,¿Qué hace tu código si Retry-After llega como una fecha? ¿Y si la API devuelve 429 cinco veces en la página 1 y otras cinco en la página 2?,evaluar,alta,EJ-001
+Q-013,Kuska reenvió un aviso de reembolso. ¿Qué evita que tu código lo cuente dos veces? ¿Por qué no sirve Kuska-Delivery-Id para eso?,analizar,media,EJ-002
+Q-014,Mira el header de firma de la segunda entrega del enunciado. ¿Cómo lo lee tu código? ¿Qué pasa si la firma que coincide viene primero?,analizar,alta,EJ-002
+Q-015,"Si el reembolso llega antes que el pago exitoso, ¿en qué estado queda el pago y por qué?",aplicar,media,EJ-002
+Q-016,¿Sobre qué calcula tu código el HMAC: el cuerpo que llegó o el JSON ya parseado? ¿Qué cambiaría si lo haces al revés?,analizar,alta,EJ-002
+Q-017,¿Qué hace tu código con un tipo de evento que no conoce? ¿Y si los headers llegan escritos de otra forma?,aplicar,media,EJ-002
+Q-018,¿Por qué conviene rechazar también un t del futuro? ¿Qué ataque evita la ventana de 5 minutos?,comprender,media,EJ-002
+Q-019,¿Qué significa un 429 y qué información trae el header Retry-After?,recordar,baja,
+Q-020,Tu función recibe sleep como parámetro. ¿Para qué sirve eso? ¿Cómo probarías el backoff sin esperar de verdad?,aplicar,media,
+Q-021,Un pedido aparece como paid en una página y como cancelled en otra con updated_at posterior. ¿En qué punto de tu código filtras los cancelados? ¿Qué pasaría si filtraras antes de deduplicar?,evaluar,alta,
+Q-022,¿Por qué la API usa un cursor opaco y no números de página? ¿Qué falla con page=N si entran pedidos nuevos mientras recorres?,comprender,baja,EJ-001
+Q-023,Dos pedidos tienen el mismo created_at. ¿Cómo los ordena tu código y por qué hace falta un desempate?,analizar,media,
+Q-024,"Cuando tu código desiste tras los reintentos, ¿qué excepción lanza y qué información debería llevar para diagnosticar el problema?",aplicar,media,
+Q-025,"Además de los tests públicos, ¿qué casos borde probaste tú antes de dar tu función por lista? ¿Cómo los armaste?",evaluar,alta,
+Q-026,¿Por qué usar un diccionario indexado por id para deduplicar y no recorrer la lista buscando repetidos?,comprender,baja,
+Q-027,¿Qué garantiza una firma HMAC y qué no garantiza?,recordar,baja,
+Q-028,¿Cómo compara tu código la firma calculada con la recibida? ¿Por qué se recomienda hmac.compare_digest y no ==?,analizar,alta,
+Q-029,El cuerpo llega como bytes. ¿En qué momento lo decodificas y por qué importa para la firma?,comprender,media,EJ-002
+Q-030,Un pago recibe un reembolso parcial y después otro. ¿Cómo calcula tu código el monto reembolsado y en qué estado queda el pago?,aplicar,media,
+Q-031,"Kuska reenvía el aviso si no respondes 2xx en 10 segundos. Si tu procesamiento tardara más, ¿qué pasaría y cómo lo evitarías en un sistema real?",evaluar,alta,
+Q-032,Tu función recibe now como parámetro en vez de llamar a datetime.now(). ¿Qué ventaja tiene para probar la ventana de 5 minutos?,analizar,media,
+Q-033,"Alguien captura una entrega válida y la reenvía 2 minutos después. ¿La acepta tu código? ¿Qué la frena: la firma, la ventana de tiempo o el id de evento?",analizar,alta,
+Q-034,¿Por qué los nombres de los headers HTTP no distinguen mayúsculas? ¿Cómo lo manejas si te llegan en un dict de Python?,recordar,baja,EJ-002
+Q-035,¿Cómo se ve en la API un producto que el proveedor dio de baja? ¿Qué hace tu código con ese cambio y cómo lo descubriste?,analizar,media,EJ-003
+Q-036,¿El precio llega siempre con la misma forma? ¿Cómo lo convierte tu código a céntimos en cada caso?,aplicar,media,EJ-003
+Q-037,"Para Finanzas, ¿qué diferencia hay entre un producto con stock 0 y uno con stock desconocido? ¿Cómo lo representa tu código?",comprender,baja,EJ-003
+Q-038,"Si dos cambios del mismo producto llegan en un orden distinto al de sus versiones, ¿cuál aplica tu código y por qué?",evaluar,alta,EJ-003
+Q-039,¿Qué pasa en tu código si llega la baja de un producto que tu catálogo nunca tuvo?,aplicar,media,EJ-003
+Q-040,"Si el token since venció, ¿qué hace tu código con el catálogo que ya tenías? ¿Por qué no basta con seguir desde donde quedó?",evaluar,alta,EJ-003
+Q-041,¿Cómo decide tu código que ya no quedan cambios por pedir? ¿Qué pasaría si una página llegara vacía?,analizar,media,EJ-003
+Q-042,¿Qué peticiones hiciste a la API de pruebas antes de programar? ¿Qué descubriste que la documentación no decía?,evaluar,media,EJ-003

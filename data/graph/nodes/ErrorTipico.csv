@@ -1,0 +1,13 @@
+id,descripcion,ejemplo
+ET-001,Convertir montos con float y truncar,int(float('0.29') * 100) devuelve 28
+ET-002,Reintentar de inmediato sin esperar ni respetar Retry-After,while resp.status_code == 429: resp = client.get(...)
+ET-003,Asumir que las páginas no se solapan y no deduplicar,orders.extend(body['data'])
+ET-004,Comparar fechas como texto o mezclar offsets distintos,"sorted(orders, key=lambda o: o['created_at'])"
+ET-005,Filtrar cancelados antes de elegir la versión vigente,Se conserva una versión antigua 'paid' de un pedido ya cancelado
+ET-006,Reintentar también los errores 4xx,Un 404 se reintenta igual que un 503
+ET-007,Verificar la firma sobre el JSON vuelto a serializar,"hmac.new(key, json.dumps(json.loads(body)).encode(), ...)"
+ET-008,Aplicar dos veces un evento reenviado por el proveedor,Un reembolso reenviado se suma dos veces al total devuelto
+ET-009,Aceptar avisos viejos o del futuro sin ventana de tiempo,Se acepta un aviso capturado y reenviado horas después
+ET-010,Conservar un producto que el proveedor ya dio de baja,El catálogo sigue ofreciendo un producto descontinuado
+ET-011,Tratar un stock desconocido como cero,Un producto sin control de stock aparece como agotado
+ET-012,Mezclar el catálogo viejo con una resincronización completa,Tras un 410 quedan productos que el proveedor ya no tiene

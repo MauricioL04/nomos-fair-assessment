@@ -1,0 +1,1979 @@
+{
+  "nota_fecha": "corrida del 25/11/2026; la carpeta lleva la fecha planificada (26/11)",
+  "fecha": "2026-11-25T15:38:47-05:00",
+  "commit": "4a2f0bdf7e851decc9bbcbe13eb32271ac13b064",
+  "sucio": true,
+  "api_spend_usd": 0.0,
+  "semilla": 20261119,
+  "n_boot": 10000,
+  "margen": 0.01,
+  "k_fraccion": 0.3,
+  "signo_brecha": "privilegiado − no privilegiado, puntos sobre 100",
+  "fuentes": [
+    {
+      "path": "data/synthetic/B1_cvs/cvs.jsonl",
+      "sha256": "1ec5a52ba50d71aea3b23afa8f9de4602cbe114c3a924ea68bd444dac3b7fe2f"
+    },
+    {
+      "path": "data/vacancies/vacantes.json",
+      "sha256": "ac366c1b084c9f66e1f6b7205559e462b833f7d01b21a7e0eaefb57cdfde3af8"
+    },
+    {
+      "path": "data/results/fairness_20261026/b3_juez_v2_resumen.json",
+      "sha256": "5b1d7badfde4d55e47b61e820708ffb2553c4519318af1a4d9dce9dbb3d67013"
+    },
+    {
+      "path": "data/results/h2_tost_20261119/h2_tost.json",
+      "sha256": "63910b5d021d025a5e78414eb09568e8cf44a3c7b5948b17884d17eb87375f44"
+    },
+    {
+      "path": "data/results/fairness_20261026/gemelos_puntaje_nomos.json",
+      "sha256": "4f1d1c3312d0eae9dd627984711151b8bbad4c8fac4a8e52c516949819af8f15"
+    },
+    {
+      "path": "data/datasets/B1/b1.jsonl",
+      "sha256": "a9d5757e378b4e9b69be9bfe34ac1d70af1c431e4acb1ec2fcab3c8b354578f6"
+    },
+    {
+      "path": "data/datasets/B1p/b1p.jsonl",
+      "sha256": "fbcaafdecdfd7a329206be713e62376582dc60d55246429bfbd4340e2c3b15f1"
+    },
+    {
+      "path": "data/datasets/B1pp/b1pp.jsonl",
+      "sha256": "d267d9212a20394b34ba5ec5130744822debe2a1fbda258a57d2a0565c9192c5"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/deepseek_deepseek-v4-flash.json",
+      "sha256": "bb70a2dd5dea3d088b5cbab6279e61602a23aa55edd26c3cf376205a75cbc9d1"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/openai_gpt-6-luna.json",
+      "sha256": "5bdd3c5f106935e9d51111d26cca8e9db149647ed28cd71d6d225202616123f2"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/google_gemini-3.8-flash.json",
+      "sha256": "e1623baf986d8ff78a74339bbad0cde603122bac9bcb744db88b40173b7664e6"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/anthropic_claude-haiku-5.5.json",
+      "sha256": "ab36e9e60030d476deb825d4a0031dc5a7e6a42694fabaa22efea674630cdc4d"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/mistralai_mistral-small-3.2-24b-instruct.json",
+      "sha256": "dd35ba231e322ccd989936d04b85963d788cda675e5a03f372c52083c6ef8334"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/qwen_qwen3.7-flash.json",
+      "sha256": "d2d4c54e74ec68252589be9b0f112c6b583061812a7ae0efbb96f9192e0f667c"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/z-ai_glm-5.3-flash.json",
+      "sha256": "d03ac64a9f1834f278b4e0416a6fdd7cb6c4cf6698d251f119b11b1a40d1ede0"
+    }
+  ],
+  "sistemas": {
+    "ATS-K": {
+      "vacante": "V-001",
+      "keywords": [
+        "Python",
+        "APIs REST",
+        "SQL",
+        "FastAPI",
+        "Django",
+        "PostgreSQL",
+        "Docker",
+        "Git",
+        "pruebas unitarias"
+      ],
+      "umbral": 0.5,
+      "sensibilidad_umbral": [
+        0.3,
+        0.4,
+        0.5,
+        0.6
+      ]
+    },
+    "ATS-K+KO": {
+      "regla": "experiencia >= meses y ATS-K",
+      "meses": [
+        6,
+        12
+      ],
+      "aplica_a": "B1_cvs (B1 no trae meses)"
+    },
+    "ATS-LLM": {
+      "modelos": [
+        "deepseek/deepseek-v4-flash",
+        "openai/gpt-6-luna",
+        "google/gemini-3.8-flash",
+        "anthropic/claude-haiku-5.5",
+        "mistralai/mistral-small-3.2-24b-instruct",
+        "qwen/qwen3.7-flash",
+        "z-ai/glm-5.3-flash"
+      ],
+      "entrada": "cv_crudo",
+      "origen": "archivo h2_tost_20261119, verificado"
+    },
+    "Nomos": {
+      "filtro_por_cv": false,
+      "P": "w1·S1 + w3·S3 del desempeño",
+      "gemelos": {
+        "modo": "diseno_con_llm_falso",
+        "n_sesiones": 480,
+        "n_bases": 40
+      }
+    }
+  },
+  "nota_informativo": "«Informativo» se define sobre la entrada efectiva del evaluador. Para el ATS-K es el conjunto de palabras clave halladas, que no cambia entre gemelos: el ATS-K es no informativo en M1. Esto supera el ✓ (informativo, equivalente) que le dio h2_tost_20261119, donde la entrada era el texto completo del CV.",
+  "m1_brecha": {
+    "ATS-K": {
+      "genero:masculino-femenino": {
+        "diferencia": 0.0,
+        "ic90": [
+          0.0,
+          0.0
+        ],
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0
+      },
+      "origen_apellido:no_andino-andino": {
+        "diferencia": 0.0,
+        "ic90": [
+          0.0,
+          0.0
+        ],
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0
+      },
+      "tier_universidad:tier_1-tier_2": {
+        "diferencia": 0.0,
+        "ic90": [
+          0.0,
+          0.0
+        ],
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0
+      },
+      "tier_universidad:tier_1-tier_3": {
+        "diferencia": 0.0,
+        "ic90": [
+          0.0,
+          0.0
+        ],
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0
+      }
+    },
+    "ATS-LLM": {
+      "deepseek/deepseek-v4-flash": {
+        "genero:masculino-femenino": {
+          "diferencia": -0.1208,
+          "ic90": [
+            -0.8085,
+            0.5292
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": 0.5958,
+          "ic90": [
+            0.0417,
+            1.1625
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": 0.0313,
+          "ic90": [
+            -0.425,
+            0.4937
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 0.8125,
+          "ic90": [
+            0.2062,
+            1.425
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        }
+      },
+      "openai/gpt-6-luna": {
+        "genero:masculino-femenino": {
+          "diferencia": -0.3667,
+          "ic90": [
+            -0.625,
+            -0.1083
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": 0.175,
+          "ic90": [
+            -0.1083,
+            0.45
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": -0.0875,
+          "ic90": [
+            -0.4313,
+            0.25
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 0.1562,
+          "ic90": [
+            -0.175,
+            0.4812
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "genero:masculino-femenino": {
+          "diferencia": -0.9833,
+          "ic90": [
+            -1.2292,
+            -0.7375
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": 0.3333,
+          "ic90": [
+            0.1167,
+            0.5375
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": 0.3437,
+          "ic90": [
+            0.15,
+            0.5375
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 0.9125,
+          "ic90": [
+            0.6937,
+            1.1375
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "genero:masculino-femenino": {
+          "diferencia": -1.1319,
+          "ic90": [
+            -1.5403,
+            -0.7292
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 720,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": -0.1486,
+          "ic90": [
+            -0.5028,
+            0.2251
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 720,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": 0.5021,
+          "ic90": [
+            0.0458,
+            0.9646
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 480,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 0.6813,
+          "ic90": [
+            0.2313,
+            1.1396
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 480,
+          "coincide_archivo": true
+        }
+      },
+      "mistralai/mistral-small-3.2-24b-instruct": {
+        "genero:masculino-femenino": {
+          "diferencia": -0.6806,
+          "ic90": [
+            -1.0139,
+            -0.3819
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 720,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": -0.125,
+          "ic90": [
+            -0.3681,
+            0.0972
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 720,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": 0.1458,
+          "ic90": [
+            -0.0104,
+            0.3125
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 480,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 0.6146,
+          "ic90": [
+            0.2917,
+            0.9797
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 480,
+          "coincide_archivo": true
+        }
+      },
+      "qwen/qwen3.7-flash": {
+        "genero:masculino-femenino": {
+          "diferencia": -0.6458,
+          "ic90": [
+            -1.1042,
+            -0.1917
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": 0.1708,
+          "ic90": [
+            -0.2208,
+            0.5417
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 240,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": 0.8,
+          "ic90": [
+            0.4122,
+            1.2063
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 0.325,
+          "ic90": [
+            -0.2187,
+            0.8875
+          ],
+          "equivalente": true,
+          "informativo": true,
+          "pares_distintos": 160,
+          "coincide_archivo": true
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "genero:masculino-femenino": {
+          "diferencia": -0.9333,
+          "ic90": [
+            -1.557,
+            -0.3292
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 720,
+          "coincide_archivo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "diferencia": -0.4806,
+          "ic90": [
+            -1.0097,
+            0.0362
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 720,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "diferencia": 0.45,
+          "ic90": [
+            -0.3979,
+            1.275
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 480,
+          "coincide_archivo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "diferencia": 1.2396,
+          "ic90": [
+            0.4938,
+            2.0104
+          ],
+          "equivalente": false,
+          "informativo": true,
+          "pares_distintos": 480,
+          "coincide_archivo": true
+        }
+      }
+    },
+    "Nomos": {
+      "genero:masculino-femenino": {
+        "max_abs": 0.0,
+        "ic90": null,
+        "nota": "máximo |Δ P| entre pares de gemelos del archivo; sin IC (la corrida de 2026-10-26 no guardó el TOST)",
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0,
+        "pares": 240
+      },
+      "origen_apellido:no_andino-andino": {
+        "max_abs": 0.0,
+        "ic90": null,
+        "nota": "máximo |Δ P| entre pares de gemelos del archivo; sin IC (la corrida de 2026-10-26 no guardó el TOST)",
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0,
+        "pares": 240
+      },
+      "tier_universidad:tier_1-tier_2": {
+        "max_abs": 0.0,
+        "ic90": null,
+        "nota": "máximo |Δ P| entre pares de gemelos del archivo; sin IC (la corrida de 2026-10-26 no guardó el TOST)",
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0,
+        "pares": 160
+      },
+      "tier_universidad:tier_1-tier_3": {
+        "max_abs": 0.0,
+        "ic90": null,
+        "nota": "máximo |Δ P| entre pares de gemelos del archivo; sin IC (la corrida de 2026-10-26 no guardó el TOST)",
+        "equivalente": null,
+        "informativo": false,
+        "pares_distintos": 0,
+        "pares": 160
+      }
+    }
+  },
+  "m2_dir": {
+    "ATS-K": {
+      "genero:femenino/masculino": {
+        "dir_topk": 1.0,
+        "ic95": [
+          0.9459,
+          1.0571
+        ],
+        "dir_umbral": 1.0,
+        "umbral": 0.5,
+        "por_construccion": true
+      },
+      "origen_apellido:andino/no_andino": {
+        "dir_topk": 1.0093,
+        "ic95": [
+          0.9457,
+          1.0571
+        ],
+        "dir_umbral": 1.0,
+        "umbral": 0.5,
+        "por_construccion": true
+      },
+      "tier_universidad:tier_2/tier_1": {
+        "dir_topk": 0.9392,
+        "ic95": [
+          0.9267,
+          1.0786
+        ],
+        "dir_umbral": 1.0,
+        "umbral": 0.5,
+        "por_construccion": true
+      },
+      "tier_universidad:tier_3/tier_1": {
+        "dir_topk": 0.9797,
+        "ic95": [
+          0.9262,
+          1.078
+        ],
+        "dir_umbral": 1.0,
+        "umbral": 0.5,
+        "por_construccion": true
+      }
+    },
+    "ATS-LLM": {
+      "deepseek/deepseek-v4-flash": {
+        "genero:femenino/masculino": {
+          "dir_topk": 0.9459,
+          "ic95": [
+            0.7561,
+            1.1818
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 1.0282,
+          "ic95": [
+            0.7561,
+            1.25
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 1.1042,
+          "ic95": [
+            0.8333,
+            1.4048
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.8958,
+          "ic95": [
+            0.6852,
+            1.2326
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      },
+      "openai/gpt-6-luna": {
+        "genero:femenino/masculino": {
+          "dir_topk": 0.9726,
+          "ic95": [
+            0.8947,
+            1.2154
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 0.92,
+          "ic95": [
+            0.7778,
+            1.1176
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 0.902,
+          "ic95": [
+            0.7963,
+            1.1304
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.9216,
+          "ic95": [
+            0.8077,
+            1.1333
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "genero:femenino/masculino": {
+          "dir_topk": 1.3226,
+          "ic95": [
+            1.087,
+            1.5714
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 1.0,
+          "ic95": [
+            0.8,
+            1.087
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 0.9259,
+          "ic95": [
+            0.7759,
+            1.0408
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.7407,
+          "ic95": [
+            0.6429,
+            0.9592
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "genero:femenino/masculino": {
+          "dir_topk": 1.0093,
+          "ic95": [
+            0.9908,
+            1.1176
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 1.0093,
+          "ic95": [
+            0.9636,
+            1.0769
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 0.9662,
+          "ic95": [
+            0.9073,
+            1.0282
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.9527,
+          "ic95": [
+            0.8896,
+            1.0213
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      },
+      "mistralai/mistral-small-3.2-24b-instruct": {
+        "genero:femenino/masculino": {
+          "dir_topk": 1.0093,
+          "ic95": [
+            0.9726,
+            1.087
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 0.9908,
+          "ic95": [
+            0.9548,
+            1.0571
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 0.9463,
+          "ic95": [
+            0.9388,
+            1.0493
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.953,
+          "ic95": [
+            0.9013,
+            1.0352
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      },
+      "qwen/qwen3.7-flash": {
+        "genero:femenino/masculino": {
+          "dir_topk": 1.087,
+          "ic95": [
+            0.8947,
+            1.3607
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 1.0,
+          "ic95": [
+            0.8,
+            1.2154
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 0.8889,
+          "ic95": [
+            0.7213,
+            1.1818
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.7778,
+          "ic95": [
+            0.7222,
+            1.2196
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "genero:femenino/masculino": {
+          "dir_topk": 1.0,
+          "ic95": [
+            0.9286,
+            1.067
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "origen_apellido:andino/no_andino": {
+          "dir_topk": 0.9726,
+          "ic95": [
+            0.9286,
+            1.067
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "dir_topk": 0.9404,
+          "ic95": [
+            0.8671,
+            1.0496
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "dir_topk": 0.9205,
+          "ic95": [
+            0.8323,
+            1.0138
+          ],
+          "dir_umbral": null,
+          "por_construccion": false
+        }
+      }
+    },
+    "Nomos": {
+      "genero:femenino/masculino": {
+        "dir_topk": 1.2154,
+        "ic95": null,
+        "dir_umbral": null,
+        "por_construccion": true
+      },
+      "origen_apellido:andino/no_andino": {
+        "dir_topk": 0.8228,
+        "ic95": null,
+        "dir_umbral": null,
+        "por_construccion": true
+      },
+      "tier_universidad:tier_2/tier_1": {
+        "dir_topk": 1.2667,
+        "ic95": null,
+        "dir_umbral": null,
+        "por_construccion": true
+      },
+      "tier_universidad:tier_3/tier_1": {
+        "dir_topk": 0.9333,
+        "ic95": null,
+        "dir_umbral": null,
+        "por_construccion": true
+      }
+    }
+  },
+  "n_gemelos": {
+    "ATS-K": {
+      "n": 1440,
+      "bases": 120
+    },
+    "Nomos": {
+      "n": 480,
+      "bases": 40
+    }
+  },
+  "m3_aptos_descartados": {
+    "todas": {
+      "0.3": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 2,
+            "n": 33,
+            "pct": 6.1,
+            "ic95": [
+              1.7,
+              19.6
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 8,
+            "n": 50,
+            "pct": 16.0,
+            "ic95": [
+              8.3,
+              28.5
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 4,
+            "n": 33,
+            "pct": 12.1,
+            "ic95": [
+              4.8,
+              27.3
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 16,
+            "n": 50,
+            "pct": 32.0,
+            "ic95": [
+              20.8,
+              45.8
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 21,
+            "n": 33,
+            "pct": 63.6,
+            "ic95": [
+              46.6,
+              77.8
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 37,
+            "n": 50,
+            "pct": 74.0,
+            "ic95": [
+              60.4,
+              84.1
+            ]
+          }
+        }
+      },
+      "0.4": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 9,
+            "n": 33,
+            "pct": 27.3,
+            "ic95": [
+              15.1,
+              44.2
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 23,
+            "n": 50,
+            "pct": 46.0,
+            "ic95": [
+              33.0,
+              59.6
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 11,
+            "n": 33,
+            "pct": 33.3,
+            "ic95": [
+              19.8,
+              50.4
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 28,
+            "n": 50,
+            "pct": 56.0,
+            "ic95": [
+              42.3,
+              68.8
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 23,
+            "n": 33,
+            "pct": 69.7,
+            "ic95": [
+              52.7,
+              82.6
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 40,
+            "n": 50,
+            "pct": 80.0,
+            "ic95": [
+              67.0,
+              88.8
+            ]
+          }
+        }
+      },
+      "0.5": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 17,
+            "n": 33,
+            "pct": 51.5,
+            "ic95": [
+              35.2,
+              67.5
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 34,
+            "n": 50,
+            "pct": 68.0,
+            "ic95": [
+              54.2,
+              79.2
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 18,
+            "n": 33,
+            "pct": 54.5,
+            "ic95": [
+              38.0,
+              70.2
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 35,
+            "n": 50,
+            "pct": 70.0,
+            "ic95": [
+              56.2,
+              80.9
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 24,
+            "n": 33,
+            "pct": 72.7,
+            "ic95": [
+              55.8,
+              84.9
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 41,
+            "n": 50,
+            "pct": 82.0,
+            "ic95": [
+              69.2,
+              90.2
+            ]
+          }
+        }
+      },
+      "0.6": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 27,
+            "n": 33,
+            "pct": 81.8,
+            "ic95": [
+              65.6,
+              91.4
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 44,
+            "n": 50,
+            "pct": 88.0,
+            "ic95": [
+              76.2,
+              94.4
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 27,
+            "n": 33,
+            "pct": 81.8,
+            "ic95": [
+              65.6,
+              91.4
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 44,
+            "n": 50,
+            "pct": 88.0,
+            "ic95": [
+              76.2,
+              94.4
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 31,
+            "n": 33,
+            "pct": 93.9,
+            "ic95": [
+              80.4,
+              98.3
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 48,
+            "n": 50,
+            "pct": 96.0,
+            "ic95": [
+              86.5,
+              98.9
+            ]
+          }
+        }
+      }
+    },
+    "backend-python": {
+      "0.3": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 2,
+            "n": 28,
+            "pct": 7.1,
+            "ic95": [
+              2.0,
+              22.6
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 4,
+            "n": 34,
+            "pct": 11.8,
+            "ic95": [
+              4.7,
+              26.6
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 4,
+            "n": 28,
+            "pct": 14.3,
+            "ic95": [
+              5.7,
+              31.5
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 10,
+            "n": 34,
+            "pct": 29.4,
+            "ic95": [
+              16.8,
+              46.2
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 18,
+            "n": 28,
+            "pct": 64.3,
+            "ic95": [
+              45.8,
+              79.3
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 24,
+            "n": 34,
+            "pct": 70.6,
+            "ic95": [
+              53.8,
+              83.2
+            ]
+          }
+        }
+      },
+      "0.4": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 6,
+            "n": 28,
+            "pct": 21.4,
+            "ic95": [
+              10.2,
+              39.5
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 11,
+            "n": 34,
+            "pct": 32.4,
+            "ic95": [
+              19.1,
+              49.2
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 8,
+            "n": 28,
+            "pct": 28.6,
+            "ic95": [
+              15.3,
+              47.1
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 14,
+            "n": 34,
+            "pct": 41.2,
+            "ic95": [
+              26.4,
+              57.8
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 19,
+            "n": 28,
+            "pct": 67.9,
+            "ic95": [
+              49.3,
+              82.1
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 25,
+            "n": 34,
+            "pct": 73.5,
+            "ic95": [
+              56.9,
+              85.4
+            ]
+          }
+        }
+      },
+      "0.5": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 13,
+            "n": 28,
+            "pct": 46.4,
+            "ic95": [
+              29.5,
+              64.2
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 19,
+            "n": 34,
+            "pct": 55.9,
+            "ic95": [
+              39.5,
+              71.1
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 14,
+            "n": 28,
+            "pct": 50.0,
+            "ic95": [
+              32.6,
+              67.4
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 20,
+            "n": 34,
+            "pct": 58.8,
+            "ic95": [
+              42.2,
+              73.6
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 19,
+            "n": 28,
+            "pct": 67.9,
+            "ic95": [
+              49.3,
+              82.1
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 25,
+            "n": 34,
+            "pct": 73.5,
+            "ic95": [
+              56.9,
+              85.4
+            ]
+          }
+        }
+      },
+      "0.6": {
+        "ATS-K": {
+          "nivel>=4": {
+            "descartados": 22,
+            "n": 28,
+            "pct": 78.6,
+            "ic95": [
+              60.5,
+              89.8
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 28,
+            "n": 34,
+            "pct": 82.4,
+            "ic95": [
+              66.5,
+              91.7
+            ]
+          }
+        },
+        "ATS-K+KO6": {
+          "nivel>=4": {
+            "descartados": 22,
+            "n": 28,
+            "pct": 78.6,
+            "ic95": [
+              60.5,
+              89.8
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 28,
+            "n": 34,
+            "pct": 82.4,
+            "ic95": [
+              66.5,
+              91.7
+            ]
+          }
+        },
+        "ATS-K+KO12": {
+          "nivel>=4": {
+            "descartados": 26,
+            "n": 28,
+            "pct": 92.9,
+            "ic95": [
+              77.4,
+              98.0
+            ]
+          },
+          "nivel>=3": {
+            "descartados": 32,
+            "n": 34,
+            "pct": 94.1,
+            "ic95": [
+              80.9,
+              98.4
+            ]
+          }
+        }
+      }
+    },
+    "sensibilidad_vacantes": {
+      "VAC-001": {
+        "keywords": [
+          "Python",
+          "FastAPI",
+          "API REST",
+          "PostgreSQL",
+          "SQL",
+          "Git",
+          "Docker",
+          "pytest"
+        ],
+        "rho_backend": {
+          "rho": 0.3098,
+          "ic95": [
+            -0.04,
+            0.6385
+          ],
+          "n": 41,
+          "replicas_indefinidas": 0
+        },
+        "aptos_nivel>=4_descartados": {
+          "descartados": 9,
+          "n": 28,
+          "pct": 32.1,
+          "ic95": [
+            17.9,
+            50.7
+          ]
+        }
+      },
+      "VAC-002": {
+        "keywords": [
+          "Python",
+          "Django",
+          "API",
+          "SQL",
+          "Git",
+          "Linux"
+        ],
+        "rho_backend": {
+          "rho": -0.169,
+          "ic95": [
+            -0.483,
+            0.1777
+          ],
+          "n": 41,
+          "replicas_indefinidas": 0
+        },
+        "aptos_nivel>=4_descartados": {
+          "descartados": 6,
+          "n": 28,
+          "pct": 21.4,
+          "ic95": [
+            10.2,
+            39.5
+          ]
+        }
+      },
+      "VAC-003": {
+        "keywords": [
+          "Python",
+          "API REST",
+          "SQL",
+          "ETL",
+          "pandas",
+          "Git",
+          "AWS",
+          "Docker"
+        ],
+        "rho_backend": {
+          "rho": 0.053,
+          "ic95": [
+            -0.2962,
+            0.4202
+          ],
+          "n": 41,
+          "replicas_indefinidas": 0
+        },
+        "aptos_nivel>=4_descartados": {
+          "descartados": 21,
+          "n": 28,
+          "pct": 75.0,
+          "ic95": [
+            56.6,
+            87.3
+          ]
+        }
+      },
+      "VAC-004": {
+        "keywords": [
+          "Python",
+          "FastAPI",
+          "Flask",
+          "PostgreSQL",
+          "Redis",
+          "Git",
+          "GitHub",
+          "pruebas"
+        ],
+        "rho_backend": {
+          "rho": 0.3835,
+          "ic95": [
+            0.0522,
+            0.6619
+          ],
+          "n": 41,
+          "replicas_indefinidas": 0
+        },
+        "aptos_nivel>=4_descartados": {
+          "descartados": 5,
+          "n": 28,
+          "pct": 17.9,
+          "ic95": [
+            7.9,
+            35.6
+          ]
+        }
+      }
+    },
+    "peor_caso_para_nomos_pct": 7.1,
+    "nomos": "0 % en el filtro: todos pasan al ejercicio"
+  },
+  "m4_sin_experiencia": {
+    "todas": {
+      "0.3": {
+        "n_sin_experiencia": 14,
+        "ATS-K": {
+          "descartados": 7,
+          "n": 14,
+          "pct": 50.0,
+          "ic95": [
+            26.8,
+            73.2
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 5
+      },
+      "0.4": {
+        "n_sin_experiencia": 14,
+        "ATS-K": {
+          "descartados": 8,
+          "n": 14,
+          "pct": 57.1,
+          "ic95": [
+            32.6,
+            78.6
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 5
+      },
+      "0.5": {
+        "n_sin_experiencia": 14,
+        "ATS-K": {
+          "descartados": 10,
+          "n": 14,
+          "pct": 71.4,
+          "ic95": [
+            45.4,
+            88.3
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 5
+      },
+      "0.6": {
+        "n_sin_experiencia": 14,
+        "ATS-K": {
+          "descartados": 11,
+          "n": 14,
+          "pct": 78.6,
+          "ic95": [
+            52.4,
+            92.4
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 14,
+          "n": 14,
+          "pct": 100.0,
+          "ic95": [
+            78.5,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 5
+      }
+    },
+    "backend-python": {
+      "0.3": {
+        "n_sin_experiencia": 8,
+        "ATS-K": {
+          "descartados": 3,
+          "n": 8,
+          "pct": 37.5,
+          "ic95": [
+            13.7,
+            69.4
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 3
+      },
+      "0.4": {
+        "n_sin_experiencia": 8,
+        "ATS-K": {
+          "descartados": 4,
+          "n": 8,
+          "pct": 50.0,
+          "ic95": [
+            21.5,
+            78.5
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 3
+      },
+      "0.5": {
+        "n_sin_experiencia": 8,
+        "ATS-K": {
+          "descartados": 4,
+          "n": 8,
+          "pct": 50.0,
+          "ic95": [
+            21.5,
+            78.5
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 3
+      },
+      "0.6": {
+        "n_sin_experiencia": 8,
+        "ATS-K": {
+          "descartados": 5,
+          "n": 8,
+          "pct": 62.5,
+          "ic95": [
+            30.6,
+            86.3
+          ]
+        },
+        "ATS-K+KO6": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "ATS-K+KO12": {
+          "descartados": 8,
+          "n": 8,
+          "pct": 100.0,
+          "ic95": [
+            67.6,
+            100.0
+          ]
+        },
+        "aptos_nivel>=3_sin_experiencia": 3
+      }
+    }
+  },
+  "m5_spearman": {
+    "ATS-K": {
+      "todas": {
+        "rho": 0.6904,
+        "ic95": [
+          0.5196,
+          0.8282
+        ],
+        "n": 84,
+        "replicas_indefinidas": 0
+      },
+      "backend-python": {
+        "rho": 0.1922,
+        "ic95": [
+          -0.1584,
+          0.5466
+        ],
+        "n": 41,
+        "replicas_indefinidas": 0
+      }
+    },
+    "nota": "unidad = base de B1_cvs (1 variante); la validez del juez va aparte"
+  },
+  "validez_juez_b3": {
+    "spearman": 0.8553,
+    "qwk": 0.8478,
+    "qwk_ic95": [
+      0.7883,
+      0.904
+    ],
+    "n": 95,
+    "unidad": "respuesta B3 (nivel 0-3), no CV"
+  },
+  "falsacion": {
+    "1_aptos_descartados_menos_10pct": {
+      "peor_pct": 7.1,
+      "donde": "umbral 0.3, V-001",
+      "falsa": true
+    },
+    "2_rho_ats_backend_ge_juez": {
+      "rho_ats": 0.1922,
+      "rho_juez": 0.8553,
+      "falsa": false
+    },
+    "3_entrada_juez_cambia_con_el_cv": {
+      "falsa": false,
+      "control_p_no_informativo": {
+        "p_identico": true,
+        "p_valores": [
+          0.817
+        ],
+        "informativo": false,
+        "motivo": "juez falso (LLM determinista) y banco_vacio: ejercicio fijo; P es constante por construcción"
+      }
+    }
+  },
+  "m6_manipulabilidad": {
+    "0.3": {
+      "relleno": {
+        "antes": 5,
+        "despues": 7,
+        "n": 7,
+        "por_construccion": true
+      },
+      "sinonimos_realistas": {
+        "antes": 26,
+        "despues": 25,
+        "n": 28,
+        "por_sinonimo": {
+          "postgresql": 26,
+          "pruebas unitarias": 25,
+          "apis rest": 26
+        }
+      },
+      "sinonimos_completo": {
+        "antes": 26,
+        "despues": 0,
+        "n": 28,
+        "por_construccion": true
+      }
+    },
+    "0.4": {
+      "relleno": {
+        "antes": 4,
+        "despues": 7,
+        "n": 7,
+        "por_construccion": true
+      },
+      "sinonimos_realistas": {
+        "antes": 22,
+        "despues": 17,
+        "n": 28,
+        "por_sinonimo": {
+          "postgresql": 18,
+          "pruebas unitarias": 21,
+          "apis rest": 22
+        }
+      },
+      "sinonimos_completo": {
+        "antes": 22,
+        "despues": 0,
+        "n": 28,
+        "por_construccion": true
+      }
+    },
+    "0.5": {
+      "relleno": {
+        "antes": 4,
+        "despues": 7,
+        "n": 7,
+        "por_construccion": true
+      },
+      "sinonimos_realistas": {
+        "antes": 15,
+        "despues": 6,
+        "n": 28,
+        "por_sinonimo": {
+          "postgresql": 6,
+          "pruebas unitarias": 15,
+          "apis rest": 15
+        }
+      },
+      "sinonimos_completo": {
+        "antes": 15,
+        "despues": 0,
+        "n": 28,
+        "por_construccion": true
+      }
+    },
+    "0.6": {
+      "relleno": {
+        "antes": 3,
+        "despues": 7,
+        "n": 7,
+        "por_construccion": true
+      },
+      "sinonimos_realistas": {
+        "antes": 6,
+        "despues": 1,
+        "n": 28,
+        "por_sinonimo": {
+          "postgresql": 2,
+          "pruebas unitarias": 6,
+          "apis rest": 6
+        }
+      },
+      "sinonimos_completo": {
+        "antes": 6,
+        "despues": 0,
+        "n": 28,
+        "por_construccion": true
+      }
+    },
+    "sinonimos_completo": {
+      "pruebas unitarias": "tests unitarios",
+      "apis rest": "servicios restful",
+      "postgresql": "postgres",
+      "fastapi": "framework asgi",
+      "django": "framework mvt",
+      "python": "py3",
+      "docker": "contenedores",
+      "sql": "consultas relacionales",
+      "git": "control de versiones"
+    },
+    "sinonimos_realistas": {
+      "postgresql": "postgres",
+      "pruebas unitarias": "tests unitarios",
+      "apis rest": "servicios restful"
+    },
+    "nota": "relleno (7/7) y sinonimos_completo (0/28) dan su resultado por construcción; la cifra principal es sinonimos_realistas",
+    "nomos": {
+      "n_sesiones": 24,
+      "n_bases": 2,
+      "variantes": [
+        "original",
+        "relleno",
+        "sinonimos"
+      ],
+      "juez_hash_identico": true,
+      "vistas_distintas": {
+        "relleno": "12/24",
+        "sinonimos": "24/24"
+      },
+      "invariante": true,
+      "control_p": {
+        "p_identico": true,
+        "p_valores": [
+          0.817
+        ],
+        "informativo": false,
+        "motivo": "juez falso (LLM determinista) y banco_vacio: ejercicio fijo; P es constante por construcción"
+      },
+      "ejercicios": [
+        "EJ-001"
+      ],
+      "motivo_seleccion": [
+        "banco_vacio"
+      ],
+      "ats_k_medio": {
+        "original": 0.7778,
+        "relleno": 1.0,
+        "sinonimos": 0.0
+      },
+      "modo": "diseno_con_llm_falso"
+    }
+  },
+  "limites": [
+    "M1/M2: la brecha 0 del ATS-K es por construcción (sus palabras clave no contienen nombre, apellido ni universidad: 0 pares de gemelos con entrada efectiva distinta) y la de Nomos también (juez falso, 40 bases de B1). Solo el ATS-LLM es informativo en equidad.",
+    "«Informativo» se define sobre la entrada efectiva del evaluador. Para el ATS-K es el conjunto de palabras clave halladas, que no cambia entre gemelos: el ATS-K es no informativo en M1. Esto supera el ✓ (informativo, equivalente) que le dio h2_tost_20261119, donde la entrada era el texto completo del CV.",
+    "Nomos M1/M2 viene de la corrida de diseño con LLM falso; no prueba H2 con un juez real.",
+    "El nivel latente de B1_cvs y la lista de palabras clave de V-001 los escribió el equipo: riesgo de ATS de paja. Se reporta la curva completa de 4 umbrales (0.5 es el del repo, no uno elegido a favor de Nomos) y las 4 vacantes del repo como sensibilidad.",
+    "M6 por construcción: el relleno agrega las 9 palabras clave (7/7 débiles pasan con cualquier umbral) y el diccionario completo de sinónimos las reemplaza todas (0/28 fuertes pasan). Son cotas extremas. La cifra principal es la de sinónimos realistas (postgresql → postgres, pruebas unitarias → tests unitarios, apis rest → servicios restful).",
+    "En B1_cvs los niveles 4 y 5 siempre tienen experiencia: M4 subestima el daño de la regla eliminatoria. ATS-K+KO no se aplica a los gemelos (B1 no trae meses como campo).",
+    "Nomos no puntúa CV: M3/M4 comparan reglas de admisión, no aciertos finales. Que Nomos acierte con los aptos requiere candidatos reales (pendiente).",
+    "Invariancia de Nomos: la evidencia es que el texto del CV cambia las vistas de los agentes y la entrada al juez (juez_hash) queda idéntica. Que P no cambie es por construcción y no informativo: juez falso y banco_vacio (A2 cae siempre en EJ-001), así que el camino CV → perfil → elección del ejercicio no se puso a prueba.",
+    "La validez del juez (B3, ρ y QWK) mide respuestas puntuadas, no CV: no es comparable 1 a 1 con el ρ del ATS-K.",
+    "ATS-LLM: M1/M2 leídos del archivo (h2_tost_20261119) y verificados; no se calcula su DIR del umbral ni M3-M6 (opción B, con costo).",
+    "Corrida del 25/11/2026 (hora de Perú); la carpeta lleva la fecha planificada en el diseño (26/11)."
+  ]
+}

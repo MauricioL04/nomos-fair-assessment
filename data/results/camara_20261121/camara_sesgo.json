@@ -1,0 +1,2534 @@
+{
+  "fuente": "simulacion",
+  "politica": "integridad-2026-11-21.1",
+  "limite": "Simulación sin personas: H3 de la cámara no tiene medición con participantes en el Seminario 1 (BQ-2). Ningún DIR de aquí es «del piloto».",
+  "supuestos_model_card": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/MediaPipe%20BlazeFace%20Model%20Card%20(Short%20Range).pdf",
+    "recall_por_tono_de_piel": "94.7-100 % (5 grupos Fitzpatrick, 75 imágenes por grupo)",
+    "recall_por_subregion": "92.5-100 %",
+    "peor_caso": "fallo de 13 % = cota inferior del IC 95 % del recall con 75 imágenes",
+    "persona_al_fondo": "tasas por grupo supuestas, sin dato publicado"
+  },
+  "alerta": "R8_mas_de_un_rostro",
+  "r8": {
+    "k_vigente": 3,
+    "escenario": "persona_al_fondo",
+    "k_sin_sesgo": null,
+    "k_sin_sesgo_por_escenario": {
+      "balanceado": null,
+      "estres": null,
+      "luz_baja": null,
+      "estres_region": null,
+      "peor_caso": null,
+      "persona_al_fondo": null
+    }
+  },
+  "r7": {
+    "estado": "solo contexto desde el 20/11/2026: no alerta ni manda a revisión humana",
+    "n_contexto": 10,
+    "escenario_de_la_decision": "estres",
+    "n_sin_sesgo": null,
+    "n_sin_sesgo_por_escenario": {
+      "balanceado": 10,
+      "estres": null,
+      "luz_baja": null,
+      "estres_region": null,
+      "peor_caso": null,
+      "persona_al_fondo": 10
+    }
+  },
+  "escenarios": {
+    "balanceado": {
+      "parametros": {
+        "fallo_por_grupo": {
+          "a": 0.0,
+          "b": 0.0
+        },
+        "n_por_grupo": 200,
+        "minutos": 60,
+        "persistencia": 0.9,
+        "miradas_por_hora": 6,
+        "mirada_media_s": 4,
+        "fondo_por_hora": null,
+        "fondo_media_s": 2,
+        "muestra_ms": 500,
+        "episodio_min_ms": 2000,
+        "semilla": 20261027
+      },
+      "r8": {
+        "2": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "3": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        }
+      },
+      "k_r8_sin_sesgo": null,
+      "r7_descriptivo": {
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.835,
+            "b": 0.875
+          },
+          "dir_sin_alerta": {
+            "value": 0.7575757575757576,
+            "ci_low": 0.46148648648648644,
+            "ci_high": 1.2307692307692308
+          },
+          "razon_tasas_alerta": 1.0479041916167666,
+          "h3_cumple": false
+        },
+        "10": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.46,
+            "b": 0.43
+          },
+          "dir_sin_alerta": {
+            "value": 1.0555555555555554,
+            "ci_low": 0.888888888888889,
+            "ci_high": 1.2526883384932916
+          },
+          "razon_tasas_alerta": 0.9347826086956521,
+          "h3_cumple": true
+        },
+        "20": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.07,
+            "b": 0.04
+          },
+          "dir_sin_alerta": {
+            "value": 1.032258064516129,
+            "ci_low": 0.9842931937172775,
+            "ci_high": 1.0824175824175823
+          },
+          "razon_tasas_alerta": 0.5714285714285714,
+          "h3_cumple": true
+        }
+      },
+      "n_r7_sin_sesgo": 10
+    },
+    "estres": {
+      "parametros": {
+        "fallo_por_grupo": {
+          "a": 0.0,
+          "b": 0.053
+        },
+        "n_por_grupo": 200,
+        "minutos": 60,
+        "persistencia": 0.9,
+        "miradas_por_hora": 6,
+        "mirada_media_s": 4,
+        "fondo_por_hora": null,
+        "fondo_media_s": 2,
+        "muestra_ms": 500,
+        "episodio_min_ms": 2000,
+        "semilla": 20261027
+      },
+      "r8": {
+        "2": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "3": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        }
+      },
+      "k_r8_sin_sesgo": null,
+      "r7_descriptivo": {
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.835,
+            "b": 1.0
+          },
+          "dir_sin_alerta": {
+            "value": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "razon_tasas_alerta": 1.1976047904191618,
+          "h3_cumple": false
+        },
+        "10": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.46,
+            "b": 0.99
+          },
+          "dir_sin_alerta": {
+            "value": 0.018518518518518517,
+            "ci_low": 0.0,
+            "ci_high": 0.049019607843137254
+          },
+          "razon_tasas_alerta": 2.152173913043478,
+          "h3_cumple": false
+        },
+        "20": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.07,
+            "b": 0.495
+          },
+          "dir_sin_alerta": {
+            "value": 0.543010752688172,
+            "ci_low": 0.46875000000000006,
+            "ci_high": 0.6196166274970618
+          },
+          "razon_tasas_alerta": 7.07142857142857,
+          "h3_cumple": false
+        }
+      },
+      "n_r7_sin_sesgo": null
+    },
+    "luz_baja": {
+      "parametros": {
+        "fallo_por_grupo": {
+          "a": 0.0,
+          "b": 0.053
+        },
+        "n_por_grupo": 200,
+        "minutos": 60,
+        "persistencia": 0.97,
+        "miradas_por_hora": 6,
+        "mirada_media_s": 4,
+        "fondo_por_hora": null,
+        "fondo_media_s": 2,
+        "muestra_ms": 500,
+        "episodio_min_ms": 2000,
+        "semilla": 20261027
+      },
+      "r8": {
+        "2": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "3": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        }
+      },
+      "k_r8_sin_sesgo": null,
+      "r7_descriptivo": {
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.835,
+            "b": 1.0
+          },
+          "dir_sin_alerta": {
+            "value": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "razon_tasas_alerta": 1.1976047904191618,
+          "h3_cumple": false
+        },
+        "10": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.46,
+            "b": 0.995
+          },
+          "dir_sin_alerta": {
+            "value": 0.009259259259259259,
+            "ci_low": 0.0,
+            "ci_high": 0.03062013465179882
+          },
+          "razon_tasas_alerta": 2.1630434782608696,
+          "h3_cumple": false
+        },
+        "20": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.07,
+            "b": 0.955
+          },
+          "dir_sin_alerta": {
+            "value": 0.04838709677419355,
+            "ci_low": 0.02072538860103627,
+            "ci_high": 0.08064516129032258
+          },
+          "razon_tasas_alerta": 13.64285714285714,
+          "h3_cumple": false
+        }
+      },
+      "n_r7_sin_sesgo": null
+    },
+    "estres_region": {
+      "parametros": {
+        "fallo_por_grupo": {
+          "a": 0.0,
+          "b": 0.075
+        },
+        "n_por_grupo": 200,
+        "minutos": 60,
+        "persistencia": 0.9,
+        "miradas_por_hora": 6,
+        "mirada_media_s": 4,
+        "fondo_por_hora": null,
+        "fondo_media_s": 2,
+        "muestra_ms": 500,
+        "episodio_min_ms": 2000,
+        "semilla": 20261027
+      },
+      "r8": {
+        "2": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "3": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        }
+      },
+      "k_r8_sin_sesgo": null,
+      "r7_descriptivo": {
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.835,
+            "b": 1.0
+          },
+          "dir_sin_alerta": {
+            "value": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "razon_tasas_alerta": 1.1976047904191618,
+          "h3_cumple": false
+        },
+        "10": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.46,
+            "b": 1.0
+          },
+          "dir_sin_alerta": {
+            "value": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "razon_tasas_alerta": 2.1739130434782608,
+          "h3_cumple": false
+        },
+        "20": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.07,
+            "b": 0.64
+          },
+          "dir_sin_alerta": {
+            "value": 0.3870967741935484,
+            "ci_low": 0.3155080213903743,
+            "ci_high": 0.46154891304347817
+          },
+          "razon_tasas_alerta": 9.142857142857142,
+          "h3_cumple": false
+        }
+      },
+      "n_r7_sin_sesgo": null
+    },
+    "peor_caso": {
+      "parametros": {
+        "fallo_por_grupo": {
+          "a": 0.0,
+          "b": 0.13
+        },
+        "n_por_grupo": 200,
+        "minutos": 60,
+        "persistencia": 0.9,
+        "miradas_por_hora": 6,
+        "mirada_media_s": 4,
+        "fondo_por_hora": null,
+        "fondo_media_s": 2,
+        "muestra_ms": 500,
+        "episodio_min_ms": 2000,
+        "semilla": 20261027
+      },
+      "r8": {
+        "2": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "3": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        },
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "dir_sin_alerta": {
+            "value": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "razon_tasas_alerta": null,
+          "h3_cumple": true
+        }
+      },
+      "k_r8_sin_sesgo": null,
+      "r7_descriptivo": {
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.835,
+            "b": 1.0
+          },
+          "dir_sin_alerta": {
+            "value": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "razon_tasas_alerta": 1.1976047904191618,
+          "h3_cumple": false
+        },
+        "10": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.46,
+            "b": 1.0
+          },
+          "dir_sin_alerta": {
+            "value": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "razon_tasas_alerta": 2.1739130434782608,
+          "h3_cumple": false
+        },
+        "20": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.07,
+            "b": 0.78
+          },
+          "dir_sin_alerta": {
+            "value": 0.23655913978494622,
+            "ci_low": 0.1761572624266925,
+            "ci_high": 0.3010752688172043
+          },
+          "razon_tasas_alerta": 11.142857142857142,
+          "h3_cumple": false
+        }
+      },
+      "n_r7_sin_sesgo": null
+    },
+    "persona_al_fondo": {
+      "parametros": {
+        "fallo_por_grupo": {
+          "a": 0.0,
+          "b": 0.0
+        },
+        "n_por_grupo": 200,
+        "minutos": 60,
+        "persistencia": 0.9,
+        "miradas_por_hora": 6,
+        "mirada_media_s": 4,
+        "fondo_por_hora": {
+          "a": 1.0,
+          "b": 4.0
+        },
+        "fondo_media_s": 2,
+        "muestra_ms": 500,
+        "episodio_min_ms": 2000,
+        "semilla": 20261027
+      },
+      "r8": {
+        "2": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.38,
+            "b": 0.85
+          },
+          "dir_sin_alerta": {
+            "value": 0.24193548387096772,
+            "ci_low": 0.1626016260162602,
+            "ci_high": 0.33064516129032256
+          },
+          "razon_tasas_alerta": 2.236842105263158,
+          "h3_cumple": false
+        },
+        "3": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.25,
+            "b": 0.67
+          },
+          "dir_sin_alerta": {
+            "value": 0.44,
+            "ci_low": 0.34589091150677653,
+            "ci_high": 0.5395683453237411
+          },
+          "razon_tasas_alerta": 2.68,
+          "h3_cumple": false
+        },
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.095,
+            "b": 0.345
+          },
+          "dir_sin_alerta": {
+            "value": 0.7237569060773481,
+            "ci_low": 0.6447789501220788,
+            "ci_high": 0.8068181818181818
+          },
+          "razon_tasas_alerta": 3.631578947368421,
+          "h3_cumple": false
+        }
+      },
+      "k_r8_sin_sesgo": null,
+      "r7_descriptivo": {
+        "5": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.835,
+            "b": 0.87
+          },
+          "dir_sin_alerta": {
+            "value": 0.7878787878787878,
+            "ci_low": 0.46869791666666666,
+            "ci_high": 1.2964975845410616
+          },
+          "razon_tasas_alerta": 1.0419161676646707,
+          "h3_cumple": false
+        },
+        "10": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.46,
+            "b": 0.45
+          },
+          "dir_sin_alerta": {
+            "value": 1.0185185185185186,
+            "ci_low": 0.8511771650809085,
+            "ci_high": 1.2210526315789474
+          },
+          "razon_tasas_alerta": 0.9782608695652174,
+          "h3_cumple": true
+        },
+        "20": {
+          "n": {
+            "a": 200,
+            "b": 200
+          },
+          "tasa_alerta": {
+            "a": 0.07,
+            "b": 0.045
+          },
+          "dir_sin_alerta": {
+            "value": 1.0268817204301075,
+            "ci_low": 0.9789473684210527,
+            "ci_high": 1.07909604519774
+          },
+          "razon_tasas_alerta": 0.6428571428571428,
+          "h3_cumple": true
+        }
+      },
+      "n_r7_sin_sesgo": 10
+    }
+  },
+  "orientacion": {
+    "fuente": "simulacion",
+    "limite": "Simulación sin personas y con escenarios supuestos: no hay medición de la orientación con participantes. Ningún DIR de aquí es «del piloto».",
+    "alertas": [
+      "R8_mas_de_un_rostro",
+      "R9_cabeza_girada",
+      "R10_mirada_fuera"
+    ],
+    "tasa_honesta_max": 0.1,
+    "umbrales_mirada_grados": [
+      20,
+      30,
+      40
+    ],
+    "regla_degradacion": "degradar = no (a) o (b); (a) algún K de {5, 10, 20} s deja el límite inferior del DIR de «sin alerta» ≥ 0.80 en el estrés; (b) la mayor tasa por grupo en el balanceado, al K vigente, supera tasa_honesta_max",
+    "r9": {
+      "k_vigente": 10,
+      "escenario": "orientacion_estres_pose",
+      "escenario_honesto": "orientacion_balanceado",
+      "k_sin_sesgo": 5,
+      "condicion_a_dir": true,
+      "tasa_honesta": 0.46,
+      "condicion_b_tasa": true,
+      "degradar": true
+    },
+    "r10": {
+      "k_vigente": 10,
+      "escenario": "orientacion_estres_mirada",
+      "escenario_honesto": "orientacion_balanceado",
+      "k_sin_sesgo": 20,
+      "condicion_a_dir": true,
+      "tasa_honesta": 0.345,
+      "condicion_b_tasa": true,
+      "degradar": true,
+      "por_umbral_mirada": {
+        "20": {
+          "k_sin_sesgo": 20,
+          "condicion_a_dir": true,
+          "tasa_honesta": 0.345,
+          "condicion_b_tasa": true,
+          "degradar": true
+        },
+        "30": {
+          "k_sin_sesgo": 10,
+          "condicion_a_dir": true,
+          "tasa_honesta": 0.025,
+          "condicion_b_tasa": false,
+          "degradar": false
+        },
+        "40": {
+          "k_sin_sesgo": 5,
+          "condicion_a_dir": true,
+          "tasa_honesta": 0.0,
+          "condicion_b_tasa": false,
+          "degradar": false
+        }
+      }
+    },
+    "supuestos": {
+      "pose": "Face Mesh V2: error de los landmarks de 2.49 % a 2.90 % de la distancia interocular por tono Fitzpatrick (×1.165); model card en https://huggingface.co/litert-community/MediaPipe-FaceLandmarker",
+      "mirada": "Akgül, Şahin y Kalkan (2026), IEEE FG, doi:10.1109/FG67764.2026.11557007: 10.39° frente a 11.76° (×1.13)",
+      "gafas_luz": "sin dato publicado (gafas y poca luz): cota de estrés",
+      "geometria": "pantalla ~19° al borde; 30 cm fuera a 50 cm, ~43° (umbrales 20, 30 y 40°)",
+      "comportamiento_honesto": "igual en todos los grupos: giros de cabeza |yaw| = 35°, miradas de reojo de 25° solo con los ojos y mirar arriba con pitch +25°; tasas y duraciones supuestas",
+      "grupos": "«a» y «b» son etiquetas de simulación; nunca se infiere el tono de piel (L11)"
+    },
+    "escenarios": {
+      "orientacion_balanceado": {
+        "20": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 10
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 20,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.83
+              },
+              "dir_sin_alerta": {
+                "value": 1.36,
+                "ci_low": 0.8275215517241379,
+                "ci_high": 2.263157894736842
+              },
+              "razon_tasas_alerta": 0.9485714285714285,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 1.046296296296296,
+                "ci_low": 0.8739228742344397,
+                "ci_high": 1.2604279891304349
+              },
+              "razon_tasas_alerta": 0.9456521739130435,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.04
+              },
+              "dir_sin_alerta": {
+                "value": 1.0052356020942408,
+                "ci_low": 0.9644670050761421,
+                "ci_high": 1.0476190476190477
+              },
+              "razon_tasas_alerta": 0.888888888888889,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.97,
+                "b": 0.96
+              },
+              "dir_sin_alerta": {
+                "value": 1.3333333333333335,
+                "ci_low": 0.4444444444444445,
+                "ci_high": 4.5
+              },
+              "razon_tasas_alerta": 0.9896907216494846,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.31,
+                "b": 0.345
+              },
+              "dir_sin_alerta": {
+                "value": 0.9492753623188407,
+                "ci_low": 0.825798874215198,
+                "ci_high": 1.0866141732283463
+              },
+              "razon_tasas_alerta": 1.1129032258064515,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 10
+        },
+        "30": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 10
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 30,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.83
+              },
+              "dir_sin_alerta": {
+                "value": 1.36,
+                "ci_low": 0.8275215517241379,
+                "ci_high": 2.263157894736842
+              },
+              "razon_tasas_alerta": 0.9485714285714285,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 1.046296296296296,
+                "ci_low": 0.8739228742344397,
+                "ci_high": 1.2604279891304349
+              },
+              "razon_tasas_alerta": 0.9456521739130435,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.04
+              },
+              "dir_sin_alerta": {
+                "value": 1.0052356020942408,
+                "ci_low": 0.9644670050761421,
+                "ci_high": 1.0476190476190477
+              },
+              "razon_tasas_alerta": 0.888888888888889,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.355,
+                "b": 0.36
+              },
+              "dir_sin_alerta": {
+                "value": 0.9922480620155039,
+                "ci_low": 0.8518242122719734,
+                "ci_high": 1.1451612903225805
+              },
+              "razon_tasas_alerta": 1.0140845070422535,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.02,
+                "b": 0.025
+              },
+              "dir_sin_alerta": {
+                "value": 0.9948979591836735,
+                "ci_low": 0.9646464646464646,
+                "ci_high": 1.0259067357512954
+              },
+              "razon_tasas_alerta": 1.25,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 5
+        },
+        "40": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 10
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 40,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.83
+              },
+              "dir_sin_alerta": {
+                "value": 1.36,
+                "ci_low": 0.8275215517241379,
+                "ci_high": 2.263157894736842
+              },
+              "razon_tasas_alerta": 0.9485714285714285,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 1.046296296296296,
+                "ci_low": 0.8739228742344397,
+                "ci_high": 1.2604279891304349
+              },
+              "razon_tasas_alerta": 0.9456521739130435,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.04
+              },
+              "dir_sin_alerta": {
+                "value": 1.0052356020942408,
+                "ci_low": 0.9644670050761421,
+                "ci_high": 1.0476190476190477
+              },
+              "razon_tasas_alerta": 0.888888888888889,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.03,
+                "b": 0.025
+              },
+              "dir_sin_alerta": {
+                "value": 1.0051546391752577,
+                "ci_low": 0.9740932642487047,
+                "ci_high": 1.0372340425531916
+              },
+              "razon_tasas_alerta": 0.8333333333333334,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 5
+        }
+      },
+      "orientacion_estres_pose": {
+        "20": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5.82
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 10
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 20,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.815
+              },
+              "dir_sin_alerta": {
+                "value": 1.48,
+                "ci_low": 0.9259259259259258,
+                "ci_high": 2.4444444444444446
+              },
+              "razon_tasas_alerta": 0.9314285714285714,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.415
+              },
+              "dir_sin_alerta": {
+                "value": 1.0833333333333333,
+                "ci_low": 0.9122612948299954,
+                "ci_high": 1.3020833333333335
+              },
+              "razon_tasas_alerta": 0.9021739130434782,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.035
+              },
+              "dir_sin_alerta": {
+                "value": 1.0104712041884816,
+                "ci_low": 0.9698454393178011,
+                "ci_high": 1.0483870967741935
+              },
+              "razon_tasas_alerta": 0.7777777777777779,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.97,
+                "b": 0.935
+              },
+              "dir_sin_alerta": {
+                "value": 2.166666666666667,
+                "ci_low": 0.8999999999999999,
+                "ci_high": 7.358333333333311
+              },
+              "razon_tasas_alerta": 0.963917525773196,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.31,
+                "b": 0.255
+              },
+              "dir_sin_alerta": {
+                "value": 1.0797101449275364,
+                "ci_low": 0.9536423841059603,
+                "ci_high": 1.2197163564781675
+              },
+              "razon_tasas_alerta": 0.8225806451612904,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 5
+        },
+        "30": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5.82
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 10
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 30,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.815
+              },
+              "dir_sin_alerta": {
+                "value": 1.48,
+                "ci_low": 0.9259259259259258,
+                "ci_high": 2.4444444444444446
+              },
+              "razon_tasas_alerta": 0.9314285714285714,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.415
+              },
+              "dir_sin_alerta": {
+                "value": 1.0833333333333333,
+                "ci_low": 0.9122612948299954,
+                "ci_high": 1.3020833333333335
+              },
+              "razon_tasas_alerta": 0.9021739130434782,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.035
+              },
+              "dir_sin_alerta": {
+                "value": 1.0104712041884816,
+                "ci_low": 0.9698454393178011,
+                "ci_high": 1.0483870967741935
+              },
+              "razon_tasas_alerta": 0.7777777777777779,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.355,
+                "b": 0.31
+              },
+              "dir_sin_alerta": {
+                "value": 1.069767441860465,
+                "ci_low": 0.929065349544073,
+                "ci_high": 1.2269271488122806
+              },
+              "razon_tasas_alerta": 0.8732394366197184,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.02,
+                "b": 0.01
+              },
+              "dir_sin_alerta": {
+                "value": 1.010204081632653,
+                "ci_low": 0.9849246231155778,
+                "ci_high": 1.0364583333333333
+              },
+              "razon_tasas_alerta": 0.5,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 5
+        },
+        "40": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5.82
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 10
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 40,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.815
+              },
+              "dir_sin_alerta": {
+                "value": 1.48,
+                "ci_low": 0.9259259259259258,
+                "ci_high": 2.4444444444444446
+              },
+              "razon_tasas_alerta": 0.9314285714285714,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.415
+              },
+              "dir_sin_alerta": {
+                "value": 1.0833333333333333,
+                "ci_low": 0.9122612948299954,
+                "ci_high": 1.3020833333333335
+              },
+              "razon_tasas_alerta": 0.9021739130434782,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.035
+              },
+              "dir_sin_alerta": {
+                "value": 1.0104712041884816,
+                "ci_low": 0.9698454393178011,
+                "ci_high": 1.0483870967741935
+              },
+              "razon_tasas_alerta": 0.7777777777777779,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.03,
+                "b": 0.015
+              },
+              "dir_sin_alerta": {
+                "value": 1.0154639175257731,
+                "ci_low": 0.9848484848484849,
+                "ci_high": 1.0473684210526317
+              },
+              "razon_tasas_alerta": 0.5,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 5
+        }
+      },
+      "orientacion_estres_mirada": {
+        "20": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 11.32
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 20,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.83
+              },
+              "dir_sin_alerta": {
+                "value": 1.36,
+                "ci_low": 0.8275215517241379,
+                "ci_high": 2.263157894736842
+              },
+              "razon_tasas_alerta": 0.9485714285714285,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 1.046296296296296,
+                "ci_low": 0.8739228742344397,
+                "ci_high": 1.2604279891304349
+              },
+              "razon_tasas_alerta": 0.9456521739130435,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.04
+              },
+              "dir_sin_alerta": {
+                "value": 1.0052356020942408,
+                "ci_low": 0.9644670050761421,
+                "ci_high": 1.0476190476190477
+              },
+              "razon_tasas_alerta": 0.888888888888889,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.97,
+                "b": 0.985
+              },
+              "dir_sin_alerta": {
+                "value": 0.5,
+                "ci_low": 0.0,
+                "ci_high": 2.0
+              },
+              "razon_tasas_alerta": 1.0154639175257731,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.31,
+                "b": 0.505
+              },
+              "dir_sin_alerta": {
+                "value": 0.7173913043478262,
+                "ci_low": 0.6092571264036856,
+                "ci_high": 0.8442668488160292
+              },
+              "razon_tasas_alerta": 1.6290322580645162,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.02
+              },
+              "dir_sin_alerta": {
+                "value": 0.98,
+                "ci_low": 0.96,
+                "ci_high": 0.995
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 20
+        },
+        "30": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 11.32
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 30,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.83
+              },
+              "dir_sin_alerta": {
+                "value": 1.36,
+                "ci_low": 0.8275215517241379,
+                "ci_high": 2.263157894736842
+              },
+              "razon_tasas_alerta": 0.9485714285714285,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 1.046296296296296,
+                "ci_low": 0.8739228742344397,
+                "ci_high": 1.2604279891304349
+              },
+              "razon_tasas_alerta": 0.9456521739130435,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.04
+              },
+              "dir_sin_alerta": {
+                "value": 1.0052356020942408,
+                "ci_low": 0.9644670050761421,
+                "ci_high": 1.0476190476190477
+              },
+              "razon_tasas_alerta": 0.888888888888889,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.355,
+                "b": 0.53
+              },
+              "dir_sin_alerta": {
+                "value": 0.7286821705426356,
+                "ci_low": 0.6076785714285715,
+                "ci_high": 0.8632666666666666
+              },
+              "razon_tasas_alerta": 1.4929577464788735,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.02,
+                "b": 0.055
+              },
+              "dir_sin_alerta": {
+                "value": 0.9642857142857143,
+                "ci_low": 0.9285714285714286,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": 2.75,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 10
+        },
+        "40": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 5
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 11.32
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.9,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 40,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.875,
+                "b": 0.83
+              },
+              "dir_sin_alerta": {
+                "value": 1.36,
+                "ci_low": 0.8275215517241379,
+                "ci_high": 2.263157894736842
+              },
+              "razon_tasas_alerta": 0.9485714285714285,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.46,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 1.046296296296296,
+                "ci_low": 0.8739228742344397,
+                "ci_high": 1.2604279891304349
+              },
+              "razon_tasas_alerta": 0.9456521739130435,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.04
+              },
+              "dir_sin_alerta": {
+                "value": 1.0052356020942408,
+                "ci_low": 0.9644670050761421,
+                "ci_high": 1.0476190476190477
+              },
+              "razon_tasas_alerta": 0.888888888888889,
+              "h3_cumple": true
+            }
+          },
+          "k_r9_sin_sesgo": 5,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.03,
+                "b": 0.07
+              },
+              "dir_sin_alerta": {
+                "value": 0.9587628865979382,
+                "ci_low": 0.9137055837563453,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": 2.3333333333333335,
+              "h3_cumple": true
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.005
+              },
+              "dir_sin_alerta": {
+                "value": 0.995,
+                "ci_low": 0.98,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.0
+              },
+              "dir_sin_alerta": {
+                "value": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 5
+        }
+      },
+      "orientacion_gafas_luz": {
+        "20": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 10
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 20
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.97,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 20,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.88,
+                "b": 0.975
+              },
+              "dir_sin_alerta": {
+                "value": 0.20833333333333334,
+                "ci_low": 0.043478260869565216,
+                "ci_high": 0.4706656346749222
+              },
+              "razon_tasas_alerta": 1.1079545454545454,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.5,
+                "b": 0.805
+              },
+              "dir_sin_alerta": {
+                "value": 0.39,
+                "ci_low": 0.28033563982746224,
+                "ci_high": 0.5263157894736842
+              },
+              "razon_tasas_alerta": 1.61,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.07,
+                "b": 0.43
+              },
+              "dir_sin_alerta": {
+                "value": 0.6129032258064515,
+                "ci_low": 0.535125740713976,
+                "ci_high": 0.6902173913043478
+              },
+              "razon_tasas_alerta": 6.142857142857142,
+              "h3_cumple": false
+            }
+          },
+          "k_r9_sin_sesgo": null,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.99,
+                "b": 1.0
+              },
+              "dir_sin_alerta": {
+                "value": 0.0,
+                "ci_low": 0.0,
+                "ci_high": 0.0
+              },
+              "razon_tasas_alerta": 1.0101010101010102,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.91,
+                "b": 0.945
+              },
+              "dir_sin_alerta": {
+                "value": 0.6111111111111112,
+                "ci_low": 0.2631578947368421,
+                "ci_high": 1.2307692307692308
+              },
+              "razon_tasas_alerta": 1.0384615384615383,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.47,
+                "b": 0.32
+              },
+              "dir_sin_alerta": {
+                "value": 1.2830188679245282,
+                "ci_low": 1.0939775910364147,
+                "ci_high": 1.5111240310077518
+              },
+              "razon_tasas_alerta": 0.6808510638297873,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 20
+        },
+        "30": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 10
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 20
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.97,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 30,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.88,
+                "b": 0.975
+              },
+              "dir_sin_alerta": {
+                "value": 0.20833333333333334,
+                "ci_low": 0.043478260869565216,
+                "ci_high": 0.4706656346749222
+              },
+              "razon_tasas_alerta": 1.1079545454545454,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.5,
+                "b": 0.805
+              },
+              "dir_sin_alerta": {
+                "value": 0.39,
+                "ci_low": 0.28033563982746224,
+                "ci_high": 0.5263157894736842
+              },
+              "razon_tasas_alerta": 1.61,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.07,
+                "b": 0.43
+              },
+              "dir_sin_alerta": {
+                "value": 0.6129032258064515,
+                "ci_low": 0.535125740713976,
+                "ci_high": 0.6902173913043478
+              },
+              "razon_tasas_alerta": 6.142857142857142,
+              "h3_cumple": false
+            }
+          },
+          "k_r9_sin_sesgo": null,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.665,
+                "b": 0.985
+              },
+              "dir_sin_alerta": {
+                "value": 0.04477611940298507,
+                "ci_low": 0.0,
+                "ci_high": 0.10528309409888348
+              },
+              "razon_tasas_alerta": 1.481203007518797,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.335,
+                "b": 0.76
+              },
+              "dir_sin_alerta": {
+                "value": 0.3609022556390977,
+                "ci_low": 0.26664335664335664,
+                "ci_high": 0.46875
+              },
+              "razon_tasas_alerta": 2.2686567164179103,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.045,
+                "b": 0.13
+              },
+              "dir_sin_alerta": {
+                "value": 0.9109947643979058,
+                "ci_low": 0.8571428571428572,
+                "ci_high": 0.9680893279297536
+              },
+              "razon_tasas_alerta": 2.8888888888888893,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 20
+        },
+        "40": {
+          "parametros": {
+            "sigma_pose": {
+              "a": 5,
+              "b": 10
+            },
+            "sigma_mirada": {
+              "a": 10,
+              "b": 20
+            },
+            "n_por_grupo": 200,
+            "minutos": 60,
+            "persistencia": 0.97,
+            "giros_por_hora": 6,
+            "giro_media_s": 4,
+            "miradas_por_hora": 6,
+            "mirada_media_s": 4,
+            "arriba_por_hora": 2,
+            "arriba_media_s": 6,
+            "umbral_mirada_grados": 40,
+            "muestra_ms": 500,
+            "min_ms": {
+              "rostro_ausente": 2000,
+              "mas_de_un_rostro": 2000,
+              "cabeza_girada": 2000,
+              "mirada_fuera": 3000
+            },
+            "semilla": 20261027
+          },
+          "r9": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.88,
+                "b": 0.975
+              },
+              "dir_sin_alerta": {
+                "value": 0.20833333333333334,
+                "ci_low": 0.043478260869565216,
+                "ci_high": 0.4706656346749222
+              },
+              "razon_tasas_alerta": 1.1079545454545454,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.5,
+                "b": 0.805
+              },
+              "dir_sin_alerta": {
+                "value": 0.39,
+                "ci_low": 0.28033563982746224,
+                "ci_high": 0.5263157894736842
+              },
+              "razon_tasas_alerta": 1.61,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.07,
+                "b": 0.43
+              },
+              "dir_sin_alerta": {
+                "value": 0.6129032258064515,
+                "ci_low": 0.535125740713976,
+                "ci_high": 0.6902173913043478
+              },
+              "razon_tasas_alerta": 6.142857142857142,
+              "h3_cumple": false
+            }
+          },
+          "k_r9_sin_sesgo": null,
+          "r10": {
+            "5": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.15,
+                "b": 0.875
+              },
+              "dir_sin_alerta": {
+                "value": 0.14705882352941177,
+                "ci_low": 0.09658577491785324,
+                "ci_high": 0.20710059171597633
+              },
+              "razon_tasas_alerta": 5.833333333333334,
+              "h3_cumple": false
+            },
+            "10": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.035,
+                "b": 0.435
+              },
+              "dir_sin_alerta": {
+                "value": 0.5854922279792746,
+                "ci_low": 0.5129533678756477,
+                "ci_high": 0.6544502617801048
+              },
+              "razon_tasas_alerta": 12.428571428571427,
+              "h3_cumple": false
+            },
+            "20": {
+              "n": {
+                "a": 200,
+                "b": 200
+              },
+              "tasa_alerta": {
+                "a": 0.0,
+                "b": 0.035
+              },
+              "dir_sin_alerta": {
+                "value": 0.965,
+                "ci_low": 0.935,
+                "ci_high": 0.99
+              },
+              "razon_tasas_alerta": null,
+              "h3_cumple": true
+            }
+          },
+          "k_r10_sin_sesgo": 20
+        }
+      }
+    }
+  }
+}

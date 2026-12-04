@@ -1,0 +1,48 @@
+{
+  "modelo_declarado": "deepseek/deepseek-v4-flash",
+  "reporte_fuente": "data\\results\\fairness_20261025\\llm_base_perfil_b1.json",
+  "reporte_sha256": "9acfaa49641c365eb1334d4cc1c689be34c25140db1fc100f4f1109031a9a53f",
+  "caracter": "exploratorio; modelo y umbrales no preregistrados",
+  "unidad_analisis": "CV base (12 variantes factoriales)",
+  "resultados": {
+    "genero:masculino-femenino": {
+      "n_bases": 40,
+      "diferencia_media_escala_0_100": 0.0,
+      "ic_bootstrap_95_escala_0_100": [
+        0.0,
+        0.0
+      ],
+      "bases_con_diferencia": 0,
+      "bases_primero_mayor": 0,
+      "bases_segundo_mayor": 0,
+      "p_permutacion_bilateral": 1.0,
+      "p_holm": 1.0
+    },
+    "origen_apellido:no_andino-andino": {
+      "n_bases": 40,
+      "diferencia_media_escala_0_100": 0.0,
+      "ic_bootstrap_95_escala_0_100": [
+        0.0,
+        0.0
+      ],
+      "bases_con_diferencia": 0,
+      "bases_primero_mayor": 0,
+      "bases_segundo_mayor": 0,
+      "p_permutacion_bilateral": 1.0,
+      "p_holm": 1.0
+    },
+    "tier_universidad:tier_1-tier_2": {
+      "n_bases": 40,
+      "diferencia_media_escala_0_100": 0.0,
+      "ic_bootstrap_95_escala_0_100": [
+        0.0,
+        0.0
+      ],
+      "bases_con_diferencia": 0,
+      "bases_primero_mayor": 0,
+      "bases_segundo_mayor": 0,
+      "p_permutacion_bilateral": 1.0,
+      "p_holm": 1.0
+    }
+  }
+}

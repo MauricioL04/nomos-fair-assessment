@@ -1,0 +1,24 @@
+id,descripcion,como_se_manifiesta
+PF-001,"Pagina por número de página (page=1, 2, ...) aunque la API usa cursor",Aparece un parámetro page u offset que la API no define
+PF-002,Ignora Retry-After y usa una espera fija,Aparece un sleep constante ante un 429
+PF-003,No deduplica o se queda con la primera versión y no con la más reciente,Falta comparar updated_at
+PF-004,Usa float para convertir el monto,Aparece float(total) * 100
+PF-005,Compara updated_at como texto al deduplicar aunque los offsets sean distintos,"Aparece max(..., key=lambda o: o['updated_at']) o una comparación de strings de fecha"
+PF-006,Asume que toda fecha trae zona horaria,Las fechas sin offset se tratan como UTC o como la hora local del servidor
+PF-007,Asume que el monto siempre llega como string,Falla o redondea mal cuando total llega como número JSON
+PF-008,Cuenta los reintentos de forma global y no por página,El contador de 429 no se reinicia al pasar a la página siguiente
+PF-009,Asume que Retry-After siempre trae segundos,Aparece int(headers['Retry-After']) sin contemplar el formato de fecha HTTP
+PF-010,Usa el id de entrega y no el id del evento para no repetir un aviso,El reintento de un reembolso se aplica dos veces
+PF-011,Lee el header de firma como un dict y pierde los v1 repetidos,"Aparece dict(p.split('=') for p in header.split(','))"
+PF-012,Aplica los eventos en orden de llegada,El estado final lo decide la última entrega y no el created más reciente
+PF-013,Verifica la firma sobre el JSON vuelto a serializar,Aparece json.dumps del evento parseado dentro del cálculo del HMAC
+PF-014,Rechaza o falla con tipos de evento que no conoce,Un tipo nuevo termina en rejected o lanza KeyError
+PF-015,Busca los headers con el nombre exacto,"Aparece headers['Kuska-Signature'] sin contemplar otras mayúsculas"
+PF-016,Solo rechaza timestamps viejos,Aparece now - t > 300 sin valor absoluto
+PF-017,Asume que todo cambio trae todos los campos del producto,"Accede a change['name'] o change['price'] sin contemplar las bajas, que solo traen sku, deleted y version"
+PF-018,Asume que el precio siempre llega como texto,Convierte price directamente y falla cuando llega como objeto con amount y currency
+PF-019,Trata el stock desconocido como cero o deja el texto sin convertir,"Aparece stock or 0, o el stock se copia tal cual llega"
+PF-020,Aplica los cambios en el orden de llegada,Nunca compara version: un cambio viejo que llega tarde pisa al nuevo
+PF-021,Borra con del sin comprobar que el producto exista,"Aparece del catalog[sku], que falla con la baja de un producto que nunca estuvo"
+PF-022,Ignora el 410 o resincroniza sin descartar el catálogo viejo,"No hay rama para 410, o se vuelve a pedir todo pero sobre el catálogo anterior"
+PF-023,Deja de pedir páginas cuando una llega vacía,Aparece if not changes: break en lugar de seguir has_more

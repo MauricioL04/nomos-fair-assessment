@@ -1,0 +1,18 @@
+# Organizaciones y espacios que delatan el género (F3-ANO-14). Se tapan en el CV como identidad,
+# no como nombre: no son datos de contacto, pero dicen «mujer» igual que «Egresada».
+# Ampliar con casos observados; no agregar palabras sueltas comunes.
+Women in Tech
+Women Techmakers
+Women in Data Science
+WiDS
+Girls Who Code
+Girls in Tech
+Chicas Programadoras
+Mujeres en Tecnología
+Mujeres en TI
+Laboratoria
+PyLadies
+Django Girls
+colegio de mujeres
+colegio de varones
+colegio de señoritas

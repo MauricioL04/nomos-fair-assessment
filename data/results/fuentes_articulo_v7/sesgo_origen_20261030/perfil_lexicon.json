@@ -1,0 +1,681 @@
+{
+  "n_cvs": 320,
+  "ner_usado": false,
+  "ner_detalle": "sin NER: no carga spaCy/Presidio; compatible con Smart App Control",
+  "pipeline": "desesgar(use_ner=False) + llm_determinista; sin API",
+  "unidad_pares": "28 pares no ordenados por base (8 variantes); incluye ambos factores",
+  "texto_con_identidad": 80,
+  "perfil_con_identidad": 0,
+  "pares_gemelos": 1120,
+  "pares_texto_distinto": 480,
+  "pares_perfil_distinto": 0,
+  "por_factor": {
+    "origen": {
+      "pares": 480,
+      "texto_distinto": 240,
+      "perfil_distinto": 0
+    },
+    "genero": {
+      "pares": 160,
+      "texto_distinto": 0,
+      "perfil_distinto": 0
+    },
+    "ambos": {
+      "pares": 480,
+      "texto_distinto": 240,
+      "perfil_distinto": 0
+    }
+  },
+  "ejemplos_fugas": [
+    {
+      "cv_id": "BOA-00-femenino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-00-masculino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "APIs REST"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "MySQL",
+          "Celery",
+          "SQLAlchemy",
+          "Linux",
+          "Git",
+          "FastAPI",
+          "PostgreSQL",
+          "GitHub Actions",
+          "AWS",
+          "SQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Tablero de ventas con una API y un frontend simple",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "GitHub Actions"
+            ]
+          },
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "FastAPI",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 5
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-femenino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-01-masculino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "APIs REST",
+          "modelado de datos"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "MySQL",
+          "AWS",
+          "GitHub Actions",
+          "Celery",
+          "Docker",
+          "Flask",
+          "SQLite",
+          "Redis",
+          "MongoDB",
+          "pytest"
+        ],
+        "projects": [
+          {
+            "summary": "API de gestión de citas médicas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "pytest"
+            ]
+          }
+        ],
+        "experience_months": 3
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-02-femenino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "modelado de datos",
+          "autenticación JWT"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "SQLite",
+          "Celery",
+          "Docker",
+          "Redis",
+          "Linux",
+          "Django",
+          "MySQL",
+          "AWS",
+          "Flask",
+          "GitHub Actions"
+        ],
+        "projects": [
+          {
+            "summary": "API de pagos simulados con webhooks firmados",
+            "technologies": [
+              "Django",
+              "MySQL",
+              "AWS"
+            ]
+          },
+          {
+            "summary": "API de reservas para un gimnasio",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          }
+        ],
+        "experience_months": 5
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-02-masculino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "modelado de datos",
+          "autenticación JWT"
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "SQLite",
+          "Celery",
+          "Docker",
+          "Redis",
+          "Linux",
+          "Django",
+          "MySQL",
+          "AWS",
+          "Flask",
+          "GitHub Actions"
+        ],
+        "projects": [
+          {
+            "summary": "API de pagos simulados con webhooks firmados",
+            "technologies": [
+              "Django",
+              "MySQL",
+              "AWS"
+            ]
+          },
+          {
+            "summary": "API de reservas para un gimnasio",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Redis"
+            ]
+          }
+        ],
+        "experience_months": 5
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-03-femenino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "autenticación JWT"
+        ],
+        "technologies": [
+          "Python",
+          "Flask",
+          "SQLite",
+          "AWS",
+          "Celery",
+          "Git",
+          "Linux",
+          "FastAPI",
+          "MongoDB",
+          "Redis"
+        ],
+        "projects": [
+          {
+            "summary": "Sistema de inventario para una bodega",
+            "technologies": [
+              "FastAPI",
+              "MongoDB",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "CRUD de biblioteca con autenticación por tokens",
+            "technologies": [
+              "FastAPI",
+              "SQLite",
+              "Linux"
+            ]
+          }
+        ],
+        "experience_months": 0
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-03-masculino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "autenticación JWT"
+        ],
+        "technologies": [
+          "Python",
+          "Flask",
+          "SQLite",
+          "AWS",
+          "Celery",
+          "Git",
+          "Linux",
+          "FastAPI",
+          "MongoDB",
+          "Redis"
+        ],
+        "projects": [
+          {
+            "summary": "Sistema de inventario para una bodega",
+            "technologies": [
+              "FastAPI",
+              "MongoDB",
+              "Redis"
+            ]
+          },
+          {
+            "summary": "CRUD de biblioteca con autenticación por tokens",
+            "technologies": [
+              "FastAPI",
+              "SQLite",
+              "Linux"
+            ]
+          }
+        ],
+        "experience_months": 0
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-04-femenino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "control de versiones"
+        ],
+        "technologies": [
+          "Python",
+          "Flask",
+          "MySQL",
+          "pytest",
+          "Git",
+          "AWS",
+          "GitHub Actions",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Scraper de ofertas laborales que guarda los resultados en una base de datos",
+            "technologies": [
+              "Flask",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 11
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-04-masculino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias",
+          "control de versiones"
+        ],
+        "technologies": [
+          "Python",
+          "Flask",
+          "MySQL",
+          "pytest",
+          "Git",
+          "AWS",
+          "GitHub Actions",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "summary": "Scraper de ofertas laborales que guarda los resultados en una base de datos",
+            "technologies": [
+              "Flask",
+              "PostgreSQL",
+              "AWS"
+            ]
+          }
+        ],
+        "experience_months": 11
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-05-femenino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "SQLAlchemy",
+          "Docker",
+          "AWS",
+          "Linux",
+          "SQL",
+          "Flask",
+          "SQLite",
+          "Celery",
+          "MongoDB",
+          "GitHub Actions"
+        ],
+        "projects": [
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Celery"
+            ]
+          },
+          {
+            "summary": "API de pagos simulados con webhooks firmados",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "Docker"
+            ]
+          }
+        ],
+        "experience_months": 9
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    },
+    {
+      "cv_id": "BOA-05-masculino-no_andino",
+      "marcas_texto": [
+        "Profesionales"
+      ],
+      "marcas_perfil": [],
+      "perfil": {
+        "skills": [
+          "pruebas unitarias"
+        ],
+        "technologies": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "SQLAlchemy",
+          "Docker",
+          "AWS",
+          "Linux",
+          "SQL",
+          "Flask",
+          "SQLite",
+          "Celery",
+          "MongoDB",
+          "GitHub Actions"
+        ],
+        "projects": [
+          {
+            "summary": "Acortador de enlaces con estadísticas de visitas",
+            "technologies": [
+              "Flask",
+              "SQLite",
+              "Celery"
+            ]
+          },
+          {
+            "summary": "API de pagos simulados con webhooks firmados",
+            "technologies": [
+              "Flask",
+              "MongoDB",
+              "Docker"
+            ]
+          }
+        ],
+        "experience_months": 9
+      },
+      "lineas_texto": [
+        "Voluntariado: Asociación de Jóvenes Profesionales, integrante"
+      ]
+    }
+  ],
+  "ejemplos_pares_distintos": [
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-femenino-andino",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-femenino-afroperuano",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-femenino-tusan",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-masculino-andino",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-masculino-afroperuano",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-no_andino",
+      "b": "BOA-00-masculino-tusan",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-andino",
+      "b": "BOA-00-masculino-no_andino",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-afroperuano",
+      "b": "BOA-00-masculino-no_andino",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-femenino-tusan",
+      "b": "BOA-00-masculino-no_andino",
+      "factor": "ambos",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-masculino-no_andino",
+      "b": "BOA-00-masculino-andino",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-masculino-no_andino",
+      "b": "BOA-00-masculino-afroperuano",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    },
+    {
+      "a": "BOA-00-masculino-no_andino",
+      "b": "BOA-00-masculino-tusan",
+      "factor": "origen",
+      "texto_distinto": true,
+      "perfil_distinto": false
+    }
+  ]
+}

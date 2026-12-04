@@ -1,0 +1,7 @@
+# Activos de terceros: se sirven byte a byte como los publica npm (sha256 en web/vendor/VENDOR.md).
+# Sin conversión de fin de línea, o el sha256 deja de coincidir en un checkout con autocrlf.
+web/vendor/** -text
+# Resultados con fin de línea LF en todo sistema: las huellas de MANIFEST.csv
+# (data/results/fuentes_articulo_v7) se calculan sobre este contenido normalizado.
+data/results/**/*.json text eol=lf
+data/results/**/*.csv text eol=lf

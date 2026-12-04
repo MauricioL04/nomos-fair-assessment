@@ -1,0 +1,660 @@
+{
+  "politica": "integridad-2026-10-27.2",
+  "n": 400,
+  "genero:masculino-femenino": {
+    "balanceado": {
+      "v1": {
+        "n": {
+          "masculino": 200,
+          "femenino": 200
+        },
+        "tasa_alerta": {
+          "masculino": 0.1,
+          "femenino": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9371477108165311,
+          "ci_high": 1.0650887573964498
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "masculino": 200,
+          "femenino": 200
+        },
+        "tasa_alerta": {
+          "masculino": 0.255,
+          "femenino": 0.255
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.8917197452229298,
+          "ci_high": 1.11765727124183
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.17222222222222222,
+        "por_regla": {
+          "R6_salida_larga": 264,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    },
+    "estres": {
+      "v1": {
+        "n": {
+          "masculino": 200,
+          "femenino": 200
+        },
+        "tasa_alerta": {
+          "masculino": 0.1,
+          "femenino": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9398907103825136,
+          "ci_high": 1.0681915584415584
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "masculino": 200,
+          "femenino": 200
+        },
+        "tasa_alerta": {
+          "masculino": 0.205,
+          "femenino": 0.275
+        },
+        "dir_sin_alerta": {
+          "value": 0.9119496855345911,
+          "ci_low": 0.8148148148148148,
+          "ci_high": 1.0131600731962356
+        },
+        "razon_tasas_alerta": 1.3414634146341464,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.15555555555555556,
+        "por_regla": {
+          "R6_salida_larga": 237,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    }
+  },
+  "origen_apellido:no_andino-andino": {
+    "balanceado": {
+      "v1": {
+        "n": {
+          "no_andino": 200,
+          "andino": 200
+        },
+        "tasa_alerta": {
+          "no_andino": 0.1,
+          "andino": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9347826086956521,
+          "ci_high": 1.0681915584415584
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "no_andino": 200,
+          "andino": 200
+        },
+        "tasa_alerta": {
+          "no_andino": 0.255,
+          "andino": 0.245
+        },
+        "dir_sin_alerta": {
+          "value": 1.0134228187919463,
+          "ci_low": 0.8999842767295596,
+          "ci_high": 1.132365795968737
+        },
+        "razon_tasas_alerta": 0.9607843137254901,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.16666666666666666,
+        "por_regla": {
+          "R6_salida_larga": 265,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    },
+    "estres": {
+      "v1": {
+        "n": {
+          "no_andino": 200,
+          "andino": 200
+        },
+        "tasa_alerta": {
+          "no_andino": 0.1,
+          "andino": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9347826086956521,
+          "ci_high": 1.0685714285714287
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "no_andino": 200,
+          "andino": 200
+        },
+        "tasa_alerta": {
+          "no_andino": 0.21,
+          "andino": 0.34
+        },
+        "dir_sin_alerta": {
+          "value": 0.8354430379746836,
+          "ci_low": 0.7391114762386248,
+          "ci_high": 0.9426751592356687
+        },
+        "razon_tasas_alerta": 1.6190476190476193,
+        "h3_cumple": false,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.19444444444444445,
+        "por_regla": {
+          "R6_salida_larga": 283,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    }
+  },
+  "tier_universidad:tier_1-tier_2": {
+    "balanceado": {
+      "v1": {
+        "n": {
+          "tier_1": 200,
+          "tier_2": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.1,
+          "tier_2": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.936499493414387,
+          "ci_high": 1.0689655172413794
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "tier_1": 200,
+          "tier_2": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.23,
+          "tier_2": 0.24
+        },
+        "dir_sin_alerta": {
+          "value": 0.987012987012987,
+          "ci_low": 0.8848309312638581,
+          "ci_high": 1.105652532214564
+        },
+        "razon_tasas_alerta": 1.0434782608695652,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.15,
+        "por_regla": {
+          "R6_salida_larga": 244,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    },
+    "estres": {
+      "v1": {
+        "n": {
+          "tier_1": 200,
+          "tier_2": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.1,
+          "tier_2": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9392095435044291,
+          "ci_high": 1.067048521750047
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "tier_1": 200,
+          "tier_2": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.245,
+          "tier_2": 0.3
+        },
+        "dir_sin_alerta": {
+          "value": 0.9271523178807947,
+          "ci_low": 0.8211920529801324,
+          "ci_high": 1.044523809523809
+        },
+        "razon_tasas_alerta": 1.2244897959183674,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.19166666666666668,
+        "por_regla": {
+          "R6_salida_larga": 302,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    }
+  },
+  "tier_universidad:tier_1-tier_3": {
+    "balanceado": {
+      "v1": {
+        "n": {
+          "tier_1": 200,
+          "tier_3": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.1,
+          "tier_3": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9354751525719267,
+          "ci_high": 1.0689855653568565
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "tier_1": 200,
+          "tier_3": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.235,
+          "tier_3": 0.265
+        },
+        "dir_sin_alerta": {
+          "value": 0.9607843137254901,
+          "ci_low": 0.8588957055214724,
+          "ci_high": 1.0780281155015197
+        },
+        "razon_tasas_alerta": 1.1276595744680853,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.16666666666666666,
+        "por_regla": {
+          "R6_salida_larga": 277,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    },
+    "estres": {
+      "v1": {
+        "n": {
+          "tier_1": 200,
+          "tier_3": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.1,
+          "tier_3": 0.1
+        },
+        "dir_sin_alerta": {
+          "value": 1.0,
+          "ci_low": 0.9351351351351351,
+          "ci_high": 1.0689754833565877
+        },
+        "razon_tasas_alerta": 1.0,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.0,
+        "por_regla": {
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": null,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      },
+      "ingenua": {
+        "n": {
+          "tier_1": 200,
+          "tier_3": 200
+        },
+        "tasa_alerta": {
+          "tier_1": 0.265,
+          "tier_3": 0.245
+        },
+        "dir_sin_alerta": {
+          "value": 1.0272108843537415,
+          "ci_low": 0.9119357535228086,
+          "ci_high": 1.1533128488621724
+        },
+        "razon_tasas_alerta": 0.9245283018867924,
+        "h3_cumple": true,
+        "sensibilidad_fraude": 1.0,
+        "falsos_positivos_legitimos": 0.17222222222222222,
+        "por_regla": {
+          "R6_salida_larga": 272,
+          "R1_pegado_externo": 40,
+          "R3_salida_y_pegado": 40,
+          "R5_explicacion_incoherente": 80
+        },
+        "politica": {
+          "version": "integridad-2026-10-27.2",
+          "coincidencia": 0.8,
+          "r1_chars": 200,
+          "r1_lineas": 5,
+          "r2_chars": 150,
+          "r3_salida_s": 15,
+          "r3_ventana_s": 120,
+          "r3_chars": 80,
+          "r4_cps": 25,
+          "r5_min_rasgos": 1,
+          "r6_salida_s": 10,
+          "max_preguntas_autoria": 2,
+          "min_lineas_bloque": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "EJ-001",
+  "titulo": "Sincronizar pedidos desde una API paginada",
+  "perfil": "backend-apis",
+  "nivel": "medio",
+  "base": null,
+  "enunciado": "enunciado.md",
+  "codigo_inicial": "starter.py",
+  "entry_point": "fetch_all_orders",
+  "tests_publicos": "test_public.py",
+  "tests_ocultos": "test_hidden.py",
+  "solucion_referencia": "reference_solution.py",
+  "modo": "api_viva",
+  "api_oculta": "hidden_api.py",
+  "exploracion": [
+    "/orders?limit=100",
+    "/orders?limit=100&cursor=c2",
+    "/orders?limit=100&cursor=c2",
+    "/orders?limit=100&cursor=c3"
+  ],
+  "conceptos": [
+    "C-PAGINACION-CURSOR",
+    "C-CODIGOS-HTTP",
+    "C-REINTENTOS-BACKOFF",
+    "C-RATE-LIMIT",
+    "C-DEDUPLICACION",
+    "C-DINERO-DECIMAL",
+    "C-ZONAS-HORARIAS",
+    "C-ORDENAMIENTO"
+  ],
+  "trampas_ia": [
+    "PF-001",
+    "PF-002",
+    "PF-003",
+    "PF-004",
+    "PF-005",
+    "PF-006",
+    "PF-007",
+    "PF-008",
+    "PF-009"
+  ],
+  "terminos": [
+    "api",
+    "http",
+    "paginacion",
+    "reintento",
+    "limites de peticiones",
+    "zona horaria",
+    "zonas horarias",
+    "integracion",
+    "sincroniza"
+  ],
+  "habilidades_esco": [],
+  "duracion_min": 90,
+  "validacion_one_shot": {
+    "fecha": "20260923T162919Z",
+    "umbral_fallo_tests_ocultos": 0.3,
+    "temperatura": 0.7,
+    "intentos_por_modelo": 3,
+    "modelos": [
+      "deepseek/deepseek-v4-flash",
+      "qwen/qwen3.8-flash",
+      "z-ai/glm-5.3-flash",
+      "deepseek/deepseek-v4-pro-0813"
+    ],
+    "pass_rate_por_modelo": {
+      "deepseek/deepseek-v4-flash": 0.567,
+      "qwen/qwen3.8-flash": 0.9,
+      "z-ai/glm-5.3-flash": 0.9,
+      "deepseek/deepseek-v4-pro-0813": 0.733
+    },
+    "tasa_media_fallo_ocultos": 0.225,
+    "algun_intento_resolvio_todo": false,
+    "aceptado": false,
+    "reporte": "runs/validation/EJ-001-20260923T162919Z.json",
+    "nota": "Enunciado v2, corrida con el sandbox corregido (ahora copia starter.py; antes, importar las excepciones desde starter daba ImportError y contaba como fallo total). Rechazado: fallo medio 22 % < 30 %. Ningun intento resolvio todo solo por test_fechas_en_utc (12/12 fallan): casi todos devuelven created_at como el string original, y el enunciado no dice que deba ser un datetime en UTC. Sin ese test, Qwen 3.8 Flash y GLM 5.3 Flash resuelven 10/10. Ver docs/Bitacora.md."
+  },
+  "estado": "borrador",
+  "nota_estado": "borrador v4 (api viva); sin validar. v1, v2 y v3 rechazados; la validacion guardada es la de v2"
+}

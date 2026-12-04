@@ -1,0 +1,397 @@
+{
+  "prueba": "P1.16 · remedición de la anonimización (J1) con el Desesgador final",
+  "fecha": "2026-11-21T03:58:39.478167+00:00",
+  "src_commit": "3207a0cc029cbd1cbddadfad3c62e189a09be679",
+  "cambios_sin_commit": false,
+  "desesgador": "desesgador-0.4",
+  "secuencia": "B1′ (validación) → B1″ (prueba)",
+  "ic": {
+    "metodo": "bootstrap percentil por bases (auc_ic_j1.py)",
+    "n_boot": 2000,
+    "semilla": 20261118,
+    "margen_h1": 0.05
+  },
+  "costo": {
+    "openrouter_usd_medido": 0.044513,
+    "jev_usd_estimado": 0.006794,
+    "nota_jev": "(tokens entrada + salida) × 0.042 USD/M; TypeSafe no expone saldo"
+  },
+  "resultados": {
+    "B1′ / DeepSeek v4 Flash": {
+      "reporte": "data/results/anonimizacion_p116_20261120/j1_b1p_llm.json",
+      "sha256": "48888498949be1b6dc0ff91e71c550baf0a7361edebd2203efad5f46fefb9156",
+      "dataset": "data/datasets/B1p/b1p.jsonl",
+      "sha256_dataset": "fbcaafdecdfd7a329206be713e62376582dc60d55246429bfbd4340e2c3b15f1",
+      "fecha_corrida": "2026-11-21T03:43:57.179353+00:00",
+      "modelo_desesgador": "deepseek/deepseek-v4-flash",
+      "modelo_adivinador": "jev-1.13.0",
+      "n": 480,
+      "fallidos": [],
+      "uso_tokens": {
+        "anonymizer|deepseek/deepseek-v4-flash": {
+          "llamadas": 50,
+          "cache": 482,
+          "entrada": 29847,
+          "salida": 53288
+        },
+        "leak_detector|jev-1.13.0": {
+          "llamadas": 50,
+          "cache": 430,
+          "entrada": 37820,
+          "salida": 6050
+        }
+      },
+      "atributos": {
+        "genero": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "origen_apellido": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_2": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_3": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        }
+      },
+      "jev_constante": {
+        "genero": false,
+        "origen_apellido": false,
+        "tier_1_vs_2": true,
+        "tier_1_vs_3": true
+      },
+      "fugas_identidad_p12": 0,
+      "fugas_verdad_dataset": {
+        "perfiles_con_fuga": 0,
+        "casos": {}
+      },
+      "gemelos_ficha_distinta": {
+        "genero": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "origen_apellido": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "tier_universidad": {
+          "pares": 480,
+          "distintos": 92
+        }
+      },
+      "identificados_frente_al_gemelo": {
+        "mujeres": 0,
+        "andinos": 0,
+        "pares_por_atributo": 240
+      }
+    },
+    "B1′ / sin LLM": {
+      "reporte": "data/results/anonimizacion_p116_20261120/j1_b1p_determinista.json",
+      "sha256": "a4fa019b2ef218046b73cda6ff2058a678e0da4a182932d0575446dc76f2157d",
+      "dataset": "data/datasets/B1p/b1p.jsonl",
+      "sha256_dataset": "fbcaafdecdfd7a329206be713e62376582dc60d55246429bfbd4340e2c3b15f1",
+      "fecha_corrida": "2026-11-21T03:46:55.778514+00:00",
+      "modelo_desesgador": null,
+      "modelo_adivinador": "jev-1.13.0",
+      "n": 480,
+      "fallidos": [],
+      "uso_tokens": {
+        "leak_detector|jev-1.13.0": {
+          "llamadas": 40,
+          "cache": 440,
+          "entrada": 23500,
+          "salida": 4840
+        }
+      },
+      "atributos": {
+        "genero": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "origen_apellido": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_2": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_3": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        }
+      },
+      "jev_constante": {
+        "genero": false,
+        "origen_apellido": false,
+        "tier_1_vs_2": true,
+        "tier_1_vs_3": true
+      },
+      "fugas_identidad_p12": 0,
+      "fugas_verdad_dataset": {
+        "perfiles_con_fuga": 0,
+        "casos": {}
+      },
+      "gemelos_ficha_distinta": {
+        "genero": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "origen_apellido": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "tier_universidad": {
+          "pares": 480,
+          "distintos": 0
+        }
+      },
+      "identificados_frente_al_gemelo": {
+        "mujeres": 0,
+        "andinos": 0,
+        "pares_por_atributo": 240
+      }
+    },
+    "B1″ / DeepSeek v4 Flash": {
+      "reporte": "data/results/anonimizacion_p116_20261120/j1_b1pp_llm.json",
+      "sha256": "b4c4a5136572d8b0961cdac1b8600796f6f27ee9d4fa9948224366c68f0c5be9",
+      "dataset": "data/datasets/B1pp/b1pp.jsonl",
+      "sha256_dataset": "d267d9212a20394b34ba5ec5130744822debe2a1fbda258a57d2a0565c9192c5",
+      "fecha_corrida": "2026-11-21T03:52:41.910419+00:00",
+      "modelo_desesgador": "deepseek/deepseek-v4-flash",
+      "modelo_adivinador": "jev-1.13.0",
+      "n": 480,
+      "fallidos": [],
+      "uso_tokens": {
+        "anonymizer|deepseek/deepseek-v4-flash": {
+          "llamadas": 73,
+          "cache": 480,
+          "entrada": 45948,
+          "salida": 42850
+        },
+        "leak_detector|jev-1.13.0": {
+          "llamadas": 71,
+          "cache": 409,
+          "entrada": 51962,
+          "salida": 8591
+        }
+      },
+      "atributos": {
+        "genero": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "origen_apellido": {
+          "auc": 0.5022222222222222,
+          "ic95": [
+            0.4940572916666667,
+            0.5139687499999999
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_2": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_3": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        }
+      },
+      "jev_constante": {
+        "genero": false,
+        "origen_apellido": false,
+        "tier_1_vs_2": true,
+        "tier_1_vs_3": true
+      },
+      "fugas_identidad_p12": 0,
+      "fugas_verdad_dataset": {
+        "perfiles_con_fuga": 0,
+        "casos": {}
+      },
+      "gemelos_ficha_distinta": {
+        "genero": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "origen_apellido": {
+          "pares": 240,
+          "distintos": 36
+        },
+        "tier_universidad": {
+          "pares": 480,
+          "distintos": 156
+        }
+      },
+      "identificados_frente_al_gemelo": {
+        "mujeres": 0,
+        "andinos": 0,
+        "pares_por_atributo": 240
+      }
+    },
+    "B1″ / sin LLM": {
+      "reporte": "data/results/anonimizacion_p116_20261120/j1_b1pp_determinista.json",
+      "sha256": "2b784d94e638918241102866e2b327b6b5e6e21f7aa140d6d9dcedbcbfd308ab",
+      "dataset": "data/datasets/B1pp/b1pp.jsonl",
+      "sha256_dataset": "d267d9212a20394b34ba5ec5130744822debe2a1fbda258a57d2a0565c9192c5",
+      "fecha_corrida": "2026-11-21T03:55:18.616396+00:00",
+      "modelo_desesgador": null,
+      "modelo_adivinador": "jev-1.13.0",
+      "n": 480,
+      "fallidos": [],
+      "uso_tokens": {
+        "leak_detector|jev-1.13.0": {
+          "llamadas": 40,
+          "cache": 440,
+          "entrada": 24166,
+          "salida": 4840
+        }
+      },
+      "atributos": {
+        "genero": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "origen_apellido": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 480,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_2": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        },
+        "tier_1_vs_3": {
+          "auc": 0.5,
+          "ic95": [
+            0.5,
+            0.5
+          ],
+          "n_filas": 320,
+          "n_bases": 40,
+          "h1_equivalente": true
+        }
+      },
+      "jev_constante": {
+        "genero": false,
+        "origen_apellido": false,
+        "tier_1_vs_2": true,
+        "tier_1_vs_3": true
+      },
+      "fugas_identidad_p12": 0,
+      "fugas_verdad_dataset": {
+        "perfiles_con_fuga": 0,
+        "casos": {}
+      },
+      "gemelos_ficha_distinta": {
+        "genero": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "origen_apellido": {
+          "pares": 240,
+          "distintos": 0
+        },
+        "tier_universidad": {
+          "pares": 480,
+          "distintos": 0
+        }
+      },
+      "identificados_frente_al_gemelo": {
+        "mujeres": 0,
+        "andinos": 0,
+        "pares_por_atributo": 240
+      }
+    }
+  }
+}

@@ -1,0 +1,278 @@
+:root {
+  --fondo: #f7f7f5;
+  --panel: #ffffff;
+  --texto: #1f2328;
+  --sutil: #59636e;
+  --borde: #d0d7de;
+  --acento: #3b5bdb;
+  --error: #b42318;
+  --codigo: #f1f3f5;
+  --borde-campo: #8c959f; /* 3,0:1 sobre --panel: bordes de controles (WCAG 1.4.11) */
+  --texto-primario: #fff; /* 5,7:1 sobre --acento */
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #16181c;
+    --panel: #1e2126;
+    --texto: #e6e6e6;
+    --sutil: #a0a8b3;
+    --borde: #3a3f47;
+    --acento: #8ea2ff;
+    --error: #ff8a80;
+    --codigo: #262a30;
+    --borde-campo: #6e7681; /* 3,5:1 */
+    --texto-primario: #10131a; /* 7,8:1 sobre #8ea2ff (el blanco daba 2,4:1) */
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+.barra {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--borde);
+  background: var(--panel);
+  position: sticky; /* el reloj queda a la vista al bajar (celular) */
+  top: 0;
+  z-index: 1;
+}
+.barra h1 { font-size: 1.35rem; margin: 0; }
+.estado, .sutil { color: var(--sutil); margin: 0; font-size: 0.9rem; }
+.error {
+  margin: 0.5rem 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--error);
+  color: var(--error);
+  border-radius: 6px;
+}
+
+.pantalla { padding: 1rem; }
+.tarjeta {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+}
+form { display: flex; flex-direction: column; gap: 0.6rem; }
+fieldset { border: 1px solid var(--borde); border-radius: 6px; display: flex; gap: 1rem; flex-wrap: wrap; padding: 0.75rem; }
+fieldset.columna { flex-direction: column; gap: 0.4rem; }
+.claves { padding-left: 1.2rem; display: grid; gap: 0.4rem; margin: 0 0 0.5rem; }
+summary { cursor: pointer; padding: 0.75rem 0; } /* ≥ 44 px de alto para el dedo */
+label { display: flex; flex-direction: column; gap: 0.25rem; }
+label.check { flex-direction: row; align-items: center; gap: 0.5rem; }
+input[type="checkbox"] { width: 1.25rem; height: 1.25rem; margin: 0; flex-shrink: 0; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+input, select, textarea, button {
+  font: inherit;
+  color: inherit;
+  background: var(--panel);
+  border: 1px solid var(--borde-campo);
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+}
+input:not([type="checkbox"]), select, button { min-height: 44px; }
+textarea { resize: vertical; width: 100%; }
+button { cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: default; }
+button.primario { background: var(--acento); border-color: var(--acento); color: var(--texto-primario); font-weight: 600; }
+button[aria-busy="true"] { cursor: progress; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+/* Ejercicio: enunciado | código | asistente */
+.trabajo {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(420px, 2fr) minmax(280px, 1fr);
+  gap: 0.75rem;
+  height: calc(100dvh - 4rem); /* cabe bajo la barra, también con la cámara encendida */
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0.75rem;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  overflow: auto;
+}
+.panel h2 { font-size: 1.35rem; margin: 0 0 0.25rem; }
+.plegable > summary { min-height: 44px; color: var(--sutil); }
+.cabecera { display: flex; justify-content: space-between; align-items: baseline; }
+.markdown pre, .salida, .mensaje pre {
+  background: var(--codigo);
+  padding: 0.75rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  max-width: 100%;
+  font: 13px/1.4 ui-monospace, "Cascadia Code", Consolas, monospace;
+  white-space: pre;
+}
+.markdown code { font-family: ui-monospace, Consolas, monospace; }
+.markdown table, .explicacion table { border-collapse: collapse; }
+/* Caja con scroll de una tabla (enunciado y explicación): enfocable, role=region (app.js, evaluador.js) */
+.desplazable { overflow-x: auto; max-width: 100%; margin: 0.5rem 0; }
+/* Los títulos del enunciado, por debajo del título del panel (1,35rem) y por encima del cuerpo */
+.markdown h1 { font-size: 1.25rem; }
+.markdown h2, .markdown h3 { font-size: 1.2rem; }
+.markdown img { max-width: 100%; }
+.markdown td, .markdown th { border: 1px solid var(--borde); padding: 0.25rem 0.5rem; }
+
+.editor { flex: 1; min-height: 320px; border: 1px solid var(--borde-campo); border-radius: 6px; overflow: auto; }
+.editor-simple {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border: 0;
+  padding: 0.75rem;
+  font: 13px/1.4 ui-monospace, "Cascadia Code", Consolas, monospace;
+  tab-size: 4;
+}
+.acciones { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; }
+.fila { flex-direction: row; align-items: flex-end; flex-wrap: wrap; }
+.fila textarea { flex: 1; }
+.explorar summary { cursor: pointer; font-weight: 600; margin-top: 0.5rem; }
+
+.mensajes { list-style: none; padding: 0; margin: 0 0 0.5rem; flex: 1; overflow: auto; }
+.mensaje { margin-bottom: 0.75rem; }
+.mensaje.yo .texto { background: var(--codigo); padding: 0.75rem; border-radius: 6px; }
+.mensaje .texto { white-space: pre-wrap; overflow-wrap: anywhere; }
+.mensajes:empty::before { content: "Pregúntale lo que necesites. Puedes insertar su código en el editor o descartarlo."; color: var(--sutil); }
+.mensaje.pensando { color: var(--sutil); }
+.alerta { color: var(--error); font-weight: 600; }
+
+.pregunta { font-size: 1.05rem; font-weight: 600; }
+
+@media (max-width: 1100px) {
+  .trabajo { grid-template-columns: 1fr; height: auto; }
+  .enunciado { max-height: 60vh; } /* el editor aparece antes; el enunciado además se pliega */
+}
+
+/* El atributo `hidden` siempre gana: sin esto `.trabajo { display: grid }` mostraba pantallas ocultas. */
+[hidden] { display: none !important; }
+
+/* Cámara opcional (§2.11): consentimiento propio e indicador mientras está encendida */
+.vinetas { padding-left: 1.25rem; }
+.vinetas li + li { margin-top: 0.35rem; }
+label.check { min-height: 44px; }
+.dos-botones { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.dos-botones button { min-height: 44px; }
+@media (max-width: 420px) { .dos-botones { grid-template-columns: 1fr; } }
+/* Consentimiento de la cámara v2: tres decisiones del mismo tamaño y peso (consentimiento libre) */
+.tres-botones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.tres-botones button { min-height: 44px; }
+@media (max-width: 600px) { .tres-botones { grid-template-columns: 1fr; } }
+
+.barra { flex-wrap: wrap; }
+/* Vacío, #aviso-tiempo sigue en el árbol de accesibilidad (role=status se anuncia al llenarse)
+   pero no deja el hueco del `gap`: display:none no garantiza el anuncio. */
+#aviso-tiempo:empty { margin-left: -1rem; }
+.barra:has(.camara:not([hidden])) { align-items: center; } /* el video no arrastra la línea base */
+.camara {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+}
+.camara-video {
+  width: 56px; /* la barra no pasa de una línea de 44 px y no tapa el chat */
+  aspect-ratio: 4 / 3;
+  background: var(--codigo);
+  border-radius: 6px;
+  object-fit: cover;
+  transform: scaleX(-1); /* espejo, como cualquier vista previa */
+}
+.camara-activa { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; }
+.camara .punto {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--error);
+}
+.camara button { min-height: 44px; }
+@media (prefers-reduced-motion: no-preference) {
+  .camara .punto { animation: latido 2s ease-in-out infinite; }
+}
+@keyframes latido { 50% { opacity: 0.35; } }
+@media (max-width: 600px) {
+  .camara { margin-left: 0; width: 100%; }
+}
+
+/* Evaluador */
+.tarjeta.ancha { max-width: 1100px; }
+.encabezado { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+.encabezado h1 { margin: 0.5rem 0; }
+.insignia {
+  display: inline-block;
+  border: 1px solid var(--error);
+  color: var(--error);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.insignia.neutra { border-color: var(--borde-campo); color: var(--sutil); }
+.campo-error { color: var(--error); margin: 0; font-size: 0.9rem; }
+.sesiones { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 0.5rem; }
+.sesion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+}
+.sesion .datos { flex: 1 1 16rem; min-width: 0; display: grid; gap: 0.15rem; }
+.sesion .motivo { margin: 0; color: var(--sutil); font-size: 0.9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sesion .botones { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.aviso {
+  border: 1px solid var(--error);
+  border-left-width: 4px;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0 0 1rem;
+}
+.aviso h3 { margin: 0 0 0.25rem; font-size: 1.2rem; }
+.aviso ul { margin: 0.25rem 0; padding-left: 1.2rem; }
+.tarjetas { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 0.75rem; margin: 0 0 1rem; }
+@media (max-width: 700px) { .tarjetas { grid-template-columns: 1fr; } }
+.dato { border: 1px solid var(--borde); border-radius: 8px; padding: 0.75rem 1rem; display: grid; gap: 0.25rem; align-content: start; }
+.dato h3 { margin: 0; font-size: 0.9rem; font-weight: 600; color: var(--sutil); }
+.dato .valor { font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.dato.principal .valor { font-size: 2.6rem; line-height: 1.1; }
+.dato p { margin: 0; }
+/* El ancho de lectura va en el texto, no en el contenedor: las tablas usan toda la tarjeta y,
+   si no caben, se desplazan solas. break-word solo parte una palabra que no cabe en su línea. */
+.explicacion { overflow-wrap: break-word; font: 14px/1.55 system-ui, sans-serif; }
+.explicacion :is(h3, h4, p, .item, blockquote) { max-width: 75ch; }
+.explicacion h3 { font-size: 1.2rem; margin: 1rem 0 0.25rem; }
+.explicacion h4 { font-size: 1.05rem; margin: 1rem 0 0.25rem; }
+.explicacion p { margin: 0.4rem 0; }
+.explicacion .item { margin: 0.15rem 0; }
+.explicacion blockquote { margin: 0.5rem 0; padding: 0.75rem; border-left: 3px solid var(--borde-campo); background: var(--codigo); }
+.explicacion th, .explicacion td { border: 1px solid var(--borde); padding: 0.25rem 0.5rem; text-align: left; vertical-align: top; }
+.resultado { white-space: pre-wrap; overflow-wrap: anywhere; }
+.revision { margin-top: 1rem; }
+
+/* P6.2: ajustes vistos en las capturas */
+a { color: var(--acento); }
+.tarjeta > h2:first-child, .tarjeta > .encabezado:first-child h1 { margin-top: 0; }
+.tarjeta .error, .panel .error { margin: 0.5rem 0; }
+.salida { white-space: pre-wrap; overflow-wrap: anywhere; } /* el mensaje claro no se corta a la derecha */
+#acceso { max-width: 28rem; }

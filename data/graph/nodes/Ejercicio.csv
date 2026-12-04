@@ -1,0 +1,4 @@
+id,titulo,perfil,nivel,base
+EJ-001,Sincronizar pedidos desde una API paginada,backend-apis,medio,
+EJ-002,Recibir webhooks de pagos firmados con HMAC,backend-apis,medio,
+EJ-003,Sincronizar un catálogo con una API de cambios incrementales,backend-apis,medio,

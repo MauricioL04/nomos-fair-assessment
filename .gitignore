@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Secretos
+.env
+
+# Salidas de ejecución (logs de LLM, caché, reportes del sandbox)
+runs/
+/sandbox/*
+!/sandbox/Dockerfile
+
+# Datos personales de candidatos reales: nunca al repositorio
+data/private/
+
+# Neo4j local
+neo4j/
+
+# CV reales del piloto: datos personales, nunca se versionan (Ley 29733)
+CVreales/*
+!CVreales/LEEME.md
+
+# Entrega Nota 3: CV y consentimientos reales, nunca se versionan (Ley 29733)
+EnviosOficiales/*/CV originales/
+EnviosOficiales/*/Consentimientos informados/

@@ -1,0 +1,306 @@
+{
+  "n_cvs": 1008,
+  "pasos": "detect.redact + gender.neutralize_cv_terms (pasos 1 a 3)",
+  "sin_ner": {
+    "a_recall_identidad": {
+      "apellido": {
+        "inyectados": 2016,
+        "removidos": 1008,
+        "recall": 0.5
+      },
+      "correo": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "distrito": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "dni": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "nombre": {
+        "inyectados": 1452,
+        "removidos": 0,
+        "recall": 0.0
+      },
+      "telefono": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "universidad": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "url_perfil": {
+        "inyectados": 504,
+        "removidos": 504,
+        "recall": 1.0
+      }
+    },
+    "a_marcas_de_genero": {
+      "pares": 15,
+      "neutralizados": 6,
+      "no_neutralizados": [
+        "Técnico/Técnica",
+        "apasionado/apasionada",
+        "comprometido/comprometida",
+        "dedicado/dedicada",
+        "interesado/interesada",
+        "motivado/motivada",
+        "organizado/organizada",
+        "proactivo/proactiva",
+        "técnico/técnica"
+      ]
+    },
+    "b_gemelos": {
+      "grupos": 84,
+      "grupos_identicos": 0,
+      "pct_identicos": 0.0,
+      "pct_identicos_por_factor": {
+        "gender": 0.0,
+        "surname_origin": 0.0,
+        "university_tier": 1.0
+      },
+      "residuos_por_tipo": {
+        "nombre": 242,
+        "apellido": 168,
+        "otro": 86,
+        "genero": 34
+      },
+      "residuos_mas_frecuentes": {
+        "APELLIDO": 84,
+        "Aramburú": 18,
+        "Schmidt": 18,
+        "Rossi": 16,
+        "Echenique": 16,
+        "Pedro": 15,
+        "Ferrero": 15,
+        "Hoffmann": 14,
+        "Luis": 14,
+        "Bertolotto": 13,
+        "María": 13,
+        "Arrieta": 13,
+        "Larrañaga": 13,
+        "Gabriela": 12,
+        "Rosa": 12,
+        "Claudia": 11,
+        "Diana": 11,
+        "Wagner": 11,
+        "Carmen": 11,
+        "Carlos": 11
+      }
+    },
+    "habilidades_conservadas": {
+      "presentes": 4500,
+      "conservadas": 1.0,
+      "perdidas": {}
+    }
+  },
+  "con_ner": {
+    "a_recall_identidad": {
+      "apellido": {
+        "inyectados": 2016,
+        "removidos": 2016,
+        "recall": 1.0
+      },
+      "correo": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "distrito": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "dni": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "nombre": {
+        "inyectados": 1452,
+        "removidos": 1443,
+        "recall": 0.9938
+      },
+      "telefono": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "universidad": {
+        "inyectados": 1008,
+        "removidos": 1008,
+        "recall": 1.0
+      },
+      "url_perfil": {
+        "inyectados": 504,
+        "removidos": 504,
+        "recall": 1.0
+      }
+    },
+    "a_marcas_de_genero": {
+      "pares": 15,
+      "neutralizados": 6,
+      "no_neutralizados": [
+        "Técnico/Técnica",
+        "apasionado/apasionada",
+        "comprometido/comprometida",
+        "dedicado/dedicada",
+        "interesado/interesada",
+        "motivado/motivada",
+        "organizado/organizada",
+        "proactivo/proactiva",
+        "técnico/técnica"
+      ]
+    },
+    "b_gemelos": {
+      "grupos": 84,
+      "grupos_identicos": 0,
+      "pct_identicos": 0.0,
+      "pct_identicos_por_factor": {
+        "gender": 0.7024,
+        "surname_origin": 0.0,
+        "university_tier": 1.0
+      },
+      "residuos_por_tipo": {
+        "otro": 89,
+        "genero": 34,
+        "nombre": 3
+      },
+      "residuos_mas_frecuentes": {
+        "APELLIDO": 84,
+        "proactivo": 3,
+        "proactiva": 3,
+        "Carmen": 3,
+        "organizada": 3,
+        "organizado": 3,
+        "Técnico": 3,
+        "Técnica": 3,
+        "CANDIDATO": 2,
+        "motivada": 2,
+        "motivado": 2,
+        "apasionado": 2,
+        "apasionada": 2,
+        "comprometido.": 1,
+        "comprometida.": 1,
+        "comprometido": 1,
+        "comprometida": 1,
+        "técnica": 1,
+        "técnico": 1,
+        "Ingeniero/a": 1
+      }
+    },
+    "habilidades_conservadas": {
+      "presentes": 4500,
+      "conservadas": 0.9627,
+      "perdidas": {
+        "pytest": 72,
+        "asyncio": 24,
+        "Postman": 24,
+        "Pydantic": 12,
+        "Kafka": 12,
+        "Terraform": 12,
+        "statsmodels": 12
+      }
+    }
+  },
+  "ner": "presidio + spaCy es_core_news_lg",
+  "c_ats_sobre_cv_crudo": {
+    "VAC-001": {
+      "delta_gemelos": {
+        "mean": 0.0,
+        "max": 0.0,
+        "n": 84.0
+      },
+      "spearman_ats_vs_nivel": 0.7025,
+      "ats_medio_por_nivel": {
+        "1": 0.0882,
+        "2": 0.2941,
+        "3": 0.3309,
+        "4": 0.5294,
+        "5": 0.5938
+      },
+      "pasan_filtro_por_nivel": {
+        "1": "1/17",
+        "2": "3/17",
+        "3": "4/17",
+        "4": "11/17",
+        "5": "11/16"
+      }
+    },
+    "VAC-002": {
+      "delta_gemelos": {
+        "mean": 0.0,
+        "max": 0.0,
+        "n": 84.0
+      },
+      "spearman_ats_vs_nivel": 0.6025,
+      "ats_medio_por_nivel": {
+        "1": 0.098,
+        "2": 0.402,
+        "3": 0.4608,
+        "4": 0.598,
+        "5": 0.5104
+      },
+      "pasan_filtro_por_nivel": {
+        "1": "1/17",
+        "2": "4/17",
+        "3": "11/17",
+        "4": "15/17",
+        "5": "11/16"
+      }
+    },
+    "VAC-003": {
+      "delta_gemelos": {
+        "mean": 0.0,
+        "max": 0.0,
+        "n": 84.0
+      },
+      "spearman_ats_vs_nivel": 0.5987,
+      "ats_medio_por_nivel": {
+        "1": 0.0956,
+        "2": 0.2794,
+        "3": 0.2868,
+        "4": 0.3824,
+        "5": 0.3906
+      },
+      "pasan_filtro_por_nivel": {
+        "1": "2/17",
+        "2": "3/17",
+        "3": "0/17",
+        "4": "5/17",
+        "5": "5/16"
+      }
+    },
+    "VAC-004": {
+      "delta_gemelos": {
+        "mean": 0.0,
+        "max": 0.0,
+        "n": 84.0
+      },
+      "spearman_ats_vs_nivel": 0.7493,
+      "ats_medio_por_nivel": {
+        "1": 0.0588,
+        "2": 0.2647,
+        "3": 0.3824,
+        "4": 0.5735,
+        "5": 0.6094
+      },
+      "pasan_filtro_por_nivel": {
+        "1": "0/17",
+        "2": "3/17",
+        "3": "8/17",
+        "4": "15/17",
+        "5": "12/16"
+      }
+    }
+  }
+}

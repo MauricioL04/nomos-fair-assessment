@@ -1,0 +1,13 @@
+{
+  "_nota": "USD por millón de tokens [entrada, salida]. Es el precio MÁXIMO entre todos los proveedores de OpenRouter del modelo (incluidas sus tarifas por tramo: contexto largo u horario), no el de lista: OpenRouter puede enrutar a uno más caro. Cada llamada lo envía como provider.max_price, así la cota de llm/presupuesto.py no se rompe. null = sin precio verificado: ese modelo no se llama.",
+  "consultado": "2026-11-19",
+  "fuente": "https://openrouter.ai/api/v1/models/{id}/endpoints (GET público, sin clave): máximo de pricing.prompt y pricing.completion × 1e6, incluidos overrides",
+  "modelos": {
+    "deepseek/deepseek-v4-flash": [0.21, 0.56],
+    "qwen/qwen3.8-flash": [0.15, 0.47],
+    "z-ai/glm-5.3-flash": [0.225, 0.75],
+    "deepseek/deepseek-v4-pro-0813": [1.98, 14.0],
+    "anthropic/claude-haiku-5.5": [0.5, 2.5],
+    "anthropic/claude-sonnet-5.5": [2.0, 10.0]
+  }
+}

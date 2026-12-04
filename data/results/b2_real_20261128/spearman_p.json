@@ -1,0 +1,33 @@
+{
+  "fuente": "data/results/b2_real_20261128/b2_ej001.json",
+  "fuente_sha256_lf": "25a0c7ffb3d0328fe453ea7c3a40c83616b8730c8783df31bee35dcabd23c61b",
+  "metodo": "permutación del nivel esperado entre sesiones con valor; p = (k+1)/(N+1)",
+  "permutaciones": 100000,
+  "semilla": 20261128,
+  "senales": {
+    "s1": {
+      "rho": -0.567,
+      "n": 15,
+      "p_bilateral": 0.03005969940300597,
+      "p_unilateral_positiva": 0.98610013899861
+    },
+    "s2": {
+      "rho": 0.516,
+      "n": 10,
+      "p_bilateral": 0.12687873121268786,
+      "p_unilateral_positiva": 0.06344936550634493
+    },
+    "s3": {
+      "rho": 0.743,
+      "n": 15,
+      "p_bilateral": 0.002029979700202998,
+      "p_unilateral_positiva": 0.0008999910000899991
+    },
+    "puntaje": {
+      "rho": 0.47,
+      "n": 15,
+      "p_bilateral": 0.08142918570814292,
+      "p_unilateral_positiva": 0.04060959390406096
+    }
+  }
+}

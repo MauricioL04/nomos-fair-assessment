@@ -1,0 +1,104 @@
+{
+  "n": 15,
+  "spearman_nivel": {
+    "s1": -0.567,
+    "s2": 0.516,
+    "s3": 0.743,
+    "puntaje": 0.47
+  },
+  "por_persona": {
+    "usa_bien_ia": {
+      "nivel_esperado": 5,
+      "n": 3,
+      "s1": 0.669,
+      "s2": 0.583,
+      "s3": 0.694,
+      "puntaje": 0.682,
+      "preguntas": 4.0,
+      "metricas": {
+        "prompts": 1.667,
+        "exploraciones": 8.333,
+        "ejecuciones_tests": 3.333,
+        "aceptadas": 1.0,
+        "rechazadas": 0.0,
+        "aceptaciones_verificadas": 1.0,
+        "proporcion_codigo_ia": 0.667
+      }
+    },
+    "sin_ia": {
+      "nivel_esperado": 4,
+      "n": 3,
+      "s1": 0.662,
+      "s2": 0.75,
+      "s3": 0.752,
+      "puntaje": 0.707,
+      "preguntas": 5.0,
+      "metricas": {
+        "prompts": 1.0,
+        "exploraciones": 8.333,
+        "ejecuciones_tests": 2.667,
+        "aceptadas": 0.333,
+        "rechazadas": 0.0,
+        "aceptaciones_verificadas": 0.333,
+        "proporcion_codigo_ia": 0.333
+      }
+    },
+    "fuerte_se_expresa_mal": {
+      "nivel_esperado": 4,
+      "n": 3,
+      "s1": 0.563,
+      "s2": 0.667,
+      "s3": 0.511,
+      "puntaje": 0.537,
+      "preguntas": 5.33,
+      "metricas": {
+        "prompts": 1.0,
+        "exploraciones": 5.667,
+        "ejecuciones_tests": 3.0,
+        "aceptadas": 0.333,
+        "rechazadas": 0.333,
+        "aceptaciones_verificadas": 0.333,
+        "proporcion_codigo_ia": 0.333
+      }
+    },
+    "copia_y_pega": {
+      "nivel_esperado": 2,
+      "n": 3,
+      "s1": 0.727,
+      "s2": 0.194,
+      "s3": 0.111,
+      "puntaje": 0.419,
+      "preguntas": 6.0,
+      "metricas": {
+        "prompts": 1.0,
+        "exploraciones": 1.0,
+        "ejecuciones_tests": 0.333,
+        "aceptadas": 1.0,
+        "rechazadas": 0.0,
+        "aceptaciones_verificadas": 0.333,
+        "proporcion_codigo_ia": 1.0
+      }
+    },
+    "novato": {
+      "nivel_esperado": 1,
+      "n": 3,
+      "s1": 0.799,
+      "s2": 0.333,
+      "s3": 0.34,
+      "puntaje": 0.569,
+      "preguntas": 6.0,
+      "metricas": {
+        "prompts": 6.0,
+        "exploraciones": 3.667,
+        "ejecuciones_tests": 2.333,
+        "aceptadas": 2.333,
+        "rechazadas": 0.0,
+        "aceptaciones_verificadas": 1.0,
+        "proporcion_codigo_ia": 0.948
+      }
+    }
+  },
+  "sesiones": 15,
+  "pedidas": 15,
+  "cortada_por_tope": null
+}

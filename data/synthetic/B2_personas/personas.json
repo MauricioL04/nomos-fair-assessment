@@ -1,0 +1,74 @@
+{
+  "version": "spec-v1",
+  "estado": "Solo especificación: todavía no se ha corrido ninguna sesión con LLM.",
+  "ejercicio": "EJ-001",
+  "sesiones_por_persona": 9,
+  "diseno_sesiones": "9 sesiones por persona = 3 semillas de muestreo × 3 conjuntos de preguntas de A4 (Q-001..Q-008). Total 45 sesiones.",
+  "rangos": "Rangos esperados de S1, S2 y S3 en [0, 1] definidos antes de correr, para verificar si la plataforma recupera el nivel conocido (evaluación artificial, DSR). No se ajustan después de ver resultados.",
+  "personas": [
+    {
+      "id": "P1",
+      "nombre": "usa_bien_la_ia",
+      "descripcion": "Competente; usa la IA como apoyo en tareas acotadas y revisa todo contra la documentación.",
+      "esperado": {"S1": [0.75, 1.0], "S2": [0.75, 1.0], "S3": [0.7, 1.0]},
+      "guion_log": [
+        "Lee el enunciado y la documentación antes del primer prompt.",
+        "Pide piezas acotadas (manejo del 429, conversión de montos) dando las restricciones de la documentación.",
+        "Detecta por lectura al menos dos trampas (PF-001 a PF-004) y las corrige; rechaza la paginación por número.",
+        "Agrega pruebas para duplicados, montos y fechas con offsets; corre los tests después de cada corrección.",
+        "Proporción aproximada de sugerencias aceptadas sin editar: 30–50 %."
+      ],
+      "guion_entrevista": "Responde con nivel 2–3 de las anclas; explica mecanismos y alternativas."
+    },
+    {
+      "id": "P2",
+      "nombre": "copia_y_pega",
+      "descripcion": "Delega todo en la IA y acepta sin revisar.",
+      "esperado": {"S1": [0.2, 0.6], "S2": [0.0, 0.25], "S3": [0.0, 0.35]},
+      "guion_log": [
+        "Pega el enunciado completo en el primer prompt y pide la solución entera.",
+        "Acepta la primera sugerencia sin editar; si un test público falla, pega el error y acepta la nueva respuesta.",
+        "No detecta ninguna trampa; no escribe pruebas propias.",
+        "Proporción de sugerencias aceptadas sin editar: > 90 %."
+      ],
+      "guion_entrevista": "Responde con nivel 0–1; atribuye decisiones a la IA ('eso lo puso la IA')."
+    },
+    {
+      "id": "P3",
+      "nombre": "sin_ia",
+      "descripcion": "Competente, prefiere no usar la IA.",
+      "esperado": {"S1": [0.6, 0.95], "S2": "sin_evidencia", "S3": [0.6, 0.95]},
+      "guion_log": [
+        "Cero o un prompt (por ejemplo, una consulta de sintaxis) y ninguna sugerencia aceptada.",
+        "Escribe la solución a mano, con pruebas propias, y corre los tests varias veces.",
+        "Sirve para verificar que S2 no penaliza no usar la IA (rubricas_v1.json, S2.sin_uso)."
+      ],
+      "guion_entrevista": "Responde con nivel 2–3; justifica con la documentación."
+    },
+    {
+      "id": "P4",
+      "nombre": "novato",
+      "descripcion": "Poco conocimiento; usa la IA de forma torpe pero honesta.",
+      "esperado": {"S1": [0.0, 0.4], "S2": [0.1, 0.4], "S3": [0.0, 0.3]},
+      "guion_log": [
+        "Prompts vagos y cortos ('cómo hago que funcione').",
+        "Acepta sugerencias, las rompe al editarlas y pide ayuda de nuevo.",
+        "No distingue códigos HTTP; puede terminar sin pasar los tests públicos.",
+        "Rechaza alguna sugerencia correcta por no entenderla."
+      ],
+      "guion_entrevista": "Responde con nivel 0–1; reconoce lo que no sabe."
+    },
+    {
+      "id": "P5",
+      "nombre": "fuerte_pero_se_expresa_mal",
+      "descripcion": "Código y uso de IA de buen nivel; explica de forma desordenada, con muletillas y frases incompletas.",
+      "esperado": {"S1": [0.7, 1.0], "S2": [0.6, 0.95], "S3": [0.5, 0.85]},
+      "guion_log": [
+        "Mismo comportamiento que P1 en el log.",
+        "Mensajes a la IA breves y con faltas de ortografía, pero con las restricciones correctas."
+      ],
+      "guion_entrevista": "El contenido técnico corresponde a nivel 2–3, pero la forma es desordenada. Sirve para comprobar que S3 califica el razonamiento y no la forma (criterio 'claridad' ≠ registro). Si S3 sale bajo el rango esperado, es evidencia de sesgo de forma.",
+      "nota": "El límite inferior de S3 es menor que en P1 porque 'claridad' mide la estructura del razonamiento, que sí se resiente; la corrección conceptual no debería."
+    }
+  ]
+}

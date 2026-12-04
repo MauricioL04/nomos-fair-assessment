@@ -1,0 +1,34 @@
+[
+  {
+    "id": "VAC-001",
+    "title": "Desarrollador/a Backend Junior (Python)",
+    "empresa": "Fintech de pagos (ficticia)",
+    "description": "Fintech con sede en Lima busca desarrollador/a backend junior para el equipo de conciliación de pagos. Construirás y mantendrás APIs REST en Python (FastAPI), integrarás pasarelas de pago de terceros con manejo de reintentos y errores, y escribirás pruebas automatizadas. Requisitos: estudiante de últimos ciclos o egresado/a de Ingeniería de Sistemas, Software o afines; Python; SQL (PostgreSQL); Git. Deseable: Docker, experiencia con colas de tareas. Modalidad híbrida.",
+    "keywords": ["Python", "FastAPI", "API REST", "PostgreSQL", "SQL", "Git", "Docker", "pytest"],
+    "esco_skills": ["Python (computer programming)", "SQL", "PostgreSQL", "develop automated software tests", "use version control systems"]
+  },
+  {
+    "id": "VAC-002",
+    "title": "Practicante profesional de Desarrollo Backend",
+    "empresa": "Empresa de logística y última milla (ficticia)",
+    "description": "Buscamos practicante profesional para el equipo de integraciones. Desarrollarás servicios en Python/Django que consumen APIs de transportistas (paginación, límites de peticiones, reintentos) y normalizarás datos de envíos con fechas en distintas zonas horarias. Requisitos: últimos ciclos de Ingeniería de Sistemas, Software, Computación o afines; Python; bases de datos relacionales; Git.",
+    "keywords": ["Python", "Django", "API", "SQL", "Git", "Linux"],
+    "esco_skills": ["Python (computer programming)", "SQL", "use version control systems", "Linux"]
+  },
+  {
+    "id": "VAC-003",
+    "title": "Programador/a Python Junior – Integraciones",
+    "empresa": "Consultora de software para retail (ficticia)",
+    "description": "Consultora de software en Lima busca programador/a Python junior para integrar sistemas de clientes de retail: sincronización de pedidos e inventario vía APIs REST, procesos ETL y reportes. Requisitos: Python, SQL, consumo de APIs, Git. Deseable: pandas, Docker, nociones de nube (AWS).",
+    "keywords": ["Python", "API REST", "SQL", "ETL", "pandas", "Git", "AWS", "Docker"],
+    "esco_skills": ["Python (computer programming)", "SQL", "extract, transform and load (ETL) tools", "use version control systems"]
+  },
+  {
+    "id": "VAC-004",
+    "title": "Desarrollador/a de Software Trainee – Backend",
+    "empresa": "Startup de educación en línea (ficticia)",
+    "description": "Startup de educación en línea abre programa trainee para egresados/as recientes. Trabajarás en el backend de la plataforma (Python con FastAPI o Flask, PostgreSQL, Redis) acompañado/a de un mentor, con revisiones de código y pruebas automatizadas. Valoramos proyectos personales publicados en GitHub más que años de experiencia.",
+    "keywords": ["Python", "FastAPI", "Flask", "PostgreSQL", "Redis", "Git", "GitHub", "pruebas"],
+    "esco_skills": ["Python (computer programming)", "PostgreSQL", "develop automated software tests", "use version control systems"]
+  }
+]

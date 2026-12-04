@@ -1,0 +1,83 @@
+{
+  "actual_spend_usd": 0.0,
+  "hard_stop_usd": 1.9,
+  "authorized_total_usd": 2.0,
+  "price_status": "No verificado: GET cat?logo bloqueado por WinError 10013",
+  "provider_status": "No verificado; hist?ricos sin proveedor efectivo",
+  "estimate_usd": null,
+  "decision": "No inferencia: no se conocen precios/proveedores vigentes y la red est? bloqueada",
+  "sizes_b1_per_model": {
+    "requests": 480,
+    "content_characters": 580490,
+    "content_utf8_bytes": 588714,
+    "min_characters": 932,
+    "max_characters": 1391,
+    "input_tokens_approx_char_div_3": 193497,
+    "upper_input_token_allowance_utf8_plus_64_per_request": 619434
+  },
+  "sizes_gemini_repetition_480_requests": {
+    "requests": 480,
+    "content_characters": 583158,
+    "content_utf8_bytes": 591447,
+    "min_characters": 942,
+    "max_characters": 1391,
+    "input_tokens_approx_char_div_3": 194386,
+    "upper_input_token_allowance_utf8_plus_64_per_request": 622167
+  },
+  "one_shot": {
+    "EJ-002": {
+      "requests": 9,
+      "content_characters": 65619,
+      "content_utf8_bytes": 65970,
+      "min_characters": 7291,
+      "max_characters": 7291,
+      "input_tokens_approx_char_div_3": 21873,
+      "upper_input_token_allowance_utf8_plus_64_per_request": 66546
+    },
+    "EJ-003": {
+      "requests": 9,
+      "content_characters": 62064,
+      "content_utf8_bytes": 62514,
+      "min_characters": 6896,
+      "max_characters": 6896,
+      "input_tokens_approx_char_div_3": 20688,
+      "upper_input_token_allowance_utf8_plus_64_per_request": 63090
+    }
+  },
+  "method": "El tama?o se mide sobre mensajes reales. chars/3 es orientativo, no tokenizaci?n ni costo. Antes de una corrida obtener precios vigentes, contar cach?, fijar proveedor y limitar salida/reintentos.",
+  "historical_call_log_sha256": "f21a237ddff061b9b3bdb460c68fc5d2d6156715cc410743c80246262d3528d4",
+  "historical_log_summary": {
+    "deepseek/deepseek-v4-flash": {
+      "records": 489,
+      "uncached": 483,
+      "prompt_tokens_uncached": 189952,
+      "completion_tokens_uncached": 168136
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "records": 9,
+      "uncached": 3,
+      "prompt_tokens_uncached": 4793,
+      "completion_tokens_uncached": 30436
+    },
+    "google/gemini-3.8-flash": {
+      "records": 480,
+      "uncached": 480,
+      "prompt_tokens_uncached": 153857,
+      "completion_tokens_uncached": 144163
+    },
+    "openai/gpt-6-luna": {
+      "records": 480,
+      "uncached": 480,
+      "prompt_tokens_uncached": 151027,
+      "completion_tokens_uncached": 35015
+    },
+    "z-ai/glm-5.3-flash": {
+      "records": 9,
+      "uncached": 3,
+      "prompt_tokens_uncached": 4452,
+      "completion_tokens_uncached": 23856
+    }
+  },
+  "historical_records": 1467,
+  "inference_requests_this_session": 0
+}

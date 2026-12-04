@@ -1,0 +1,56 @@
+# Universidades peruanas (nombre completo y siglas). Ampliar según los CVs recibidos.
+Universidad de Lima
+Pontificia Universidad Católica del Perú
+PUCP
+Universidad Nacional de Ingeniería
+UNI
+Universidad Nacional Mayor de San Marcos
+UNMSM
+San Marcos
+Universidad Peruana de Ciencias Aplicadas
+UPC
+Universidad San Ignacio de Loyola
+USIL
+Universidad de Ingeniería y Tecnología
+UTEC
+Universidad del Pacífico
+Universidad Peruana Cayetano Heredia
+UPCH
+Universidad Ricardo Palma
+URP
+Universidad de San Martín de Porres
+USMP
+Universidad Nacional Agraria La Molina
+UNALM
+Universidad Nacional del Callao
+UNAC
+Universidad Nacional Federico Villarreal
+UNFV
+Universidad Tecnológica del Perú
+UTP
+Universidad César Vallejo
+UCV
+Universidad Privada del Norte
+UPN
+Universidad Continental
+Universidad ESAN
+Universidad Científica del Sur
+Universidad de Piura
+UDEP
+Universidad Nacional de San Agustín
+UNSA
+Universidad Católica San Pablo
+Universidad Nacional de Trujillo
+Universidad Nacional San Antonio Abad del Cusco
+UNSAAC
+Universidad Autónoma del Perú
+Universidad Peruana Unión
+Universidad Inca Garcilaso de la Vega
+Universidad Nacional Tecnológica de Lima Sur
+Cibertec
+SENATI
+TECSUP
+Toulouse Lorrain
+IDAT
+San Ignacio de Loyola
+UP

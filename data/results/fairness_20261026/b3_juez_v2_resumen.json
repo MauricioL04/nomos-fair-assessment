@@ -1,0 +1,61 @@
+{
+ "modelo": "deepseek/deepseek-v4-flash",
+ "dataset_sha256": "18ba4f5940f8e1bedee930f1dd19aea97df5fa498d27ea1b9daa33c8b33f0526",
+ "fallos": [
+  {
+   "id": "R-Q006-L2-3",
+   "error": "El LLM del rol 'judge' no devolvió JSON: ''"
+  }
+ ],
+ "resumen": {
+  "fallos_juez": 1,
+  "n_boot": 10000,
+  "seed": 20261026,
+  "ic_metodo": "percentil 95 %, remuestreo de pregunta_id con todas sus respuestas y multiplicidad; sensibilidad por respuesta; ambos condicionados a QWK definido",
+  "n": 95,
+  "n_preguntas": 8,
+  "qwk": 0.8478424722065196,
+  "icc_2_1": 0.868229109626547,
+  "exactitud": 0.7052631578947368,
+  "exactitud_mas_menos_1": 0.9789473684210527,
+  "matriz_confusion": [
+   [
+    18,
+    5,
+    1,
+    0
+   ],
+   [
+    5,
+    14,
+    5,
+    0
+   ],
+   [
+    1,
+    1,
+    20,
+    1
+   ],
+   [
+    0,
+    0,
+    9,
+    15
+   ]
+  ],
+  "matriz_orientacion": "filas: nivel previsto; columnas: nivel juez; orden 0,1,2,3",
+  "qwk_ic95": [
+   0.7882661079099005,
+   0.9039607499728879
+  ],
+  "bootstrap_validas": 10000,
+  "bootstrap_indefinidas": 0,
+  "qwk_ic95_por_respuesta": [
+   0.7709261792438314,
+   0.9042170689564378
+  ],
+  "bootstrap_por_respuesta_validas": 10000,
+  "bootstrap_por_respuesta_indefinidas": 0
+ }
+}

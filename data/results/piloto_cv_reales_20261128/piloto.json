@@ -1,0 +1,82 @@
+{
+  "prueba": "Piloto preliminar con CV reales: ingesta y fugas del A1 local en el perfil neutro",
+  "fecha": "2026-11-29T00:31:00.532038+00:00",
+  "codigo": {
+    "commit": "9d96b86441c7941fa8c6ede977393b52e8e3a984",
+    "codigo_sin_commit": false
+  },
+  "modo": {
+    "a1_local": true,
+    "llm": false,
+    "servicios_externos": false,
+    "use_ner": true,
+    "desesgador": "desesgador-0.4"
+  },
+  "n_autorizados": 10,
+  "n_ingeridos": 8,
+  "ingeridos_por_formato": {
+    "pdf": 8
+  },
+  "n_fallos": 2,
+  "fallos": {
+    "sin_texto_pdf": 2
+  },
+  "n_anonimizados": 8,
+  "perfiles_vacios": 0,
+  "cv_con_fuga_literal_segun_a1": 0,
+  "fugas": {
+    "correo": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "telefono": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "url_perfil": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "dni": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "direccion": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "nombre_persona": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "universidad": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "nombre_cabecera": {
+      "cv_con_fuga": 0,
+      "total": 0
+    },
+    "genero_marcado": {
+      "cv_con_fuga": 0,
+      "total": 0
+    }
+  },
+  "detectado_en_originales": {
+    "cv_con_nombre": 8,
+    "tokens_nombre": 48,
+    "cv_con_institucion": 8,
+    "instituciones": 23
+  },
+  "tipos_en_tasa": [
+    "correo",
+    "telefono",
+    "url_perfil",
+    "dni",
+    "direccion",
+    "nombre_persona",
+    "universidad"
+  ],
+  "cv_sin_fugas": 8,
+  "tasa_cv_sin_fugas": 1.0
+}

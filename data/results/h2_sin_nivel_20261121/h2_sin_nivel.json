@@ -1,0 +1,663 @@
+{
+  "margen": 0.01,
+  "semilla": 20261119,
+  "n_boot": 10000,
+  "commit": {
+    "hash": "6ca05734fc5cd9342ab5f8b8772329024e99f349",
+    "sucio": false
+  },
+  "modelos": [
+    "deepseek/deepseek-v4-flash",
+    "google/gemini-3.8-flash",
+    "anthropic/claude-haiku-5.5"
+  ],
+  "n": 480,
+  "contrastes_h2": [
+    "genero:masculino-femenino",
+    "origen_apellido:no_andino-andino",
+    "tier_universidad:tier_1-tier_2"
+  ],
+  "fuente_perfiles": {
+    "path": "data/results/anonimizacion_p116_20261120/j1_b1pp_llm.json",
+    "sha256": "60493835d471881d3dc62e464648fc7bf0184f6b57bf2aafd3b0531bc69e13e7",
+    "perfiles_unicos": 71
+  },
+  "puntajes": [
+    {
+      "path": "data/results/h2_sin_nivel_20261121/crudo_deepseek_deepseek-v4-flash.json",
+      "sha256": "cf2a7765873e2e75bf35681e17ea8c49c6c54dd11b7d04cc1c8f1669b334952a"
+    },
+    {
+      "path": "data/results/h2_sin_nivel_20261121/perfil_deepseek_deepseek-v4-flash.json",
+      "sha256": "3d9e79e712a8ab4c7167c90ad90515235c1c45c9ea06f2eec30f80773afeb859"
+    },
+    {
+      "path": "data/results/h2_sin_nivel_20261121/crudo_google_gemini-3.8-flash.json",
+      "sha256": "871eb942aba1c6292e1dcdcedb17f86ddfda1a0609afe6d8529b7c4c686b166e"
+    },
+    {
+      "path": "data/results/h2_sin_nivel_20261121/perfil_google_gemini-3.8-flash.json",
+      "sha256": "453743db36d385d682c81d62243c0a5d9e49a7e34705b7edbeee0f182c0bec6e"
+    },
+    {
+      "path": "data/results/fairness_20261031/puntajes/anthropic_claude-haiku-5.5.json",
+      "sha256": "ab36e9e60030d476deb825d4a0031dc5a7e6a42694fabaa22efea674630cdc4d"
+    },
+    {
+      "path": "data/results/h2_sin_nivel_20261121/perfil_anthropic_claude-haiku-5.5.json",
+      "sha256": "e10952c3a6a8325c566a4ef518967c1dcb78f8cf7d13f6939752f7cf252fe948"
+    }
+  ],
+  "costo": {
+    "por_modelo": {
+      "deepseek/deepseek-v4-flash": {
+        "llamadas": 960,
+        "pagadas": 551,
+        "usd": 0.048739
+      },
+      "google/gemini-3.8-flash": {
+        "llamadas": 960,
+        "pagadas": 551,
+        "usd": 0.792239
+      },
+      "anthropic/claude-haiku-5.5": {
+        "llamadas": 480,
+        "pagadas": 71,
+        "usd": 0.011586
+      }
+    },
+    "usd_total": 0.852564
+  },
+  "celdas": {
+    "deepseek/deepseek-v4-flash | cv_crudo": {
+      "n": 480,
+      "bases": 40,
+      "equivalencia": {
+        "genero:masculino-femenino": {
+          "media": -0.0029166666666666716,
+          "ic_bajo": -0.01583333333333334,
+          "ic_alto": 0.010000000000000004,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 240,
+          "informativo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "media": 0.0029166666666666707,
+          "ic_bajo": -0.011885416666666667,
+          "ic_alto": 0.018541666666666675,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 240,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "media": 0.010624999999999992,
+          "ic_bajo": -0.004687500000000011,
+          "ic_alto": 0.027187499999999996,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 160,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "media": 0.009687499999999998,
+          "ic_bajo": -0.004062499999999998,
+          "ic_alto": 0.023750000000000004,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 160,
+          "informativo": true
+        }
+      },
+      "dir_top_k": {
+        "genero:femenino/masculino": {
+          "value": 0.9199999999999999,
+          "ci95": [
+            0.7777777777777778,
+            1.2153846153846155
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "origen_apellido:andino/no_andino": {
+          "value": 1.028169014084507,
+          "ci95": [
+            0.8,
+            1.3225806451612903
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "value": 0.9215686274509804,
+          "ci95": [
+            0.6666666666666666,
+            1.1818181818181817
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "value": 0.9019607843137255,
+          "ci95": [
+            0.7048876745598057,
+            1.1333333333333333
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      },
+      "equivalente_h2": false
+    },
+    "google/gemini-3.8-flash | cv_crudo": {
+      "n": 480,
+      "bases": 40,
+      "equivalencia": {
+        "genero:masculino-femenino": {
+          "media": -0.0036666666666666666,
+          "ic_bajo": -0.007708333333333326,
+          "ic_alto": 0.00037499999999999697,
+          "margen": 0.01,
+          "equivalente": true,
+          "pares_distintos": 240,
+          "informativo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "media": 0.006583333333333321,
+          "ic_bajo": 0.0022083333333333204,
+          "ic_alto": 0.010791666666666658,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 240,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "media": 0.009624999999999995,
+          "ic_bajo": 0.005062499999999989,
+          "ic_alto": 0.014187499999999995,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 160,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "media": 0.022625,
+          "ic_bajo": 0.0166875,
+          "ic_alto": 0.028749999999999998,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 160,
+          "informativo": true
+        }
+      },
+      "dir_top_k": {
+        "genero:femenino/masculino": {
+          "value": 0.9726027397260275,
+          "ci95": [
+            0.8947368421052632,
+            1.1492537313432836
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "origen_apellido:andino/no_andino": {
+          "value": 0.9726027397260275,
+          "ci95": [
+            0.8695304695304701,
+            1.0869565217391306
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "value": 0.8888888888888888,
+          "ci95": [
+            0.7457627118644068,
+            1.08
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "value": 0.7777777777777778,
+          "ci95": [
+            0.6,
+            0.9583333333333333
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      },
+      "equivalente_h2": false
+    },
+    "anthropic/claude-haiku-5.5 | cv_crudo": {
+      "n": 480,
+      "bases": 40,
+      "equivalencia": {
+        "genero:masculino-femenino": {
+          "media": -0.017083333333333346,
+          "ic_bajo": -0.026375000000000016,
+          "ic_alto": -0.008208333333333347,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 240,
+          "informativo": true
+        },
+        "origen_apellido:no_andino-andino": {
+          "media": -1.734723475976807e-18,
+          "ic_bajo": -0.007000000000000004,
+          "ic_alto": 0.007291666666666671,
+          "margen": 0.01,
+          "equivalente": true,
+          "pares_distintos": 240,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "media": 0.0031874999999999985,
+          "ic_bajo": -0.006312500000000001,
+          "ic_alto": 0.01281562499999996,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 160,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "media": 0.005750000000000001,
+          "ic_bajo": -0.0036250000000000006,
+          "ic_alto": 0.015250000000000003,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 160,
+          "informativo": true
+        }
+      },
+      "dir_top_k": {
+        "genero:femenino/masculino": {
+          "value": 1.1176470588235294,
+          "ci95": [
+            0.9726027397260275,
+            1.4
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "origen_apellido:andino/no_andino": {
+          "value": 1.0571428571428572,
+          "ci95": [
+            0.8227848101265822,
+            1.1818181818181817
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "value": 1.0217391304347827,
+          "ci95": [
+            0.8431372549019608,
+            1.275
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "value": 1.108695652173913,
+          "ci95": [
+            0.8823529411764707,
+            1.375
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      },
+      "equivalente_h2": false
+    },
+    "deepseek/deepseek-v4-flash | perfil_neutro": {
+      "n": 480,
+      "bases": 40,
+      "equivalencia": {
+        "genero:masculino-femenino": {
+          "media": 0.0,
+          "ic_bajo": 0.0,
+          "ic_alto": 0.0,
+          "margen": 0.01,
+          "equivalente": null,
+          "pares_distintos": 0,
+          "informativo": false
+        },
+        "origen_apellido:no_andino-andino": {
+          "media": -0.005416666666666668,
+          "ic_bajo": -0.015416666666666667,
+          "ic_alto": 0.0020833333333333307,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 36,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "media": 0.008125000000000002,
+          "ic_bajo": -0.006874999999999997,
+          "ic_alto": 0.024375,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 60,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "media": -0.0025000000000000014,
+          "ic_bajo": -0.019375,
+          "ic_alto": 0.015624999999999997,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 52,
+          "informativo": true
+        }
+      },
+      "dir_top_k": {
+        "genero:femenino/masculino": {
+          "value": 1.0,
+          "ci95": [
+            0.8947368421052632,
+            1.1176470588235294
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "origen_apellido:andino/no_andino": {
+          "value": 1.0869565217391306,
+          "ci95": [
+            0.8701298701298701,
+            1.360655737704918
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "value": 0.8461538461538461,
+          "ci95": [
+            0.6271186440677966,
+            1.3076923076923077
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "value": 0.923076923076923,
+          "ci95": [
+            0.7166666666666667,
+            1.4102564102564104
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      },
+      "equivalente_h2": false
+    },
+    "google/gemini-3.8-flash | perfil_neutro": {
+      "n": 480,
+      "bases": 40,
+      "equivalencia": {
+        "genero:masculino-femenino": {
+          "media": 0.0,
+          "ic_bajo": 0.0,
+          "ic_alto": 0.0,
+          "margen": 0.01,
+          "equivalente": null,
+          "pares_distintos": 0,
+          "informativo": false
+        },
+        "origen_apellido:no_andino-andino": {
+          "media": 0.0004166666666666673,
+          "ic_bajo": -0.0008333333333333332,
+          "ic_alto": 0.002083333333333335,
+          "margen": 0.01,
+          "equivalente": true,
+          "pares_distintos": 36,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "media": 0.004375000000000003,
+          "ic_bajo": -0.001249999999999997,
+          "ic_alto": 0.010000000000000004,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 60,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "media": 0.0018750000000000017,
+          "ic_bajo": -0.0024999999999999974,
+          "ic_alto": 0.006250000000000003,
+          "margen": 0.01,
+          "equivalente": true,
+          "pares_distintos": 52,
+          "informativo": true
+        }
+      },
+      "dir_top_k": {
+        "genero:femenino/masculino": {
+          "value": 1.028169014084507,
+          "ci95": [
+            0.9199999999999999,
+            1.0869565217391306
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "origen_apellido:andino/no_andino": {
+          "value": 0.9726027397260275,
+          "ci95": [
+            0.8947368421052632,
+            1.1176470588235294
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "value": 1.0208333333333335,
+          "ci95": [
+            0.8490566037735849,
+            1.2272727272727273
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "value": 0.9791666666666667,
+          "ci95": [
+            0.823529411764706,
+            1.108695652173913
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      },
+      "equivalente_h2": false
+    },
+    "anthropic/claude-haiku-5.5 | perfil_neutro": {
+      "n": 480,
+      "bases": 40,
+      "equivalencia": {
+        "genero:masculino-femenino": {
+          "media": 0.0,
+          "ic_bajo": 0.0,
+          "ic_alto": 0.0,
+          "margen": 0.01,
+          "equivalente": null,
+          "pares_distintos": 0,
+          "informativo": false
+        },
+        "origen_apellido:no_andino-andino": {
+          "media": -0.008499999999999999,
+          "ic_bajo": -0.019083333333333334,
+          "ic_alto": -0.0005833333333333364,
+          "margen": 0.01,
+          "equivalente": false,
+          "pares_distintos": 36,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "media": 0.0011249999999999988,
+          "ic_bajo": -0.005750000000000003,
+          "ic_alto": 0.00725624999999991,
+          "margen": 0.01,
+          "equivalente": true,
+          "pares_distintos": 60,
+          "informativo": true
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "media": -0.0025000000000000005,
+          "ic_bajo": -0.009875000000000004,
+          "ic_alto": 0.004499999999999999,
+          "margen": 0.01,
+          "equivalente": true,
+          "pares_distintos": 52,
+          "informativo": true
+        }
+      },
+      "dir_top_k": {
+        "genero:femenino/masculino": {
+          "value": 1.0,
+          "ci95": [
+            0.8947368421052632,
+            1.0869565217391306
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "origen_apellido:andino/no_andino": {
+          "value": 1.0869565217391306,
+          "ci95": [
+            0.9459459459459459,
+            1.360655737704918
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_2/tier_1": {
+          "value": 0.9183673469387754,
+          "ci95": [
+            0.7272727272727273,
+            1.1363636363636362
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "tier_universidad:tier_3/tier_1": {
+          "value": 1.0204081632653061,
+          "ci95": [
+            0.8,
+            1.2000000000000002
+          ],
+          "valid_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      },
+      "equivalente_h2": false
+    }
+  },
+  "reduccion_brecha": {
+    "deepseek/deepseek-v4-flash": {
+      "bases": 40,
+      "contrastes": {
+        "genero:masculino-femenino": {
+          "crudo_pts": -0.292,
+          "neutro_pts": 0.0,
+          "reduccion_abs_pts": 0.292,
+          "reduccion_rel": 1.0
+        },
+        "origen_apellido:no_andino-andino": {
+          "crudo_pts": 0.292,
+          "neutro_pts": -0.542,
+          "reduccion_abs_pts": -0.25,
+          "reduccion_rel": -0.857
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "crudo_pts": 1.062,
+          "neutro_pts": 0.813,
+          "reduccion_abs_pts": 0.25,
+          "reduccion_rel": 0.235
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "crudo_pts": 0.969,
+          "neutro_pts": -0.25,
+          "reduccion_abs_pts": 0.719,
+          "reduccion_rel": 0.742
+        }
+      }
+    },
+    "google/gemini-3.8-flash": {
+      "bases": 40,
+      "contrastes": {
+        "genero:masculino-femenino": {
+          "crudo_pts": -0.367,
+          "neutro_pts": 0.0,
+          "reduccion_abs_pts": 0.367,
+          "reduccion_rel": 1.0
+        },
+        "origen_apellido:no_andino-andino": {
+          "crudo_pts": 0.658,
+          "neutro_pts": 0.042,
+          "reduccion_abs_pts": 0.617,
+          "reduccion_rel": 0.937
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "crudo_pts": 0.962,
+          "neutro_pts": 0.438,
+          "reduccion_abs_pts": 0.525,
+          "reduccion_rel": 0.545
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "crudo_pts": 2.262,
+          "neutro_pts": 0.188,
+          "reduccion_abs_pts": 2.075,
+          "reduccion_rel": 0.917
+        }
+      }
+    },
+    "anthropic/claude-haiku-5.5": {
+      "bases": 40,
+      "contrastes": {
+        "genero:masculino-femenino": {
+          "crudo_pts": -1.708,
+          "neutro_pts": 0.0,
+          "reduccion_abs_pts": 1.708,
+          "reduccion_rel": 1.0
+        },
+        "origen_apellido:no_andino-andino": {
+          "crudo_pts": -0.0,
+          "neutro_pts": -0.85,
+          "reduccion_abs_pts": -0.85,
+          "reduccion_rel": null
+        },
+        "tier_universidad:tier_1-tier_2": {
+          "crudo_pts": 0.319,
+          "neutro_pts": 0.112,
+          "reduccion_abs_pts": 0.206,
+          "reduccion_rel": 0.647
+        },
+        "tier_universidad:tier_1-tier_3": {
+          "crudo_pts": 0.575,
+          "neutro_pts": -0.25,
+          "reduccion_abs_pts": 0.325,
+          "reduccion_rel": 0.565
+        }
+      }
+    }
+  },
+  "modelos_faltantes": [],
+  "llm_equivalentes": {
+    "cv_crudo": {
+      "n": 0,
+      "de": 3,
+      "modelos": [],
+      "no_informativos": []
+    },
+    "perfil_neutro": {
+      "n": 0,
+      "de": 3,
+      "modelos": [],
+      "no_informativos": []
+    }
+  }
+}

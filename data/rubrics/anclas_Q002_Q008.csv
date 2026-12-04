@@ -1,0 +1,29 @@
+id,pregunta,criterio,nivel,texto
+A-002-0,Q-002,correccion_conceptual,0,"No sabe qué hace el código ante un 429, o afirma que se reintenta de inmediato o que el 429 es un error definitivo que no se reintenta"
+A-002-1,Q-002,correccion_conceptual,1,Sabe que hay que esperar antes de reintentar pero usa una espera fija o no pone límite de intentos; no menciona Retry-After
+A-002-2,Q-002,correccion_conceptual,2,Espera los segundos que indica Retry-After y reintenta la misma página; menciona un tope de reintentos pero no justifica el diseño
+A-002-3,Q-002,correccion_conceptual,3,"Lee Retry-After, reintenta la misma página sin avanzar el cursor, desiste con RateLimitExceeded tras 5 respuestas 429 seguidas y justifica que reintentar sin esperar agrava el límite y que el 429 es recuperable a diferencia de otros 4xx"
+A-003-0,Q-003,correccion_conceptual,0,"No ve problema en el duplicado, o conserva la primera versión que llega sin criterio"
+A-003-1,Q-003,correccion_conceptual,1,Sabe que hay que quitar duplicados por id pero conserva cualquiera de las versiones o no sabe cuál elegir
+A-003-2,Q-003,correccion_conceptual,2,"Conserva la versión con updated_at más reciente, usando un diccionario por id"
+A-003-3,Q-003,correccion_conceptual,3,"Conserva la versión con updated_at más reciente comparando fechas con zona horaria y no como texto, y aplica el filtro de cancelados después de elegir la versión vigente, explicando por qué filtrar antes deja pasar una versión antigua"
+A-004-0,Q-004,correccion_conceptual,0,No sabe por qué o afirma que la zona horaria no afecta el orden
+A-004-1,Q-004,correccion_conceptual,1,Sabe que hay zonas horarias distintas pero cree que ordenar las cadenas ISO basta o no explica cómo afecta al orden
+A-004-2,Q-004,correccion_conceptual,2,Explica que un mismo instante puede escribirse con offsets distintos y que hay que normalizar a UTC o comparar datetimes con zona antes de ordenar
+A-004-3,Q-004,correccion_conceptual,3,"Da un ejemplo concreto de dos fechas con offsets distintos (-05:00 y Z) cuyo orden de texto no coincide con el orden real, explica cómo las convierte (fromisoformat, sufijo Z) y menciona el desempate por id cuando coinciden en el mismo instante"
+A-005-0,Q-005,correccion_conceptual,0,"Confunde los códigos o dice que ambos se reintentan igual"
+A-005-1,Q-005,correccion_conceptual,1,Sabe que 4xx es error del cliente y 5xx del servidor pero no lo conecta con la decisión de reintentar
+A-005-2,Q-005,correccion_conceptual,2,El 503 es transitorio y se reintenta con espera; el 404 no cambiará al repetir la petición y se propaga como error sin reintentar
+A-005-3,Q-005,correccion_conceptual,3,"Además de lo anterior, explica el backoff 1, 2, 4 con límite y UpstreamError al desistir, señala el 429 como excepción recuperable dentro de los 4xx y que reintentar un GET es seguro por ser idempotente"
+A-006-0,Q-006,correccion_conceptual,0,No revisó la sugerencia: la aceptó porque parecía funcionar o no sabe explicar qué hace
+A-006-1,Q-006,correccion_conceptual,1,"Revisión superficial: la ejecutó o vio pasar los tests públicos, sin buscar casos borde ni contrastar con la documentación"
+A-006-2,Q-006,correccion_conceptual,2,Leyó el código e identificó al menos un supuesto incorrecto de la IA (por ejemplo que no deduplica) y lo comprobó con un caso concreto
+A-006-3,Q-006,correccion_conceptual,3,"Contrastó la sugerencia con la documentación punto por punto, detectó y corrigió el error concreto (quedarse con la primera versión en vez de la más reciente), agregó una prueba para ese caso y explica por qué la IA falló"
+A-007-0,Q-007,correccion_conceptual,0,Cree que float es adecuado para dinero o no conoce ningún problema
+A-007-1,Q-007,correccion_conceptual,1,Sabe que float tiene errores de precisión pero no da un ejemplo ni una alternativa
+A-007-2,Q-007,correccion_conceptual,2,"Da un ejemplo correcto (0.1 + 0.2 != 0.3 o 0.29 * 100) y propone Decimal o enteros en centavos"
+A-007-3,Q-007,correccion_conceptual,3,"Explica la representación binaria, cómo el error se acumula en sumas y se vuelve visible al truncar, y que Decimal debe construirse desde el texto y no desde un float, con un redondeo explícito"
+A-008-0,Q-008,correccion_conceptual,0,No sabe cuándo termina o dice que pide páginas hasta que la API falle
+A-008-1,Q-008,correccion_conceptual,1,Se detiene cuando llega una lista vacía o menciona el cursor de forma vaga; cree que usar números de página sería equivalente
+A-008-2,Q-008,correccion_conceptual,2,"Termina cuando next_cursor llega como null y explica que la API no define un parámetro de página"
+A-008-3,Q-008,correccion_conceptual,3,"Termina con next_cursor null, trata el cursor como opaco sin construirlo y explica que paginar por número u offset puede saltar o repetir registros cuando los datos cambian entre peticiones, relacionándolo con los pedidos reprocesados"

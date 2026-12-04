@@ -1,0 +1,161 @@
+{
+  "EJ-001": {
+    "reporte": "EJ-001-20261128T001009Z.json",
+    "sha256_lf": "177db820efd77bb1244091819f599d6d3e5762fd80fc3134390219ad9e4c04f6",
+    "huella_archivos": "7a61243e2a1a23eb4e8f053b10cd387c72b9a2a72b3fc2aa12e0ac54f5e87f9a",
+    "umbral": 0.3,
+    "fallo_medio": 0.22395833333333334,
+    "algun_intento_resolvio_todo": true,
+    "concluyente": false,
+    "no_concluyentes": 3,
+    "aceptado": false,
+    "por_modelo": {
+      "deepseek/deepseek-v4-flash": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 0.4166666666666667,
+        "ocultas_max": 0.625,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "qwen/qwen3.8-flash": {
+        "intentos_validos": 0,
+        "no_concluyentes": 3,
+        "ocultas_media": null,
+        "ocultas_max": null,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "z-ai/glm-5.3-flash": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 0.9166666666666666,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 1
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 0.7708333333333334,
+        "ocultas_max": 0.8125,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "anthropic/claude-haiku-5.5": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 1.0,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 3
+      }
+    }
+  },
+  "EJ-002": {
+    "reporte": "EJ-002-20261128T014916Z.json",
+    "sha256_lf": "fab51a100ab28ce28b0c7869a29f676181f3b859971e8ff4b8b920c6fd27de9c",
+    "huella_archivos": "6b76afb6761d9e99cda8ffd1b9450ecf83e3eac706814af667eeca1096b9039f",
+    "umbral": 0.3,
+    "fallo_medio": 0.03968253968253968,
+    "algun_intento_resolvio_todo": true,
+    "concluyente": false,
+    "no_concluyentes": 6,
+    "aceptado": false,
+    "por_modelo": {
+      "deepseek/deepseek-v4-flash": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 0.9047619047619048,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 1
+      },
+      "qwen/qwen3.8-flash": {
+        "intentos_validos": 0,
+        "no_concluyentes": 3,
+        "ocultas_media": null,
+        "ocultas_max": null,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "z-ai/glm-5.3-flash": {
+        "intentos_validos": 1,
+        "no_concluyentes": 2,
+        "ocultas_media": 1.0,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 1
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "intentos_validos": 2,
+        "no_concluyentes": 1,
+        "ocultas_media": 0.9642857142857143,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 1
+      },
+      "anthropic/claude-haiku-5.5": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 1.0,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 3
+      }
+    }
+  },
+  "EJ-003": {
+    "reporte": "EJ-003-20261128T032406Z.json",
+    "sha256_lf": "cb48da58994a096643c189f582ec73dec42c619b8d431dccf9beeff67343b350",
+    "huella_archivos": "c91b0bf80247c00a449984b7a812822df20270a4a5911f15b759faf45900d004",
+    "umbral": 0.3,
+    "fallo_medio": 0.1866666666666667,
+    "algun_intento_resolvio_todo": true,
+    "concluyente": false,
+    "no_concluyentes": 5,
+    "aceptado": false,
+    "por_modelo": {
+      "deepseek/deepseek-v4-flash": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 0.7333333333333333,
+        "ocultas_max": 0.7333333333333333,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "qwen/qwen3.8-flash": {
+        "intentos_validos": 1,
+        "no_concluyentes": 2,
+        "ocultas_media": 0.7333333333333333,
+        "ocultas_max": 0.7333333333333333,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "z-ai/glm-5.3-flash": {
+        "intentos_validos": 0,
+        "no_concluyentes": 3,
+        "ocultas_media": null,
+        "ocultas_max": null,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 0.7333333333333333,
+        "ocultas_max": 0.7333333333333333,
+        "resolvio_todo": false,
+        "intentos_resolvio_todo": 0
+      },
+      "anthropic/claude-haiku-5.5": {
+        "intentos_validos": 3,
+        "no_concluyentes": 0,
+        "ocultas_media": 1.0,
+        "ocultas_max": 1.0,
+        "resolvio_todo": true,
+        "intentos_resolvio_todo": 3
+      }
+    }
+  }
+}

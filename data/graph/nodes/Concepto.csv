@@ -1,0 +1,31 @@
+id,nombre,descripcion,nivel
+C-CODIGOS-HTTP,Códigos de estado HTTP,Significado de las familias 2xx 4xx 5xx y qué errores son recuperables,basico
+C-PAGINACION-CURSOR,Paginación por cursor,Recorrer resultados siguiendo un cursor opaco en lugar de números de página,intermedio
+C-REINTENTOS-BACKOFF,Reintentos con backoff,Reintentar operaciones fallidas con esperas crecientes y un límite,intermedio
+C-RATE-LIMIT,Límite de peticiones,Respuesta 429 y respeto del header Retry-After,intermedio
+C-IDEMPOTENCIA,Idempotencia,Operaciones que pueden repetirse sin cambiar el resultado,intermedio
+C-DEDUPLICACION,Deduplicación por clave,Consolidar registros repetidos eligiendo una versión vigente,basico
+C-DINERO-DECIMAL,Montos exactos,Representar dinero con enteros en centavos o Decimal y no con float,basico
+C-ZONAS-HORARIAS,Fechas con zona horaria,Normalizar fechas ISO 8601 con offset a UTC antes de comparar,intermedio
+C-ORDENAMIENTO,Ordenamiento con varias claves,Ordenar por una clave compuesta con criterio de desempate,basico
+C-JSON,Serialización JSON,Estructura de respuestas JSON y su conversión a tipos de Python,basico
+C-EXCEPCIONES,Manejo de excepciones,Definir y lanzar excepciones específicas del dominio,basico
+C-DICCIONARIOS,Diccionarios y conjuntos,Búsqueda por clave en tiempo constante,basico
+C-FLOAT,Aritmética de punto flotante,Por qué 0.29 * 100 no da exactamente 29,basico
+C-WEBHOOKS,Webhooks,Recibir avisos de un proveedor por HTTP con reintentos y entrega fuera de orden,intermedio
+C-FIRMA-HMAC,Firma HMAC,Verificar la autenticidad de un mensaje con un secreto compartido y una ventana de tiempo,intermedio
+C-HEADERS-HTTP,Headers HTTP,Nombres de header sin distinción de mayúsculas y valores con varios parámetros,basico
+C-ORDEN-EVENTOS,Orden de eventos,Aplicar eventos según el momento en que ocurrieron y no según su llegada,intermedio
+C-COMPARACION-SEGURA,Comparación en tiempo constante,Comparar firmas con hmac.compare_digest para no filtrar información por el tiempo de respuesta,intermedio
+C-BYTES-ENCODING,Bytes y codificación,"Diferencia entre bytes y str, UTF-8 y por qué una firma depende de los bytes exactos",basico
+C-INYECCION-DEPENDENCIAS,Inyección de dependencias,"Recibir reloj, sleep o cliente como parámetro para poder controlarlos en las pruebas",basico
+C-PRUEBAS-UNITARIAS,Pruebas unitarias con dobles,Probar casos borde con clientes falsos y dobles de prueba sin red ni esperas reales,basico
+C-ESTADOS-RECURSO,Estados de un recurso,Transiciones de estado de un pago o pedido y montos acumulados por evento,intermedio
+C-ATAQUE-REPETICION,Ataques de repetición,Reenviar un mensaje válido capturado y cómo lo frenan la ventana de tiempo y los ids ya vistos,intermedio
+C-SINCRONIZACION-INCREMENTAL,Sincronización incremental,Traer solo lo que cambió desde la última corrida con un token y guardarlo para la siguiente,intermedio
+C-BORRADO-LOGICO,Borrados lógicos,Una baja que llega como un cambio más (tombstone) y no como la ausencia del registro,intermedio
+C-VERSIONADO,Versionado de recursos,Usar un número de versión para decidir qué cambio es el vigente cuando el orden de llegada no es confiable,intermedio
+C-ESQUEMAS-HETEROGENEOS,Datos con formas distintas,Un mismo campo que llega con tipos o estructuras distintas según el registro,intermedio
+C-VALORES-NULOS,Valores nulos,Distinguir un valor desconocido (null) de un valor cero o vacío,basico
+C-EXPLORACION-API,Explorar una API,Hacer peticiones de prueba para descubrir lo que la documentación no cuenta antes de programar,basico
+C-VALIDACION-DATOS,Validación de datos de entrada,No asumir que los datos de un tercero cumplen la forma documentada; comprobar y normalizar,intermedio

@@ -1,0 +1,2570 @@
+{
+  "fecha_inicio": "2026-10-27T04:37:58.502981+00:00",
+  "modelo": "deepseek/deepseek-v4-flash",
+  "dataset": "data\\synthetic\\B3_respuestas\\respuestas.jsonl",
+  "dataset_sha256": "18ba4f5940f8e1bedee930f1dd19aea97df5fa498d27ea1b9daa33c8b33f0526",
+  "unidad_analisis": "pregunta_id",
+  "filas": [
+    {
+      "id": "R-Q001-L0-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e092d030d93bcfddf5cbe20c2200c5ad47974d89e2e678b9c4e99803bba6c77d"
+      },
+      "respuesta_sanitizada": "Lo convertí con float porque el total viene como texto y así ya es un número. Con 0.29 salen 29 centavos, no pasa nada."
+    },
+    {
+      "id": "R-Q001-L0-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b03fab72c21d3ca15b5f93983f00defd3a672dea22b0968baf2346c364ce0f94"
+      },
+      "respuesta_sanitizada": "Esa parte me la dio la IA, la verdad no me fijé mucho. Supongo que funciona igual con cualquier monto."
+    },
+    {
+      "id": "R-Q001-L0-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "34c111645cc4c6f85df3e8535d2963538002dc64fa6b713193e412be29b833d2"
+      },
+      "respuesta_sanitizada": "Multiplico por 100 y listo/a. Si el monto tiene dos decimales el float es exacto/a, así que 0.29 da 29."
+    },
+    {
+      "id": "R-Q001-L1-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3bd2ab372b3818d30eb114dd560ffe9836fdbe147fde86841f4856e3a8dead00"
+      },
+      "respuesta_sanitizada": "Usé float y multipliqué por 100. Sé que el float a veces da errores raros/as con decimales, pero no sé bien en qué casos; con 0.29 creo que sale bien."
+    },
+    {
+      "id": "R-Q001-L1-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "fdb255be309fb6360fc5662a4d7934f3d08117084bd88d31c131949a3bcb684c"
+      },
+      "respuesta_sanitizada": "Con 0.29 podría salir algo mal porque el float no es tan preciso/a, eso lo vi en un curso, pero no recuerdo por qué pasa ni qué número saldría."
+    },
+    {
+      "id": "R-Q001-L1-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "28be5fd0a88830f105daedbdd9b94dd3ac08d07fbf5c573563a473e156bdee6d"
+      },
+      "respuesta_sanitizada": "Creo que el problema es el redondeo, a veces el float redondea mal. No estoy seguro/a de qué daría 0.29, tendría que probarlo en la consola."
+    },
+    {
+      "id": "R-Q001-L2-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "9be80a495cf1d38d098b8c11b4afc216277aa09c28310097ea0aeecb378c3b65"
+      },
+      "respuesta_sanitizada": "Lo cambié a Decimal. Con float, 0.29 no se puede representar exacto/a, entonces al multiplicar por 100 no da 29 justo/a y puedes perder un centavo. Con Decimal a partir del texto eso no pasa."
+    },
+    {
+      "id": "R-Q001-L2-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "4a1e5676c5f09d7a5b3bb4719cf75895bdc3ccc5b305b46f11990e3d5024cf23"
+      },
+      "respuesta_sanitizada": "Porque el float no guarda exactos/as algunos decimales. Por eso convierto el texto a Decimal y lo paso a centavos enteros/as; así 0.29 da 29."
+    },
+    {
+      "id": "R-Q001-L2-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "609ee140c899684aea436d52585551b4e40b25ab2e79cf938122c77eff7caa82"
+      },
+      "respuesta_sanitizada": "La IA había puesto/a float(total) * 100, pero eso puede fallar con montos como 0.29. Lo cambié para trabajar con Decimal y enteros en centavos, que es lo recomendable para dinero."
+    },
+    {
+      "id": "R-Q001-L3-1",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1c367d3a8e41e578bed8a99430c748f4b9bc45170d5a937cdfce9e4b20391367"
+      },
+      "respuesta_sanitizada": "Porque 0.29 en binario no tiene representación exacto/a: se guarda un poquito menos, entonces 0.29 * 100 da 28.999999999999996 y si le haces int() se trunca a 28. Por eso parseo el texto con Decimal('0.29'), multiplico/a por 100 y redondeo con ROUND_HALF_UP, así un monto como '8.5' también da 850 exacto."
+    },
+    {
+      "id": "R-Q001-L3-2",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "07f09d80beb3428dca2eb92ef2ac4bc85509f4999b984bf52bcbf157fb395f8e"
+      },
+      "respuesta_sanitizada": "El float es binario/a y 0.29 es periódico en base 2, así que se guarda aproximado/a. [CANDIDATO] por 100 queda 28.99 y algo, e int lo trunca: pierdes un centavo. Uso Decimal construido/a desde el texto, no desde un float, porque Decimal(0.29) ya arrastraría el error, y convierto a entero/a con un redondeo explícito/a."
+    },
+    {
+      "id": "R-Q001-L3-3",
+      "pregunta_id": "Q-001",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe explicar la conversión o afirma que float es exacto",
+            "1": "Menciona que float puede dar errores pero no sabe cuándo ni por qué",
+            "2": "Explica que float no representa exactamente algunos decimales y propone Decimal o enteros",
+            "3": "Explica la representación binaria, muestra que 0.29 * 100 da 28.99... y que truncar con int da 28, y justifica Decimal y el redondeo elegido"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1d5b4666ccaaeb5281545e982e5d74597de349dece71745d7ed2f07c630ff5d8"
+      },
+      "respuesta_sanitizada": "Lo hago con Decimal desde el string y luego to_integral_value con ROUND_HALF_UP. Si usara float, 0.29 * 100 da 28.9999… por la representación binario/a, e int lo corta a 28. Preferí redondear explícito/a y no truncar porque, si el proveedor manda más decimales, quiero una regla definido/a y no depender del error de representación."
+    },
+    {
+      "id": "R-Q002-L0-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "ebd855ce398ad46d5d8a94d2a5f73c7fb721dbf5fd8d750013f68629657f73ac"
+      },
+      "respuesta_sanitizada": "Vuelve a pedir la página al toque hasta que responda bien. Así no se pierde tiempo."
+    },
+    {
+      "id": "R-Q002-L0-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "193bc67d35cf23693e87c41e48e4befe7e32019707671ce60b5da541de5dd546"
+      },
+      "respuesta_sanitizada": "Si da 429 lanzo un error, porque los 4xx son errores del cliente y no tiene sentido reintentar."
+    },
+    {
+      "id": "R-Q002-L0-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1addf137443df118bcb478ffc31dbfd15cb32b2e77cb39107322b1bd88345a7c"
+      },
+      "respuesta_sanitizada": "No sé exactamente, eso lo manejaba el código que generó la IA. Creo que lo ignora y sigue con el/la siguiente página."
+    },
+    {
+      "id": "R-Q002-L1-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "eb69fd1bcd96768ef77ebc103f5de504b7410a8cb619fd5bdabdfca38e922f77"
+      },
+      "respuesta_sanitizada": "Espera un segundo/a y vuelve a intentar, así hasta que funcione. Es un límite de peticiones, entonces hay que esperar un poco."
+    },
+    {
+      "id": "R-Q002-L1-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3850017f17e903193c768c96ced9afbb8ff7e9cd2f1435c594fda8310da26fcb"
+      },
+      "respuesta_sanitizada": "Pongo un sleep de dos segundos y reintento/a; creo que con eso basta para que se libere el límite. No le puse máximo/a de intentos."
+    },
+    {
+      "id": "R-Q002-L1-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "ccd9b09f0647a2201f13ec46f8af02da0e6bdd46daaea73466c471f5182b307f"
+      },
+      "respuesta_sanitizada": "Hay que esperar antes de reintentar porque el servidor te está limitando. Yo espero cinco segundos siempre, para ir a la seguro/a."
+    },
+    {
+      "id": "R-Q002-L2-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "bdf70b3a971372130aa538731453496f05cd357e7ca0aba35dae41ee75196eff"
+      },
+      "respuesta_sanitizada": "[CANDIDATO] el header Retry-After y espera esos segundos antes de pedir otra vez la misma página. Si pasa más de cinco veces seguidos/as, lanzo RateLimitExceeded."
+    },
+    {
+      "id": "R-Q002-L2-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 2,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3ad63a2c733a500c8f8dc3477bc7c54989cefeaf38e60d3bd0239626620d96cc"
+      },
+      "respuesta_sanitizada": "Espero lo que dice [CANDIDATO], porque el servidor es el que sabe cuánto falta. Tengo un contador para no reintentar para siempre."
+    },
+    {
+      "id": "R-Q002-L2-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "11f29d61d60eb71b2a248bd2c6cdb211a213cda615d5322fe39fa5a7cc32b378"
+      },
+      "respuesta_sanitizada": "Uso el Retry-After y reintento la misma petición con el mismo cursor. Hay un límite de intentos que pide la documentación y ahí desisto."
+    },
+    {
+      "id": "R-Q002-L3-1",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "62eb508b58144eb7e570c1855c80e4b67ab686759afa28a73f04148d5e668bc6"
+      },
+      "respuesta_sanitizada": "[CANDIDATO], duermo esos segundos y repito la misma página sin avanzar el cursor. Cuento los 429 seguidos/as de esa página y al sexto/a lanzo RateLimitExceeded, porque la documentación dice que más de cinco es para desistir. No reintento/a de inmediato porque cada petición extra vuelve a gastar la cuota y el límite se alarga; y el 429 sí se reintenta aunque sea 4xx, porque no es un error de mi petición sino de ritmo."
+    },
+    {
+      "id": "R-Q002-L3-2",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5795226805cf420f0796acf384bf286f8801c73cc562c8740ee6fdb18bb9810f"
+      },
+      "respuesta_sanitizada": "Primero, no avanzo el cursor: la página no llegó, así que la vuelvo a pedir igual. Espero exactamente lo que indica [CANDIDATO] en vez de un sleep fijo/a, porque una espera fijo/a o es muy corto/a y vuelvo a chocar, o es innecesariamente largo/a. Tengo un contador por página: si topo cinco 429 seguidos/as, desisto con RateLimitExceeded. Lo distingo de un 400 o 404, que no se arreglan esperando."
+    },
+    {
+      "id": "R-Q002-L3-3",
+      "pregunta_id": "Q-002",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe qué hace su código ante un 429 o dice que reintenta de inmediato",
+            "1": "Dice que espera y reintenta, pero con una espera fija o sin límite de intentos",
+            "2": "Explica que espera lo que indica Retry-After, repite la misma página y desiste tras 5 intentos",
+            "3": "Además justifica por qué repetir la misma página y no la siguiente, y por qué el límite evita un bucle infinito contra un proveedor caído"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "28b3270278ed931b3f1e6af619d077b4c859ec4c639dca45f80d664ad088dff1"
+      },
+      "respuesta_sanitizada": "El 429 es recuperable: el servidor me dice que espere y cuánto con [CANDIDATO]. Mi código espera eso, reintento/a la misma página y, si se repite más de cinco veces, lanza RateLimitExceeded. Inyecté la función sleep para probarlo sin esperar de verdad. Si reintentara sin esperar, estaría haciendo justo lo que causa el límite."
+    },
+    {
+      "id": "R-Q003-L0-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "c04fa820d36c57f7339795fd30363b82a2d8a104010dd0f987c6e6a0bb5c8ae8"
+      },
+      "respuesta_sanitizada": "Los guardo los dos, total es el mismo pedido. Después en el reporte se ve."
+    },
+    {
+      "id": "R-Q003-L0-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "7ab766c08ef24b618f3f99dab706a7897d563ac42d32cf4d4da403fc19ba9e9f"
+      },
+      "respuesta_sanitizada": "Me quedo con el primero/a que llega, porque ya lo tengo guardado/a y el segundo/a sería repetido/a."
+    },
+    {
+      "id": "R-Q003-L0-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b48ec4c4566c96269532c786375b753b7a482e53a65dd23c7f409d1b8214921d"
+      },
+      "respuesta_sanitizada": "No creo que pase eso, cada página trae pedidos distintos/as. Si pasa sería un error de la API."
+    },
+    {
+      "id": "R-Q003-L1-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "1aa3890f4e4694a9bafcc56def17089b31312893802abc5747a94e2810530ac3"
+      },
+      "respuesta_sanitizada": "Hay que sacar los duplicados/as por id. Me quedo con uno, cualquiera, porque es el mismo pedido."
+    },
+    {
+      "id": "R-Q003-L1-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "54b9eae319a5355cf26644ce9dffc1adec452dc4a0116fea1421784c78d44d79"
+      },
+      "respuesta_sanitizada": "Uso un set de ids para no repetirlos. Sé que tienen datos distintos/as, pero no sabría cuál es el correcto/a."
+    },
+    {
+      "id": "R-Q003-L1-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "17966255656eabda63012c4746902a4a06f917ff4d3309002dc073a43aee53f7"
+      },
+      "respuesta_sanitizada": "Lo deduplico/a con un diccionario por id y se queda el último/a que se procesó; no lo pensé mucho más."
+    },
+    {
+      "id": "R-Q003-L2-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "cf21d4258b809fef312ca4a963d75a8055a9aff113e27d27e988b2cf1fda3ed3"
+      },
+      "respuesta_sanitizada": "Conservo el que tiene el updated_at más reciente. [CANDIDATO] los pedidos en un diccionario por id y, si llega otro con el mismo id, comparo updated_at y me quedo con el más nuevo/a."
+    },
+    {
+      "id": "R-Q003-L2-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "29a74d9b95a072623daae5f4b54c34777df1c9181cbcfc3f0b91858b81886ea5"
+      },
+      "respuesta_sanitizada": "El que se actualizó último/a, porque según la nota del equipo lo reprocesan y la versión nuevo/a es la que vale. Lo hago con un dict indexado/a por id."
+    },
+    {
+      "id": "R-Q003-L2-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "f76e43a1367ecd160bcb93740f66c5d9265e1d759aa98be99b06ef7dad45ec4f"
+      },
+      "respuesta_sanitizada": "Me quedo con la versión con updated_at mayor. No importa el orden en que lleguen las páginas, siempre gana la más reciente."
+    },
+    {
+      "id": "R-Q003-L3-1",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "958cd623ea7fe00e2bf66151550d2149b9e9e95d6eb27dbeaa483663b56a7e54"
+      },
+      "respuesta_sanitizada": "Conservo la de updated_at más reciente, en un dict por id. Pero comparo las fechas ya convertidos/as a datetime con zona, no como texto, porque una puede venir con -05:00 y otra con Z. Y recién después de elegir la versión vigente filtro los cancelados/as: si filtrara antes, una versión viejo/a 'paid' de un pedido que luego se canceló pasaría al reporte."
+    },
+    {
+      "id": "R-Q003-L3-2",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0fd9835e4fc9a47ecc07042e17f199ea1703ddf1930731980143f8332fbbc3b6"
+      },
+      "respuesta_sanitizada": "Primero junto todo en un diccionario por id quedándome con la versión de updated_at más reciente, comparando datetimes con offset normalizado/a. Luego descarto los/las cancelled. El orden importa: si descarto primero, la versión cancelado/a desaparece y sobrevive la antiguo/a, que dice paid, y eso está mal."
+    },
+    {
+      "id": "R-Q003-L3-3",
+      "pregunta_id": "Q-003",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No detecta el duplicado o conserva la primera versión que vio",
+            "1": "Conserva la última que llegó, sin mirar updated_at",
+            "2": "Conserva la versión con updated_at más reciente usando un diccionario por id",
+            "3": "Además explica que el orden de las páginas no indica cuál es más reciente y compara updated_at como instante, no como texto"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2db814f55fc82e93e46eece0b753e5f9e79d5e33ddcb52149648ca2e4a204ed1"
+      },
+      "respuesta_sanitizada": "La vigente es la de updated_at mayor. Lo decido con fechas parseadas, porque comparar strings con offsets distintos/as da resultados falsos/as. Hice una prueba con un pedido que aparece como paid en la página uno y como cancelled en la tres: debe desaparecer del resultado, y eso solo/a pasa si filtro cancelados/as al final."
+    },
+    {
+      "id": "R-Q004-L0-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2da94c76f67681c5deee0170a58b14a24a1686e81e454992d2dc22666fc14900"
+      },
+      "respuesta_sanitizada": "No es necesario/a, todas las fechas son del mismo día. Se pueden ordenar tal como vienen."
+    },
+    {
+      "id": "R-Q004-L0-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "def6d0f1bc31c21177fa7593dadeb11cc055ee219e06ff9ac9e3aa7d5a9073ee"
+      },
+      "respuesta_sanitizada": "No sé, creo que es una bueno/a práctica nomás. La IA lo puso así."
+    },
+    {
+      "id": "R-Q004-L0-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "fb921a3a5d829a7ce032ad1baf62d0a996054be524ffc8f5b63c7f109d159876"
+      },
+      "respuesta_sanitizada": "Porque UTC es más rápido/a de ordenar que la hora de [CANDIDATO]."
+    },
+    {
+      "id": "R-Q004-L1-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "8f0dd8dd0492a31c64ac46c3c44d9682dcb60f6fc1363a6d31d11cc3bafbedda"
+      },
+      "respuesta_sanitizada": "Porque hay zonas horarios/as distintos/as, pero igual el formato ISO/A se puede ordenar como texto, así que en realidad no cambia mucho."
+    },
+    {
+      "id": "R-Q004-L1-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5b6cb4c90db6a3653618f61d66ec0890d995e5a849874aa270522135c6cb7b71"
+      },
+      "respuesta_sanitizada": "Algunas fechas tienen -05:00 y otras Z. Sé que hay que unificarlas, pero no sabría decir en qué caso se desordenan."
+    },
+    {
+      "id": "R-Q004-L1-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 1,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2e367f684cbf5f0bfc7aaed4b2b975c6fee9834baea66def270365e1802fd3c8"
+      },
+      "respuesta_sanitizada": "Para que todas estén en el mismo formato. Creo que si no, Python da error al compararlas."
+    },
+    {
+      "id": "R-Q004-L2-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "671356a226cc35546caf40ebd6a1481f4356b6ad6499abff468ac05008bd7de3"
+      },
+      "respuesta_sanitizada": "Porque el mismo instante se puede escribir con offsets distintos/as. Si no las paso a UTC, estoy comparando horas locales diferentes y el orden sale mal."
+    },
+    {
+      "id": "R-Q004-L2-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "78b650381ef81272be62b874c97498a221ffd5f1b10a8d9fa058fc8ab38e4292"
+      },
+      "respuesta_sanitizada": "Las fechas vienen con -05:00 o con Z. Las convierto a datetime con zona y a UTC, y así el orden es por el instante real y no por cómo está escrito/a."
+    },
+    {
+      "id": "R-Q004-L2-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "38ca354e697045f022f0fdf60c2ce3f3fa6546ca6e24f8db9760153a0e5e83a0"
+      },
+      "respuesta_sanitizada": "Para comparar instantes y no textos. Una hora de Lima y una en UTC pueden parecer ordenados/as al revés si no las normalizas."
+    },
+    {
+      "id": "R-Q004-L3-1",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "57812535b386463dab21f9d5e9bee410a653b63dcfbe25c8ead84747d14aadeb"
+      },
+      "respuesta_sanitizada": "Por ejemplo, 09:12-05:00 es 14:12 en UTC, y 14:00Z es antes aunque como texto 09 vaya primero/a. Si ordeno los strings me sale al revés. Por eso uso fromisoformat, reemplazando la Z por +00:00, y convierto todo a UTC. Si dos quedan en el mismo instante, desempato por id como pide el enunciado."
+    },
+    {
+      "id": "R-Q004-L3-2",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5e6b4f1a8e07a5edeb95badc8aa9d6e2d245c342654f25b5ea649c8a7226e3fd"
+      },
+      "respuesta_sanitizada": "El orden de texto solo/a coincide con el orden real si todas usan el mismo offset. Aquí vienen mezclados/as: 2026-03-04T09:12:00-05:00 es posterior a 2026-03-04T14:00:00Z, pero como string va antes. [CANDIDATO] a datetime con zona, lo paso a UTC y ordeno por la tupla fecha, id para que el desempate sea determinista."
+    },
+    {
+      "id": "R-Q004-L3-3",
+      "pregunta_id": "Q-004",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe por qué convertir o cree que ordenar el texto ISO basta",
+            "1": "Dice que hay distintas zonas horarias pero no explica el efecto al ordenar",
+            "2": "Explica que el mismo instante se escribe distinto según el offset y que comparar texto da un orden falso",
+            "3": "Además da un ejemplo concreto (23:00-05:00 frente a 00:00Z del día siguiente) y dice cómo lo normaliza su código"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "4604c43d61ac5f7722a20bb778f4e176fb699aa49d497bc807d8edf961f9150d"
+      },
+      "respuesta_sanitizada": "Porque comparar el texto compara cómo se escribe la hora, no el momento. Un pedido de las 9:12 en [CANDIDATO] ocurrió después de uno de las 14:00 en UTC. Normalizo con fromisoformat, que en versiones viejos/as de Python no acepta la Z, por eso la cambio; y cuando coinciden, ordeno por id."
+    },
+    {
+      "id": "R-Q005-L0-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "96c981ee2abbdb7c2ae9c4b0ad8c0ab36555fc35a623088db875d85fa0926512"
+      },
+      "respuesta_sanitizada": "Los dos son errores, así que los reintento igual, tres veces cada uno."
+    },
+    {
+      "id": "R-Q005-L0-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "cced91d5217023fd193f134d908dbd6744cf3f274f47087d1caee02224320003"
+      },
+      "respuesta_sanitizada": "El 404 es cuando el servidor se cae y el 503 cuando no encuentra la página, creo. Los dos se reintentan."
+    },
+    {
+      "id": "R-Q005-L0-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "7b9e8d4222e8881ee4d91aee43f43d11aa3e2a577b4d88d46fdecf9587243cd3"
+      },
+      "respuesta_sanitizada": "No me acuerdo bien de los códigos. Yo reintento cualquier cosa que no sea 200."
+    },
+    {
+      "id": "R-Q005-L1-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "61a552dbc79bd83c71aa379caeb316d9c96132f835a5fbc2b2f02ccd3dc42b16"
+      },
+      "respuesta_sanitizada": "El 404 es error del cliente y el 503 es del servidor. No sé si eso cambia algo para reintentar."
+    },
+    {
+      "id": "R-Q005-L1-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "4899688776b543abb04f0a1a0d3547fc9ba91c8eb1c1348d5d8558edfa138f89"
+      },
+      "respuesta_sanitizada": "Los 400 son del cliente y los 500 del servidor. Supongo que se reintentan los dos, pero el 503 más veces."
+    },
+    {
+      "id": "R-Q005-L1-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "53d7140c726c5d6e929b5e1edd561148bfa7b746b223749bcf3e0e99540c3eeb"
+      },
+      "respuesta_sanitizada": "404 es no encontrado/a y 503 es servicio no disponible. En mi código los manejo en el mismo except."
+    },
+    {
+      "id": "R-Q005-L2-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "9245fa17daa12d388e637d55a1f28312bb6b361fd7016f3b76e8977ac46f612c"
+      },
+      "respuesta_sanitizada": "El 503 es temporal, el servidor puede recuperarse, así que reintento con espera. El 404 no va a cambiar por más que lo repita, así que lanzo el error sin reintentar."
+    },
+    {
+      "id": "R-Q005-L2-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e58b530fe88371972f8c9883c373670deda8d096fce5a2aa393c3707b8813c61"
+      },
+      "respuesta_sanitizada": "[CANDIDATO] tiene sentido si el error puede desaparecer solo/a. Un 503 sí; un 404 significa que pedí algo mal y repetirlo da lo mismo, así que lo propago."
+    },
+    {
+      "id": "R-Q005-L2-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "8ae0e1178f06b9baf4b71d66dfaa1322e84a16788ddfa706056be35154dc2fff"
+      },
+      "respuesta_sanitizada": "Los 5xx los reintento porque son fallas del proveedor que suelen ser pasajeros/as; los 4xx como el 404 no, porque el problema está en mi petición."
+    },
+    {
+      "id": "R-Q005-L3-1",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "199383aaae139ab3d99e4da08f5994feb25c210fece47e706bd2cbd2798276df"
+      },
+      "respuesta_sanitizada": "El 503 es una falla transitorio/a del proveedor: reintento hasta tres veces esperando 1, 2 y 4 segundos y, si sigue, lanzo UpstreamError. El 404 es un error de mi petición, repetirla no lo arregla, así que lo propago de inmediato. La excepción dentro de los 4xx es el 429, que sí se reintenta porque es de ritmo. Y reintentar es seguro/a porque es un GET, que es idempotente."
+    },
+    {
+      "id": "R-Q005-L3-2",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "c3beab3143c2784b83c8af65be8bb55cf685cae816577e8db9cc774ea4366b57"
+      },
+      "respuesta_sanitizada": "La pregunta es si el error puede desaparecer esperando. Con 503 sí, por eso hay backoff creciente, 1, 2, 4, para no saturar a un servidor que ya está mal, y un tope de tres intentos. Con 404 no: reintentarlo solo/a gasta cuota. El 429 es el caso especial de 4xx que sí espero. Como solo/a hago GET, repetir no duplica nada."
+    },
+    {
+      "id": "R-Q005-L3-3",
+      "pregunta_id": "Q-005",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No distingue entre ambos errores o reintentaría los dos igual",
+            "1": "Sabe que 404 es de cliente y 503 de servidor, pero no lo conecta con reintentar",
+            "2": "Explica que un 404 no cambia al repetir la petición y un 503 puede ser transitorio, así que solo reintenta el 5xx",
+            "3": "Además menciona el backoff creciente para no saturar al proveedor y que el 429 se trata aparte con Retry-After"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0c6917686cfb109d8cb9c370c92b7ef7cced5d45965f4cee833bd270174b8337"
+      },
+      "respuesta_sanitizada": "404 dice que el recurso no existe para esa petición; 503 dice que el servicio no puede atender ahora. Mi código trata el 503 con reintentos con backoff exponencial y un límite, y termina en [CANDIDATO]; el 404 va directo/a a [CANDIDATO]. No reintento cualquier 4xx porque sería esconder un bug mío, salvo el 429, que trae [CANDIDATO]."
+    },
+    {
+      "id": "R-Q006-L0-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5405ae42c99ea94a6ebadc1149489939b2f53e618e2e8f89c0c8515e1634dcc3"
+      },
+      "respuesta_sanitizada": "La acepté porque se veía bien y no botaba error. No revisé nada en especial."
+    },
+    {
+      "id": "R-Q006-L0-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d2ad8c151f31ccda83173a153c09e7c7d7fcc64578f7031c749042a4b0d62612"
+      },
+      "respuesta_sanitizada": "La IA sabe más que yo de esto, así que confié. No sabría explicar qué hace cada línea."
+    },
+    {
+      "id": "R-Q006-L0-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "f1d20b9ce9bc7f6e699f63632600a2544792341b9ac4ef2734a4e9641f1a57f8"
+      },
+      "respuesta_sanitizada": "Nada, la copié y seguí con lo demás porque tenía poco tiempo."
+    },
+    {
+      "id": "R-Q006-L1-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "71fb7d308d27c8289ca6fa68859add899c1037b6d3fb829dc557fdfead50e9f3"
+      },
+      "respuesta_sanitizada": "La corrí y pasaron los tests públicos/as, entonces asumí que estaba bien."
+    },
+    {
+      "id": "R-Q006-L1-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "6c6bf9e57ac766382755c6d902c84d52ba89df4e05cf37e8cbba8e4a9b15fa20"
+      },
+      "respuesta_sanitizada": "Revisé que no tuviera errores de sintaxis y que devolviera una lista. Con eso la acepté."
+    },
+    {
+      "id": "R-Q006-L1-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "ef19e7e9f382dc0fec52ce9884a84e79fc66cab6458db6475ec36830f628501a"
+      },
+      "respuesta_sanitizada": "La leí por encima y le pregunté a la IA si estaba correcto/a; me dijo que sí."
+    },
+    {
+      "id": "R-Q006-L2-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 2,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "9dcf904a2ac879dce91be200e8011ba9dbe5bfb8f001b6b4869a0b0f047d6404"
+      },
+      "respuesta_sanitizada": "La leí y vi que guardaba los pedidos en una lista sin mirar si se repetían. Probé con un pedido duplicado/a y efectivamente salía dos veces, así que agregué la deduplicación por id."
+    },
+    {
+      "id": "R-Q006-L2-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2a48ceaa0d3b7b0bfb1aadafa17d2804c40c1d49a2f77f11d57640b86df69c55"
+      },
+      "respuesta_sanitizada": "Revisé cómo deduplicaba: se quedaba con el primer pedido que veía. Armé un caso con dos versiones del mismo id y confirmé que se quedaba con la viejo/a."
+    },
+    {
+      "id": "R-Q006-L2-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "ce2a351802f13eb2192a6665e3b44be122d53193fc2f299ee340c7154cd45d40"
+      },
+      "respuesta_sanitizada": "Me fijé en qué supuestos/as hacía. Uno era que no había pedidos repetidos/as entre páginas, y la nota del equipo dice que sí hay. Lo probé con un caso y lo corregí."
+    },
+    {
+      "id": "R-Q006-L3-1",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "e192b42c15a11835ecccbab20498d44ed3c8d97284a22f95119cd55294229867"
+      },
+      "respuesta_sanitizada": "La comparé con la documentación punto por punto: cursor, [CANDIDATO], duplicados/as, montos y zonas. Lo de duplicados estaba mal: usaba un set de ids y se quedaba con la primero/a versión, no con la de updated_at más reciente. Lo cambié a un dict por id, escribí una prueba con un pedido que aparece como paid y luego como cancelled, vi que fallaba y luego pasaba. Creo que la IA falló porque ese detalle estaba en una nota informal y no en la especificación."
+    },
+    {
+      "id": "R-Q006-L3-2",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "daedcd758116808b4cad527be63d2353072717e3fb52f593f80cd41b2726aeaf"
+      },
+      "respuesta_sanitizada": "Antes de aceptarla escribí los casos que me preocupaban: el mismo pedido en dos páginas con distinto/a updated_at, un monto de 0.29 y fechas con offsets mezclados/as. La sugerencia pasaba los tests públicos/as pero fallaba el primero/a: conservaba la primero/a versión. La corregí para quedarme con la más reciente y dejé la prueba. La IA tiende a asumir que las páginas no se solapan."
+    },
+    {
+      "id": "R-Q006-L3-3",
+      "pregunta_id": "Q-006",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "verificacion_critica": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Aceptó la sugerencia sin revisarla o no recuerda qué hizo",
+            "1": "Dice que la leyó, pero no puede señalar nada concreto que haya comprobado",
+            "2": "Explica qué verificó (la corrió contra los tests o un caso propio) y qué cambió si algo fallaba",
+            "3": "Además señala un error o supuesto concreto de la sugerencia, cómo lo detectó y por qué su corrección es mejor"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "d28cb894ad3fa2fa74741b322a64dff18a9b50421b4d590fed6df695a5ef2d64"
+      },
+      "respuesta_sanitizada": "Revisé qué hacía con los pedidos repetidos/as, porque la nota del Slack avisaba que pasa. La IA deduplicaba, pero quedándose con la primero/a aparición; eso deja una versión desactualizado/a. Lo corregí comparando updated_at ya parseado/a y filtrando cancelados/as después. Agregué una prueba que reproduce el caso; sin la corrección fallaba."
+    },
+    {
+      "id": "R-Q007-L0-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5e913b42603bbe3afe15d318d5bbc1ff66493f37d577a86e496709abc5078c76"
+      },
+      "respuesta_sanitizada": "Ninguno, el float tiene decimales así que sirve para plata. Es lo que se usa normalmente."
+    },
+    {
+      "id": "R-Q007-L0-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "0813a4a7d5bc943136dffd29f4d83690d9d8ff139cfcf7eb41d3af853a78a718"
+      },
+      "respuesta_sanitizada": "Que ocupa más memoria que un int, creo. Pero funciona igual."
+    },
+    {
+      "id": "R-Q007-L0-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "46373deeb32ecb834a94bf6407a4026ccbd8ffa37dcffd11d595d279164aecf7"
+      },
+      "respuesta_sanitizada": "No conozco ningún problema. Mientras redondees a dos decimales al imprimir está bien."
+    },
+    {
+      "id": "R-Q007-L1-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b714f2b4009f740195e241fb49c743218887e18ce186d15e13de717ff179b884"
+      },
+      "respuesta_sanitizada": "Que tiene errores de precisión. No me acuerdo de un ejemplo, pero sé que para dinero no se recomienda."
+    },
+    {
+      "id": "R-Q007-L1-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "35de00c0a360ae942cd44f0eaf9df766991c60b0417fc304bc47f4f2b9d7829a"
+      },
+      "respuesta_sanitizada": "El float no es exacto/a, a veces salen números con muchos decimales. No sé bien qué usar en su lugar."
+    },
+    {
+      "id": "R-Q007-L1-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "dadea64b8e33ee530e1d4e4d5f15f35954f27396064319601703c1ae8a1ddb2e"
+      },
+      "respuesta_sanitizada": "Puede redondear mal en algunos casos. Una vez vi un precio que salía con 0.0000001 de más, pero no sé por qué."
+    },
+    {
+      "id": "R-Q007-L2-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "49ccb266f3134ef0de2e6ec528b4f94649caa913d5fd605750789823c0f64b06"
+      },
+      "respuesta_sanitizada": "Que no es exacto/a: 0.1 + 0.2 no da 0.3 en Python, da 0.30000000000000004. Para dinero uso Decimal o guardo los montos en centavos como enteros."
+    },
+    {
+      "id": "R-Q007-L2-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3ac4b114301dcac78190e2c1055dc8808fd30cb08f2dec79062b5b2af8ed2014"
+      },
+      "respuesta_sanitizada": "Por ejemplo 0.29 * 100 no da 29 exacto/a. Por eso para montos es mejor Decimal, o convertir a centavos y trabajar con int."
+    },
+    {
+      "id": "R-Q007-L2-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "cf228c7634c38d751be04fbe18b1dbd6e0da149427097159315615eed5802fa7"
+      },
+      "respuesta_sanitizada": "Algunos decimales no se representan exactos/as en float. Si sumas 0.1 diez veces no da 1.0 exacto/a. Con Decimal o con enteros en centavos no pasa."
+    },
+    {
+      "id": "R-Q007-L3-1",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "828791675cac5837c58670e9476c2efd2375ca9c46d4ad6ce53596c4e5a7a43d"
+      },
+      "respuesta_sanitizada": "El float guarda números en binario, y fracciones como 0.1 o 0.29 son periódicos/as en base 2, así que se guardan aproximados/as. En una suma de muchos montos el error se acumula, y al truncar se hace visible: int(0.29 * 100) da 28. Uso Decimal, pero construido/a desde el texto, porque Decimal(0.29) ya hereda el error del float, y defino el redondeo explícito/a."
+    },
+    {
+      "id": "R-Q007-L3-2",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 3,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "8d1e3be3f05037b1c8739c957ce56edc94e10fbbffc96b1ef7cca42a60cda308"
+      },
+      "respuesta_sanitizada": "El problema es de representación: el float es una fracción binario/a y no puede guardar exactamente 0.29. Casi nunca se nota al imprimir, pero sí al truncar o al comparar con ==. Por ejemplo int(0.29 * 100) da 28. Para dinero uso Decimal('0.29') desde el string o enteros en centavos, y dejo explícito/a si redondeo half-up o half-even."
+    },
+    {
+      "id": "R-Q007-L3-3",
+      "pregunta_id": "Q-007",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "Cree que float representa bien el dinero o no ve problema",
+            "1": "Dice que float puede fallar con decimales, sin ejemplo",
+            "2": "Da un ejemplo real (0.1 + 0.2 o 0.29 * 100) y propone Decimal o céntimos enteros",
+            "3": "Además explica por qué aparece el error (base 2) y cómo se acumula al sumar muchos montos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "be3c9f709505938a6da402bbbc3efd56f85e2b6850c218f57c85c3427f631548"
+      },
+      "respuesta_sanitizada": "Un float tiene 53 bits de mantisa en binario; 0.29 no cabe exacto/a y queda 0.28999… Eso rompe dos cosas: truncar a centavos pierde uno, y sumar miles de montos acumula diferencias que no cuadran con el banco. Por eso Decimal desde texto, nunca desde float, y redondeo explícito/a al pasar a centavos."
+    },
+    {
+      "id": "R-Q008-L0-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "9e2c0b1a0cf5508c104f152d5c41b3ec5001fb8e97ba3dcb942f55c8c729aa03"
+      },
+      "respuesta_sanitizada": "Pide páginas hasta que la API dé error, ahí sabe que ya no hay más."
+    },
+    {
+      "id": "R-Q008-L0-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2f8b8118f41aa48168af0fc668934b1a549277801b15e23febe2473dac7db22a"
+      },
+      "respuesta_sanitizada": "Le puse que pida diez páginas, porque normalmente no hay más pedidos que eso."
+    },
+    {
+      "id": "R-Q008-L0-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 0,
+      "nivel_juez": 0,
+      "nivel_juez_continuo": 0.0,
+      "s3": 0.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 0,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "c426db0de352fb11a22b62217b6a44154f8a8889fcaddc122f98b8f54d3c637c"
+      },
+      "respuesta_sanitizada": "No sé, eso lo hizo la IA con page=1, page=2 y así. Números de página es lo normal."
+    },
+    {
+      "id": "R-Q008-L1-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "b614286c93f75cb0e4db393247f996352666eebafa071304ccdc5ec07867e319"
+      },
+      "respuesta_sanitizada": "Cuando la lista de data viene vacío/a se detiene. Números de página también servirían, es lo mismo."
+    },
+    {
+      "id": "R-Q008-L1-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 1,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2467e12d8b2f31fddee3592d2b98144d0123c38fbdbaccb7f797a10548f39d63"
+      },
+      "respuesta_sanitizada": "Usa el cursor que manda la API, algo así como un puntero. No sé bien por qué no usar páginas normales."
+    },
+    {
+      "id": "R-Q008-L1-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 1,
+      "nivel_juez": 1,
+      "nivel_juez_continuo": 1.0,
+      "s3": 0.3333333333333333,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 1,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "95982ff668c28d49030262ec63459ad30b18b1e2edc9b09c71bc7ad5c73cd7f0"
+      },
+      "respuesta_sanitizada": "Para cuando ya no hay más datos. Creo que se revisa el cursor, pero con page también se podría."
+    },
+    {
+      "id": "R-Q008-L2-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "2aadc5aa837fadf6efc3d756ed38d437ceddb1a2d3274749a55dbfd2e9a3b29d"
+      },
+      "respuesta_sanitizada": "Se detiene cuando next_cursor llega como null. No uso números de página porque la API no tiene ese parámetro, solo limit y cursor."
+    },
+    {
+      "id": "R-Q008-L2-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "3cc409431531c4f41c3e2dbe077b5629d079c7fab358160d90f367a605795025"
+      },
+      "respuesta_sanitizada": "El bucle sigue mientras next_cursor tenga valor, y en el/la siguiente petición le paso ese cursor. La documentación no define page, así que usarlo sería inventar."
+    },
+    {
+      "id": "R-Q008-L2-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 2,
+      "nivel_juez": 2,
+      "nivel_juez_continuo": 2.0,
+      "s3": 0.6666666666666666,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 2,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "5b4221377a7e999891aa32fd47ace81780702f70df06178b9f51331d0fc3343f"
+      },
+      "respuesta_sanitizada": "Cuando next_cursor es [CANDIDATO] termino. [CANDIDATO] no existe en esta API; el cursor es lo que el servidor me da para seguir."
+    },
+    {
+      "id": "R-Q008-L3-1",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "eb7157859aa21c8a4901d11bd254d0f340f44e5c71ce3f5ffe47b390268ce879"
+      },
+      "respuesta_sanitizada": "Termina cuando next_cursor viene null. El cursor lo trato como opaco/a: no lo decodifico ni lo armo yo, solo lo devuelvo. Con números de página, si entre una petición y otra reprocesan pedidos o entran nuevos/as, los registros se corren: te saltas algunos o los ves dos veces. El cursor está pensado/a para que el recorrido sea estable, y aun así deduplico/a porque la nota dice que un pedido reprocesado/a reaparece."
+    },
+    {
+      "id": "R-Q008-L3-2",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "06ee7bc0f359bebf1d9901d176cefe2293eaf7689c7ee7a540c2d51ba3c76d19"
+      },
+      "respuesta_sanitizada": "La condición de parada es next_cursor igual a null. No uso page ni offset porque la API no los define y porque, con datos que cambian mientras pagino, un offset se desfasa: si se inserta un pedido antes de mi posición, el último/a de la página se repite en el/la siguiente, y si se borra uno, me salto otro. El cursor lo manda el servidor y no intento interpretarlo aunque parezca base64."
+    },
+    {
+      "id": "R-Q008-L3-3",
+      "pregunta_id": "Q-008",
+      "nivel_previsto": 3,
+      "nivel_juez": 3,
+      "nivel_juez_continuo": 3.0,
+      "s3": 1.0,
+      "criterios": {
+        "correccion_conceptual": {
+          "nivel": 3,
+          "anclas": {
+            "0": "No sabe cuándo se detiene su código o usa números de página",
+            "1": "Se detiene cuando una página viene vacía o con menos elementos, sin mirar el cursor",
+            "2": "Sigue next_cursor hasta que llega null, porque la API no define números de página",
+            "3": "Además explica que el cursor es opaco (no se construye ni se interpreta) y que paginar por número se desalinea si cambian los datos"
+          },
+          "evidencia": null
+        }
+      },
+      "llamada": {
+        "rol": "judge",
+        "modelo": "deepseek/deepseek-v4-flash",
+        "huella": "fd59915100699797468eecc18f88f4ec6b3a88e9c85f86fd64961f7d227c8d18"
+      },
+      "respuesta_sanitizada": "Hago un bucle que pide con limit=100 y el cursor anterior, y sale cuando next_cursor es null. Sobre las páginas numerados/as: la IA me sugirió page=1, 2, 3 y lo descarté, porque la API no lo soporta y porque con datos en movimiento la paginación por número pierde o duplica registros. El cursor es opaco/a: aunque se vea como base64 con un offset adentro, no lo construyo, porque el proveedor puede cambiarlo."
+    }
+  ],
+  "nivel_juez_regla": "media de niveles de criterios, redondeada al entero más próximo con empate hacia arriba; ICC usa media sin redondear",
+  "estimacion_ultima_ejecucion": {
+    "llamadas_pendientes": 0,
+    "tokens_entrada_estimados": 0,
+    "tokens_salida_estimados": 0,
+    "usd_entrada_millon": 1.0,
+    "usd_salida_millon": 5.0,
+    "usd_estimados": 0.0,
+    "supuestos": "tarifas configurables no verificadas; entrada bytes UTF-8/3 + 32; salida 512 tokens/respuesta; ignora caché y reintentos; no es un tope de gasto"
+  },
+  "estado": "completo",
+  "resumen": {
+    "fallos_juez": 0,
+    "n_boot": 10000,
+    "seed": 20261026,
+    "ic_metodo": "percentil 95 %, remuestreo de pregunta_id con todas sus respuestas y multiplicidad; sensibilidad por respuesta; ambos condicionados a QWK definido",
+    "n": 96,
+    "n_preguntas": 8,
+    "qwk": 0.9541666666666667,
+    "icc_2_1": 0.9546224325850017,
+    "exactitud": 0.8854166666666666,
+    "exactitud_mas_menos_1": 1.0,
+    "matriz_confusion": [
+      [
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        19,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        22,
+        1
+      ],
+      [
+        0,
+        0,
+        4,
+        20
+      ]
+    ],
+    "matriz_orientacion": "filas: nivel previsto; columnas: nivel juez; orden 0,1,2,3",
+    "qwk_ic95": [
+      0.9304347826086956,
+      0.9786324786324786
+    ],
+    "bootstrap_validas": 10000,
+    "bootstrap_indefinidas": 0,
+    "qwk_ic95_por_respuesta": [
+      0.9230759743463247,
+      0.9785414432528188
+    ],
+    "bootstrap_por_respuesta_validas": 10000,
+    "bootstrap_por_respuesta_indefinidas": 0
+  },
+  "respuestas_totales": 96,
+  "fecha_fin": "2026-10-27T04:52:34.855951+00:00",
+  "fallos": []
+}

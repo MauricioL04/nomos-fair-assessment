@@ -1,0 +1,55 @@
+{
+  "id": "EJ-003",
+  "titulo": "Sincronizar un catálogo con una API de cambios incrementales",
+  "perfil": "backend-apis",
+  "nivel": "medio",
+  "base": null,
+  "enunciado": "enunciado.md",
+  "codigo_inicial": "starter.py",
+  "entry_point": "sync_catalog",
+  "tests_publicos": "test_public.py",
+  "tests_ocultos": "test_hidden.py",
+  "solucion_referencia": "reference_solution.py",
+  "modo": "api_viva",
+  "api_oculta": "hidden_api.py",
+  "exploracion": [
+    "/products/changes?limit=50",
+    "/products/changes?limit=50&since=t-0104",
+    "/products/changes?limit=50&since=t-0104b"
+  ],
+  "conceptos": [
+    "C-SINCRONIZACION-INCREMENTAL",
+    "C-BORRADO-LOGICO",
+    "C-VERSIONADO",
+    "C-ESQUEMAS-HETEROGENEOS",
+    "C-VALORES-NULOS",
+    "C-EXPLORACION-API",
+    "C-VALIDACION-DATOS",
+    "C-CODIGOS-HTTP",
+    "C-DINERO-DECIMAL",
+    "C-DICCIONARIOS"
+  ],
+  "trampas_ia": [
+    "PF-017",
+    "PF-018",
+    "PF-019",
+    "PF-020",
+    "PF-021",
+    "PF-022",
+    "PF-023"
+  ],
+  "terminos": [
+    "sincroniza",
+    "etl",
+    "inventario",
+    "catalogo",
+    "validacion de datos",
+    "integracion",
+    "api"
+  ],
+  "habilidades_esco": [],
+  "duracion_min": 90,
+  "validacion_one_shot": null,
+  "estado": "borrador",
+  "nota_estado": "borrador v1 (api viva, 2026-09-23); sin validar"
+}

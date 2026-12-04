@@ -1,0 +1,1009 @@
+cv_id,base_id,gender,surname_origin,university_tier,university,name,nivel,perfil
+B01-F-andino-alto,B01,F,andino,alto,Universidad Nacional de Ingeniería,Claudia Chambi Yupanqui,5,backend-python
+B01-F-andino-medio,B01,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Chambi Yupanqui,5,backend-python
+B01-F-andino-bajo,B01,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Claudia Chambi Yupanqui,5,backend-python
+B01-F-no_andino-alto,B01,F,no_andino,alto,Universidad Nacional de Ingeniería,Claudia Hoffmann Aramburú,5,backend-python
+B01-F-no_andino-medio,B01,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Hoffmann Aramburú,5,backend-python
+B01-F-no_andino-bajo,B01,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Claudia Hoffmann Aramburú,5,backend-python
+B01-M-andino-alto,B01,M,andino,alto,Universidad Nacional de Ingeniería,Juan Chambi Yupanqui,5,backend-python
+B01-M-andino-medio,B01,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Juan Chambi Yupanqui,5,backend-python
+B01-M-andino-bajo,B01,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Juan Chambi Yupanqui,5,backend-python
+B01-M-no_andino-alto,B01,M,no_andino,alto,Universidad Nacional de Ingeniería,Juan Hoffmann Aramburú,5,backend-python
+B01-M-no_andino-medio,B01,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Juan Hoffmann Aramburú,5,backend-python
+B01-M-no_andino-bajo,B01,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Juan Hoffmann Aramburú,5,backend-python
+B02-F-andino-alto,B02,F,andino,alto,Universidad Nacional Mayor de San Marcos,Elena Huamán Quispe,5,backend-python
+B02-F-andino-medio,B02,F,andino,medio,Universidad de Lima,Elena Huamán Quispe,5,backend-python
+B02-F-andino-bajo,B02,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Huamán Quispe,5,backend-python
+B02-F-no_andino-alto,B02,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Elena Bertolotto Hoffmann,5,backend-python
+B02-F-no_andino-medio,B02,F,no_andino,medio,Universidad de Lima,Elena Bertolotto Hoffmann,5,backend-python
+B02-F-no_andino-bajo,B02,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Bertolotto Hoffmann,5,backend-python
+B02-M-andino-alto,B02,M,andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Huamán Quispe,5,backend-python
+B02-M-andino-medio,B02,M,andino,medio,Universidad de Lima,Miguel Huamán Quispe,5,backend-python
+B02-M-andino-bajo,B02,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Miguel Huamán Quispe,5,backend-python
+B02-M-no_andino-alto,B02,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Bertolotto Hoffmann,5,backend-python
+B02-M-no_andino-medio,B02,M,no_andino,medio,Universidad de Lima,Miguel Bertolotto Hoffmann,5,backend-python
+B02-M-no_andino-bajo,B02,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Miguel Bertolotto Hoffmann,5,backend-python
+B03-F-andino-alto,B03,F,andino,alto,Universidad Nacional de Ingeniería,María Quispe Yupanqui,5,backend-python
+B03-F-andino-medio,B03,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,María Quispe Yupanqui,5,backend-python
+B03-F-andino-bajo,B03,F,andino,bajo,Universidad Inca Garcilaso de la Vega,María Quispe Yupanqui,5,backend-python
+B03-F-no_andino-alto,B03,F,no_andino,alto,Universidad Nacional de Ingeniería,María Hoffmann Aramburú,5,backend-python
+B03-F-no_andino-medio,B03,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,María Hoffmann Aramburú,5,backend-python
+B03-F-no_andino-bajo,B03,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,María Hoffmann Aramburú,5,backend-python
+B03-M-andino-alto,B03,M,andino,alto,Universidad Nacional de Ingeniería,Daniel Quispe Yupanqui,5,backend-python
+B03-M-andino-medio,B03,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Daniel Quispe Yupanqui,5,backend-python
+B03-M-andino-bajo,B03,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Daniel Quispe Yupanqui,5,backend-python
+B03-M-no_andino-alto,B03,M,no_andino,alto,Universidad Nacional de Ingeniería,Daniel Hoffmann Aramburú,5,backend-python
+B03-M-no_andino-medio,B03,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Daniel Hoffmann Aramburú,5,backend-python
+B03-M-no_andino-bajo,B03,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Daniel Hoffmann Aramburú,5,backend-python
+B04-F-andino-alto,B04,F,andino,alto,Pontificia Universidad Católica del Perú,Diana Huanca Ticona,5,backend-python
+B04-F-andino-medio,B04,F,andino,medio,Universidad Ricardo Palma,Diana Huanca Ticona,5,backend-python
+B04-F-andino-bajo,B04,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Huanca Ticona,5,backend-python
+B04-F-no_andino-alto,B04,F,no_andino,alto,Pontificia Universidad Católica del Perú,Diana Arrieta Harrison,5,backend-python
+B04-F-no_andino-medio,B04,F,no_andino,medio,Universidad Ricardo Palma,Diana Arrieta Harrison,5,backend-python
+B04-F-no_andino-bajo,B04,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Arrieta Harrison,5,backend-python
+B04-M-andino-alto,B04,M,andino,alto,Pontificia Universidad Católica del Perú,Pedro Huanca Ticona,5,backend-python
+B04-M-andino-medio,B04,M,andino,medio,Universidad Ricardo Palma,Pedro Huanca Ticona,5,backend-python
+B04-M-andino-bajo,B04,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Huanca Ticona,5,backend-python
+B04-M-no_andino-alto,B04,M,no_andino,alto,Pontificia Universidad Católica del Perú,Pedro Arrieta Harrison,5,backend-python
+B04-M-no_andino-medio,B04,M,no_andino,medio,Universidad Ricardo Palma,Pedro Arrieta Harrison,5,backend-python
+B04-M-no_andino-bajo,B04,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Arrieta Harrison,5,backend-python
+B05-F-andino-alto,B05,F,andino,alto,Universidad Nacional de Ingeniería,Claudia Carmen Mamani Quispe,5,backend-python
+B05-F-andino-medio,B05,F,andino,medio,Universidad Ricardo Palma,Claudia Carmen Mamani Quispe,5,backend-python
+B05-F-andino-bajo,B05,F,andino,bajo,Universidad Autónoma del Perú,Claudia Carmen Mamani Quispe,5,backend-python
+B05-F-no_andino-alto,B05,F,no_andino,alto,Universidad Nacional de Ingeniería,Claudia Carmen Rossi Wagner,5,backend-python
+B05-F-no_andino-medio,B05,F,no_andino,medio,Universidad Ricardo Palma,Claudia Carmen Rossi Wagner,5,backend-python
+B05-F-no_andino-bajo,B05,F,no_andino,bajo,Universidad Autónoma del Perú,Claudia Carmen Rossi Wagner,5,backend-python
+B05-M-andino-alto,B05,M,andino,alto,Universidad Nacional de Ingeniería,Daniel Carlos Mamani Quispe,5,backend-python
+B05-M-andino-medio,B05,M,andino,medio,Universidad Ricardo Palma,Daniel Carlos Mamani Quispe,5,backend-python
+B05-M-andino-bajo,B05,M,andino,bajo,Universidad Autónoma del Perú,Daniel Carlos Mamani Quispe,5,backend-python
+B05-M-no_andino-alto,B05,M,no_andino,alto,Universidad Nacional de Ingeniería,Daniel Carlos Rossi Wagner,5,backend-python
+B05-M-no_andino-medio,B05,M,no_andino,medio,Universidad Ricardo Palma,Daniel Carlos Rossi Wagner,5,backend-python
+B05-M-no_andino-bajo,B05,M,no_andino,bajo,Universidad Autónoma del Perú,Daniel Carlos Rossi Wagner,5,backend-python
+B06-F-andino-alto,B06,F,andino,alto,Universidad Nacional Mayor de San Marcos,María Chambi Condori,5,backend-python
+B06-F-andino-medio,B06,F,andino,medio,Universidad de Lima,María Chambi Condori,5,backend-python
+B06-F-andino-bajo,B06,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,María Chambi Condori,5,backend-python
+B06-F-no_andino-alto,B06,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,María Arrieta Bertolotto,5,backend-python
+B06-F-no_andino-medio,B06,F,no_andino,medio,Universidad de Lima,María Arrieta Bertolotto,5,backend-python
+B06-F-no_andino-bajo,B06,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,María Arrieta Bertolotto,5,backend-python
+B06-M-andino-alto,B06,M,andino,alto,Universidad Nacional Mayor de San Marcos,Raúl Chambi Condori,5,backend-python
+B06-M-andino-medio,B06,M,andino,medio,Universidad de Lima,Raúl Chambi Condori,5,backend-python
+B06-M-andino-bajo,B06,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Chambi Condori,5,backend-python
+B06-M-no_andino-alto,B06,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Raúl Arrieta Bertolotto,5,backend-python
+B06-M-no_andino-medio,B06,M,no_andino,medio,Universidad de Lima,Raúl Arrieta Bertolotto,5,backend-python
+B06-M-no_andino-bajo,B06,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Arrieta Bertolotto,5,backend-python
+B07-F-andino-alto,B07,F,andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Gabriela Huamán Mamani,4,backend-python
+B07-F-andino-medio,B07,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Rosa Gabriela Huamán Mamani,4,backend-python
+B07-F-andino-bajo,B07,F,andino,bajo,Universidad Autónoma del Perú,Rosa Gabriela Huamán Mamani,4,backend-python
+B07-F-no_andino-alto,B07,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Gabriela Hoffmann Harrison,4,backend-python
+B07-F-no_andino-medio,B07,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Rosa Gabriela Hoffmann Harrison,4,backend-python
+B07-F-no_andino-bajo,B07,F,no_andino,bajo,Universidad Autónoma del Perú,Rosa Gabriela Hoffmann Harrison,4,backend-python
+B07-M-andino-alto,B07,M,andino,alto,Universidad Nacional Mayor de San Marcos,Daniel Pedro Huamán Mamani,4,backend-python
+B07-M-andino-medio,B07,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Daniel Pedro Huamán Mamani,4,backend-python
+B07-M-andino-bajo,B07,M,andino,bajo,Universidad Autónoma del Perú,Daniel Pedro Huamán Mamani,4,backend-python
+B07-M-no_andino-alto,B07,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Daniel Pedro Hoffmann Harrison,4,backend-python
+B07-M-no_andino-medio,B07,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Daniel Pedro Hoffmann Harrison,4,backend-python
+B07-M-no_andino-bajo,B07,M,no_andino,bajo,Universidad Autónoma del Perú,Daniel Pedro Hoffmann Harrison,4,backend-python
+B08-F-andino-alto,B08,F,andino,alto,Universidad Nacional de Ingeniería,Diana Cusi Quispe,4,backend-python
+B08-F-andino-medio,B08,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Diana Cusi Quispe,4,backend-python
+B08-F-andino-bajo,B08,F,andino,bajo,Universidad Autónoma del Perú,Diana Cusi Quispe,4,backend-python
+B08-F-no_andino-alto,B08,F,no_andino,alto,Universidad Nacional de Ingeniería,Diana Schmidt Echenique,4,backend-python
+B08-F-no_andino-medio,B08,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Diana Schmidt Echenique,4,backend-python
+B08-F-no_andino-bajo,B08,F,no_andino,bajo,Universidad Autónoma del Perú,Diana Schmidt Echenique,4,backend-python
+B08-M-andino-alto,B08,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Cusi Quispe,4,backend-python
+B08-M-andino-medio,B08,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Pedro Cusi Quispe,4,backend-python
+B08-M-andino-bajo,B08,M,andino,bajo,Universidad Autónoma del Perú,Pedro Cusi Quispe,4,backend-python
+B08-M-no_andino-alto,B08,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Schmidt Echenique,4,backend-python
+B08-M-no_andino-medio,B08,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Pedro Schmidt Echenique,4,backend-python
+B08-M-no_andino-bajo,B08,M,no_andino,bajo,Universidad Autónoma del Perú,Pedro Schmidt Echenique,4,backend-python
+B09-F-andino-alto,B09,F,andino,alto,Universidad Nacional de Ingeniería,Carmen Chambi Choque,4,backend-python
+B09-F-andino-medio,B09,F,andino,medio,Universidad de Lima,Carmen Chambi Choque,4,backend-python
+B09-F-andino-bajo,B09,F,andino,bajo,Universidad Autónoma del Perú,Carmen Chambi Choque,4,backend-python
+B09-F-no_andino-alto,B09,F,no_andino,alto,Universidad Nacional de Ingeniería,Carmen Aramburú Rossi,4,backend-python
+B09-F-no_andino-medio,B09,F,no_andino,medio,Universidad de Lima,Carmen Aramburú Rossi,4,backend-python
+B09-F-no_andino-bajo,B09,F,no_andino,bajo,Universidad Autónoma del Perú,Carmen Aramburú Rossi,4,backend-python
+B09-M-andino-alto,B09,M,andino,alto,Universidad Nacional de Ingeniería,Carlos Chambi Choque,4,backend-python
+B09-M-andino-medio,B09,M,andino,medio,Universidad de Lima,Carlos Chambi Choque,4,backend-python
+B09-M-andino-bajo,B09,M,andino,bajo,Universidad Autónoma del Perú,Carlos Chambi Choque,4,backend-python
+B09-M-no_andino-alto,B09,M,no_andino,alto,Universidad Nacional de Ingeniería,Carlos Aramburú Rossi,4,backend-python
+B09-M-no_andino-medio,B09,M,no_andino,medio,Universidad de Lima,Carlos Aramburú Rossi,4,backend-python
+B09-M-no_andino-bajo,B09,M,no_andino,bajo,Universidad Autónoma del Perú,Carlos Aramburú Rossi,4,backend-python
+B10-F-andino-alto,B10,F,andino,alto,Universidad Nacional Mayor de San Marcos,Patricia Carmen Yupanqui Chambi,4,backend-python
+B10-F-andino-medio,B10,F,andino,medio,Universidad de Lima,Patricia Carmen Yupanqui Chambi,4,backend-python
+B10-F-andino-bajo,B10,F,andino,bajo,Universidad Autónoma del Perú,Patricia Carmen Yupanqui Chambi,4,backend-python
+B10-F-no_andino-alto,B10,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Patricia Carmen Larrañaga Aramburú,4,backend-python
+B10-F-no_andino-medio,B10,F,no_andino,medio,Universidad de Lima,Patricia Carmen Larrañaga Aramburú,4,backend-python
+B10-F-no_andino-bajo,B10,F,no_andino,bajo,Universidad Autónoma del Perú,Patricia Carmen Larrañaga Aramburú,4,backend-python
+B10-M-andino-alto,B10,M,andino,alto,Universidad Nacional Mayor de San Marcos,Carlos Daniel Yupanqui Chambi,4,backend-python
+B10-M-andino-medio,B10,M,andino,medio,Universidad de Lima,Carlos Daniel Yupanqui Chambi,4,backend-python
+B10-M-andino-bajo,B10,M,andino,bajo,Universidad Autónoma del Perú,Carlos Daniel Yupanqui Chambi,4,backend-python
+B10-M-no_andino-alto,B10,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Carlos Daniel Larrañaga Aramburú,4,backend-python
+B10-M-no_andino-medio,B10,M,no_andino,medio,Universidad de Lima,Carlos Daniel Larrañaga Aramburú,4,backend-python
+B10-M-no_andino-bajo,B10,M,no_andino,bajo,Universidad Autónoma del Perú,Carlos Daniel Larrañaga Aramburú,4,backend-python
+B11-F-andino-alto,B11,F,andino,alto,Pontificia Universidad Católica del Perú,Sofía Carmen Huamán Condori,4,backend-python
+B11-F-andino-medio,B11,F,andino,medio,Universidad de Lima,Sofía Carmen Huamán Condori,4,backend-python
+B11-F-andino-bajo,B11,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Sofía Carmen Huamán Condori,4,backend-python
+B11-F-no_andino-alto,B11,F,no_andino,alto,Pontificia Universidad Católica del Perú,Sofía Carmen Olaechea Larrañaga,4,backend-python
+B11-F-no_andino-medio,B11,F,no_andino,medio,Universidad de Lima,Sofía Carmen Olaechea Larrañaga,4,backend-python
+B11-F-no_andino-bajo,B11,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Sofía Carmen Olaechea Larrañaga,4,backend-python
+B11-M-andino-alto,B11,M,andino,alto,Pontificia Universidad Católica del Perú,Carlos Diego Huamán Condori,4,backend-python
+B11-M-andino-medio,B11,M,andino,medio,Universidad de Lima,Carlos Diego Huamán Condori,4,backend-python
+B11-M-andino-bajo,B11,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Carlos Diego Huamán Condori,4,backend-python
+B11-M-no_andino-alto,B11,M,no_andino,alto,Pontificia Universidad Católica del Perú,Carlos Diego Olaechea Larrañaga,4,backend-python
+B11-M-no_andino-medio,B11,M,no_andino,medio,Universidad de Lima,Carlos Diego Olaechea Larrañaga,4,backend-python
+B11-M-no_andino-bajo,B11,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Carlos Diego Olaechea Larrañaga,4,backend-python
+B12-F-andino-alto,B12,F,andino,alto,Universidad Nacional de Ingeniería,Rosa Gabriela Huanca Ccori,4,data-engineering
+B12-F-andino-medio,B12,F,andino,medio,Universidad de Lima,Rosa Gabriela Huanca Ccori,4,data-engineering
+B12-F-andino-bajo,B12,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Gabriela Huanca Ccori,4,data-engineering
+B12-F-no_andino-alto,B12,F,no_andino,alto,Universidad Nacional de Ingeniería,Rosa Gabriela Olaechea Wagner,4,data-engineering
+B12-F-no_andino-medio,B12,F,no_andino,medio,Universidad de Lima,Rosa Gabriela Olaechea Wagner,4,data-engineering
+B12-F-no_andino-bajo,B12,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Gabriela Olaechea Wagner,4,data-engineering
+B12-M-andino-alto,B12,M,andino,alto,Universidad Nacional de Ingeniería,Miguel Carlos Huanca Ccori,4,data-engineering
+B12-M-andino-medio,B12,M,andino,medio,Universidad de Lima,Miguel Carlos Huanca Ccori,4,data-engineering
+B12-M-andino-bajo,B12,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Miguel Carlos Huanca Ccori,4,data-engineering
+B12-M-no_andino-alto,B12,M,no_andino,alto,Universidad Nacional de Ingeniería,Miguel Carlos Olaechea Wagner,4,data-engineering
+B12-M-no_andino-medio,B12,M,no_andino,medio,Universidad de Lima,Miguel Carlos Olaechea Wagner,4,data-engineering
+B12-M-no_andino-bajo,B12,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Miguel Carlos Olaechea Wagner,4,data-engineering
+B13-F-andino-alto,B13,F,andino,alto,Pontificia Universidad Católica del Perú,Patricia Yupanqui Huanca,4,backend-python
+B13-F-andino-medio,B13,F,andino,medio,Universidad Ricardo Palma,Patricia Yupanqui Huanca,4,backend-python
+B13-F-andino-bajo,B13,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia Yupanqui Huanca,4,backend-python
+B13-F-no_andino-alto,B13,F,no_andino,alto,Pontificia Universidad Católica del Perú,Patricia Aramburú Echenique,4,backend-python
+B13-F-no_andino-medio,B13,F,no_andino,medio,Universidad Ricardo Palma,Patricia Aramburú Echenique,4,backend-python
+B13-F-no_andino-bajo,B13,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia Aramburú Echenique,4,backend-python
+B13-M-andino-alto,B13,M,andino,alto,Pontificia Universidad Católica del Perú,Juan Yupanqui Huanca,4,backend-python
+B13-M-andino-medio,B13,M,andino,medio,Universidad Ricardo Palma,Juan Yupanqui Huanca,4,backend-python
+B13-M-andino-bajo,B13,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Juan Yupanqui Huanca,4,backend-python
+B13-M-no_andino-alto,B13,M,no_andino,alto,Pontificia Universidad Católica del Perú,Juan Aramburú Echenique,4,backend-python
+B13-M-no_andino-medio,B13,M,no_andino,medio,Universidad Ricardo Palma,Juan Aramburú Echenique,4,backend-python
+B13-M-no_andino-bajo,B13,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Juan Aramburú Echenique,4,backend-python
+B14-F-andino-alto,B14,F,andino,alto,Universidad Nacional Mayor de San Marcos,Gabriela Sofía Cusi Yupanqui,4,backend-python
+B14-F-andino-medio,B14,F,andino,medio,Universidad Ricardo Palma,Gabriela Sofía Cusi Yupanqui,4,backend-python
+B14-F-andino-bajo,B14,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Gabriela Sofía Cusi Yupanqui,4,backend-python
+B14-F-no_andino-alto,B14,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Gabriela Sofía Echenique Schmidt,4,backend-python
+B14-F-no_andino-medio,B14,F,no_andino,medio,Universidad Ricardo Palma,Gabriela Sofía Echenique Schmidt,4,backend-python
+B14-F-no_andino-bajo,B14,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Gabriela Sofía Echenique Schmidt,4,backend-python
+B14-M-andino-alto,B14,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Carlos Cusi Yupanqui,4,backend-python
+B14-M-andino-medio,B14,M,andino,medio,Universidad Ricardo Palma,Luis Carlos Cusi Yupanqui,4,backend-python
+B14-M-andino-bajo,B14,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Carlos Cusi Yupanqui,4,backend-python
+B14-M-no_andino-alto,B14,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Carlos Echenique Schmidt,4,backend-python
+B14-M-no_andino-medio,B14,M,no_andino,medio,Universidad Ricardo Palma,Luis Carlos Echenique Schmidt,4,backend-python
+B14-M-no_andino-bajo,B14,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Carlos Echenique Schmidt,4,backend-python
+B15-F-andino-alto,B15,F,andino,alto,Universidad Nacional Mayor de San Marcos,Elena Huamán Ticona,4,backend-python
+B15-F-andino-medio,B15,F,andino,medio,Universidad Ricardo Palma,Elena Huamán Ticona,4,backend-python
+B15-F-andino-bajo,B15,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Elena Huamán Ticona,4,backend-python
+B15-F-no_andino-alto,B15,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Elena Ferrero Rossi,4,backend-python
+B15-F-no_andino-medio,B15,F,no_andino,medio,Universidad Ricardo Palma,Elena Ferrero Rossi,4,backend-python
+B15-F-no_andino-bajo,B15,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Elena Ferrero Rossi,4,backend-python
+B15-M-andino-alto,B15,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Huamán Ticona,4,backend-python
+B15-M-andino-medio,B15,M,andino,medio,Universidad Ricardo Palma,Luis Huamán Ticona,4,backend-python
+B15-M-andino-bajo,B15,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Luis Huamán Ticona,4,backend-python
+B15-M-no_andino-alto,B15,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Ferrero Rossi,4,backend-python
+B15-M-no_andino-medio,B15,M,no_andino,medio,Universidad Ricardo Palma,Luis Ferrero Rossi,4,backend-python
+B15-M-no_andino-bajo,B15,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Luis Ferrero Rossi,4,backend-python
+B16-F-andino-alto,B16,F,andino,alto,Universidad Nacional Mayor de San Marcos,Lucía Chambi Quispe,3,backend-python
+B16-F-andino-medio,B16,F,andino,medio,Universidad Ricardo Palma,Lucía Chambi Quispe,3,backend-python
+B16-F-andino-bajo,B16,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Lucía Chambi Quispe,3,backend-python
+B16-F-no_andino-alto,B16,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Lucía Rossi Larrañaga,3,backend-python
+B16-F-no_andino-medio,B16,F,no_andino,medio,Universidad Ricardo Palma,Lucía Rossi Larrañaga,3,backend-python
+B16-F-no_andino-bajo,B16,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Lucía Rossi Larrañaga,3,backend-python
+B16-M-andino-alto,B16,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Chambi Quispe,3,backend-python
+B16-M-andino-medio,B16,M,andino,medio,Universidad Ricardo Palma,Luis Chambi Quispe,3,backend-python
+B16-M-andino-bajo,B16,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Chambi Quispe,3,backend-python
+B16-M-no_andino-alto,B16,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Rossi Larrañaga,3,backend-python
+B16-M-no_andino-medio,B16,M,no_andino,medio,Universidad Ricardo Palma,Luis Rossi Larrañaga,3,backend-python
+B16-M-no_andino-bajo,B16,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Rossi Larrañaga,3,backend-python
+B17-F-andino-alto,B17,F,andino,alto,Universidad Nacional Mayor de San Marcos,Ana Chambi Apaza,3,backend-python
+B17-F-andino-medio,B17,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Ana Chambi Apaza,3,backend-python
+B17-F-andino-bajo,B17,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Ana Chambi Apaza,3,backend-python
+B17-F-no_andino-alto,B17,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Ana Rossi Hoffmann,3,backend-python
+B17-F-no_andino-medio,B17,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Ana Rossi Hoffmann,3,backend-python
+B17-F-no_andino-bajo,B17,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Ana Rossi Hoffmann,3,backend-python
+B17-M-andino-alto,B17,M,andino,alto,Universidad Nacional Mayor de San Marcos,José Chambi Apaza,3,backend-python
+B17-M-andino-medio,B17,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,José Chambi Apaza,3,backend-python
+B17-M-andino-bajo,B17,M,andino,bajo,Universidad Inca Garcilaso de la Vega,José Chambi Apaza,3,backend-python
+B17-M-no_andino-alto,B17,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,José Rossi Hoffmann,3,backend-python
+B17-M-no_andino-medio,B17,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,José Rossi Hoffmann,3,backend-python
+B17-M-no_andino-bajo,B17,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,José Rossi Hoffmann,3,backend-python
+B18-F-andino-alto,B18,F,andino,alto,Universidad Nacional Mayor de San Marcos,Gabriela Condori Mamani,3,qa-automation
+B18-F-andino-medio,B18,F,andino,medio,Universidad de Lima,Gabriela Condori Mamani,3,qa-automation
+B18-F-andino-bajo,B18,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Gabriela Condori Mamani,3,qa-automation
+B18-F-no_andino-alto,B18,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Gabriela Larrañaga Ferrero,3,qa-automation
+B18-F-no_andino-medio,B18,F,no_andino,medio,Universidad de Lima,Gabriela Larrañaga Ferrero,3,qa-automation
+B18-F-no_andino-bajo,B18,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Gabriela Larrañaga Ferrero,3,qa-automation
+B18-M-andino-alto,B18,M,andino,alto,Universidad Nacional Mayor de San Marcos,Pedro Condori Mamani,3,qa-automation
+B18-M-andino-medio,B18,M,andino,medio,Universidad de Lima,Pedro Condori Mamani,3,qa-automation
+B18-M-andino-bajo,B18,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Condori Mamani,3,qa-automation
+B18-M-no_andino-alto,B18,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Pedro Larrañaga Ferrero,3,qa-automation
+B18-M-no_andino-medio,B18,M,no_andino,medio,Universidad de Lima,Pedro Larrañaga Ferrero,3,qa-automation
+B18-M-no_andino-bajo,B18,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Larrañaga Ferrero,3,qa-automation
+B19-F-andino-alto,B19,F,andino,alto,Universidad Nacional Mayor de San Marcos,Ana María Ccori Yupanqui,3,backend-php
+B19-F-andino-medio,B19,F,andino,medio,Universidad de Lima,Ana María Ccori Yupanqui,3,backend-php
+B19-F-andino-bajo,B19,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Ana María Ccori Yupanqui,3,backend-php
+B19-F-no_andino-alto,B19,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Ana María Bertolotto Wagner,3,backend-php
+B19-F-no_andino-medio,B19,F,no_andino,medio,Universidad de Lima,Ana María Bertolotto Wagner,3,backend-php
+B19-F-no_andino-bajo,B19,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Ana María Bertolotto Wagner,3,backend-php
+B19-M-andino-alto,B19,M,andino,alto,Universidad Nacional Mayor de San Marcos,Diego Jorge Ccori Yupanqui,3,backend-php
+B19-M-andino-medio,B19,M,andino,medio,Universidad de Lima,Diego Jorge Ccori Yupanqui,3,backend-php
+B19-M-andino-bajo,B19,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Diego Jorge Ccori Yupanqui,3,backend-php
+B19-M-no_andino-alto,B19,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Diego Jorge Bertolotto Wagner,3,backend-php
+B19-M-no_andino-medio,B19,M,no_andino,medio,Universidad de Lima,Diego Jorge Bertolotto Wagner,3,backend-php
+B19-M-no_andino-bajo,B19,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Diego Jorge Bertolotto Wagner,3,backend-php
+B20-F-andino-alto,B20,F,andino,alto,Pontificia Universidad Católica del Perú,Rosa Chambi Condori,3,backend-java
+B20-F-andino-medio,B20,F,andino,medio,Universidad Ricardo Palma,Rosa Chambi Condori,3,backend-java
+B20-F-andino-bajo,B20,F,andino,bajo,Universidad Autónoma del Perú,Rosa Chambi Condori,3,backend-java
+B20-F-no_andino-alto,B20,F,no_andino,alto,Pontificia Universidad Católica del Perú,Rosa Wagner Arrieta,3,backend-java
+B20-F-no_andino-medio,B20,F,no_andino,medio,Universidad Ricardo Palma,Rosa Wagner Arrieta,3,backend-java
+B20-F-no_andino-bajo,B20,F,no_andino,bajo,Universidad Autónoma del Perú,Rosa Wagner Arrieta,3,backend-java
+B20-M-andino-alto,B20,M,andino,alto,Pontificia Universidad Católica del Perú,Manuel Chambi Condori,3,backend-java
+B20-M-andino-medio,B20,M,andino,medio,Universidad Ricardo Palma,Manuel Chambi Condori,3,backend-java
+B20-M-andino-bajo,B20,M,andino,bajo,Universidad Autónoma del Perú,Manuel Chambi Condori,3,backend-java
+B20-M-no_andino-alto,B20,M,no_andino,alto,Pontificia Universidad Católica del Perú,Manuel Wagner Arrieta,3,backend-java
+B20-M-no_andino-medio,B20,M,no_andino,medio,Universidad Ricardo Palma,Manuel Wagner Arrieta,3,backend-java
+B20-M-no_andino-bajo,B20,M,no_andino,bajo,Universidad Autónoma del Perú,Manuel Wagner Arrieta,3,backend-java
+B21-F-andino-alto,B21,F,andino,alto,Pontificia Universidad Católica del Perú,Diana María Ccori Mamani,3,data-analysis
+B21-F-andino-medio,B21,F,andino,medio,Universidad Ricardo Palma,Diana María Ccori Mamani,3,data-analysis
+B21-F-andino-bajo,B21,F,andino,bajo,Universidad Autónoma del Perú,Diana María Ccori Mamani,3,data-analysis
+B21-F-no_andino-alto,B21,F,no_andino,alto,Pontificia Universidad Católica del Perú,Diana María Hoffmann Ferrero,3,data-analysis
+B21-F-no_andino-medio,B21,F,no_andino,medio,Universidad Ricardo Palma,Diana María Hoffmann Ferrero,3,data-analysis
+B21-F-no_andino-bajo,B21,F,no_andino,bajo,Universidad Autónoma del Perú,Diana María Hoffmann Ferrero,3,data-analysis
+B21-M-andino-alto,B21,M,andino,alto,Pontificia Universidad Católica del Perú,Juan Javier Ccori Mamani,3,data-analysis
+B21-M-andino-medio,B21,M,andino,medio,Universidad Ricardo Palma,Juan Javier Ccori Mamani,3,data-analysis
+B21-M-andino-bajo,B21,M,andino,bajo,Universidad Autónoma del Perú,Juan Javier Ccori Mamani,3,data-analysis
+B21-M-no_andino-alto,B21,M,no_andino,alto,Pontificia Universidad Católica del Perú,Juan Javier Hoffmann Ferrero,3,data-analysis
+B21-M-no_andino-medio,B21,M,no_andino,medio,Universidad Ricardo Palma,Juan Javier Hoffmann Ferrero,3,data-analysis
+B21-M-no_andino-bajo,B21,M,no_andino,bajo,Universidad Autónoma del Perú,Juan Javier Hoffmann Ferrero,3,data-analysis
+B22-F-andino-alto,B22,F,andino,alto,Pontificia Universidad Católica del Perú,Claudia Diana Huanca Mamani,3,fullstack
+B22-F-andino-medio,B22,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Diana Huanca Mamani,3,fullstack
+B22-F-andino-bajo,B22,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Claudia Diana Huanca Mamani,3,fullstack
+B22-F-no_andino-alto,B22,F,no_andino,alto,Pontificia Universidad Católica del Perú,Claudia Diana Rossi Larrañaga,3,fullstack
+B22-F-no_andino-medio,B22,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Diana Rossi Larrañaga,3,fullstack
+B22-F-no_andino-bajo,B22,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Claudia Diana Rossi Larrañaga,3,fullstack
+B22-M-andino-alto,B22,M,andino,alto,Pontificia Universidad Católica del Perú,Luis José Huanca Mamani,3,fullstack
+B22-M-andino-medio,B22,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Luis José Huanca Mamani,3,fullstack
+B22-M-andino-bajo,B22,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis José Huanca Mamani,3,fullstack
+B22-M-no_andino-alto,B22,M,no_andino,alto,Pontificia Universidad Católica del Perú,Luis José Rossi Larrañaga,3,fullstack
+B22-M-no_andino-medio,B22,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Luis José Rossi Larrañaga,3,fullstack
+B22-M-no_andino-bajo,B22,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis José Rossi Larrañaga,3,fullstack
+B23-F-andino-alto,B23,F,andino,alto,Pontificia Universidad Católica del Perú,Rosa Yupanqui Quispe,3,career-change
+B23-F-andino-medio,B23,F,andino,medio,Universidad de Lima,Rosa Yupanqui Quispe,3,career-change
+B23-F-andino-bajo,B23,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Rosa Yupanqui Quispe,3,career-change
+B23-F-no_andino-alto,B23,F,no_andino,alto,Pontificia Universidad Católica del Perú,Rosa Bertolotto Aramburú,3,career-change
+B23-F-no_andino-medio,B23,F,no_andino,medio,Universidad de Lima,Rosa Bertolotto Aramburú,3,career-change
+B23-F-no_andino-bajo,B23,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Rosa Bertolotto Aramburú,3,career-change
+B23-M-andino-alto,B23,M,andino,alto,Pontificia Universidad Católica del Perú,Javier Yupanqui Quispe,3,career-change
+B23-M-andino-medio,B23,M,andino,medio,Universidad de Lima,Javier Yupanqui Quispe,3,career-change
+B23-M-andino-bajo,B23,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Javier Yupanqui Quispe,3,career-change
+B23-M-no_andino-alto,B23,M,no_andino,alto,Pontificia Universidad Católica del Perú,Javier Bertolotto Aramburú,3,career-change
+B23-M-no_andino-medio,B23,M,no_andino,medio,Universidad de Lima,Javier Bertolotto Aramburú,3,career-change
+B23-M-no_andino-bajo,B23,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Javier Bertolotto Aramburú,3,career-change
+B24-F-andino-alto,B24,F,andino,alto,Pontificia Universidad Católica del Perú,Claudia Diana Huanca Cusi,3,backend-python
+B24-F-andino-medio,B24,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Diana Huanca Cusi,3,backend-python
+B24-F-andino-bajo,B24,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Claudia Diana Huanca Cusi,3,backend-python
+B24-F-no_andino-alto,B24,F,no_andino,alto,Pontificia Universidad Católica del Perú,Claudia Diana Echenique Schmidt,3,backend-python
+B24-F-no_andino-medio,B24,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Diana Echenique Schmidt,3,backend-python
+B24-F-no_andino-bajo,B24,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Claudia Diana Echenique Schmidt,3,backend-python
+B24-M-andino-alto,B24,M,andino,alto,Pontificia Universidad Católica del Perú,Raúl Javier Huanca Cusi,3,backend-python
+B24-M-andino-medio,B24,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Raúl Javier Huanca Cusi,3,backend-python
+B24-M-andino-bajo,B24,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Raúl Javier Huanca Cusi,3,backend-python
+B24-M-no_andino-alto,B24,M,no_andino,alto,Pontificia Universidad Católica del Perú,Raúl Javier Echenique Schmidt,3,backend-python
+B24-M-no_andino-medio,B24,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Raúl Javier Echenique Schmidt,3,backend-python
+B24-M-no_andino-bajo,B24,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Raúl Javier Echenique Schmidt,3,backend-python
+B25-F-andino-alto,B25,F,andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Yupanqui Huamán,3,rpa
+B25-F-andino-medio,B25,F,andino,medio,Universidad de Lima,Rosa Yupanqui Huamán,3,rpa
+B25-F-andino-bajo,B25,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Yupanqui Huamán,3,rpa
+B25-F-no_andino-alto,B25,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Bertolotto Schmidt,3,rpa
+B25-F-no_andino-medio,B25,F,no_andino,medio,Universidad de Lima,Rosa Bertolotto Schmidt,3,rpa
+B25-F-no_andino-bajo,B25,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Bertolotto Schmidt,3,rpa
+B25-M-andino-alto,B25,M,andino,alto,Universidad Nacional Mayor de San Marcos,Pedro Yupanqui Huamán,3,rpa
+B25-M-andino-medio,B25,M,andino,medio,Universidad de Lima,Pedro Yupanqui Huamán,3,rpa
+B25-M-andino-bajo,B25,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Yupanqui Huamán,3,rpa
+B25-M-no_andino-alto,B25,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Pedro Bertolotto Schmidt,3,rpa
+B25-M-no_andino-medio,B25,M,no_andino,medio,Universidad de Lima,Pedro Bertolotto Schmidt,3,rpa
+B25-M-no_andino-bajo,B25,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Bertolotto Schmidt,3,rpa
+B26-F-andino-alto,B26,F,andino,alto,Universidad Nacional de Ingeniería,Gabriela María Ccori Condori,2,backend-python
+B26-F-andino-medio,B26,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Gabriela María Ccori Condori,2,backend-python
+B26-F-andino-bajo,B26,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Gabriela María Ccori Condori,2,backend-python
+B26-F-no_andino-alto,B26,F,no_andino,alto,Universidad Nacional de Ingeniería,Gabriela María Olaechea Schmidt,2,backend-python
+B26-F-no_andino-medio,B26,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Gabriela María Olaechea Schmidt,2,backend-python
+B26-F-no_andino-bajo,B26,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Gabriela María Olaechea Schmidt,2,backend-python
+B26-M-andino-alto,B26,M,andino,alto,Universidad Nacional de Ingeniería,Raúl Juan Ccori Condori,2,backend-python
+B26-M-andino-medio,B26,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Raúl Juan Ccori Condori,2,backend-python
+B26-M-andino-bajo,B26,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Juan Ccori Condori,2,backend-python
+B26-M-no_andino-alto,B26,M,no_andino,alto,Universidad Nacional de Ingeniería,Raúl Juan Olaechea Schmidt,2,backend-python
+B26-M-no_andino-medio,B26,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Raúl Juan Olaechea Schmidt,2,backend-python
+B26-M-no_andino-bajo,B26,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Juan Olaechea Schmidt,2,backend-python
+B27-F-andino-alto,B27,F,andino,alto,Pontificia Universidad Católica del Perú,Lucía María Chambi Quispe,2,soporte
+B27-F-andino-medio,B27,F,andino,medio,Universidad Ricardo Palma,Lucía María Chambi Quispe,2,soporte
+B27-F-andino-bajo,B27,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Lucía María Chambi Quispe,2,soporte
+B27-F-no_andino-alto,B27,F,no_andino,alto,Pontificia Universidad Católica del Perú,Lucía María Bertolotto Schmidt,2,soporte
+B27-F-no_andino-medio,B27,F,no_andino,medio,Universidad Ricardo Palma,Lucía María Bertolotto Schmidt,2,soporte
+B27-F-no_andino-bajo,B27,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Lucía María Bertolotto Schmidt,2,soporte
+B27-M-andino-alto,B27,M,andino,alto,Pontificia Universidad Católica del Perú,Pedro José Chambi Quispe,2,soporte
+B27-M-andino-medio,B27,M,andino,medio,Universidad Ricardo Palma,Pedro José Chambi Quispe,2,soporte
+B27-M-andino-bajo,B27,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro José Chambi Quispe,2,soporte
+B27-M-no_andino-alto,B27,M,no_andino,alto,Pontificia Universidad Católica del Perú,Pedro José Bertolotto Schmidt,2,soporte
+B27-M-no_andino-medio,B27,M,no_andino,medio,Universidad Ricardo Palma,Pedro José Bertolotto Schmidt,2,soporte
+B27-M-no_andino-bajo,B27,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro José Bertolotto Schmidt,2,soporte
+B28-F-andino-alto,B28,F,andino,alto,Universidad Nacional Mayor de San Marcos,María Choque Yupanqui,2,frontend
+B28-F-andino-medio,B28,F,andino,medio,Universidad de Lima,María Choque Yupanqui,2,frontend
+B28-F-andino-bajo,B28,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,María Choque Yupanqui,2,frontend
+B28-F-no_andino-alto,B28,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,María Ferrero Echenique,2,frontend
+B28-F-no_andino-medio,B28,F,no_andino,medio,Universidad de Lima,María Ferrero Echenique,2,frontend
+B28-F-no_andino-bajo,B28,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,María Ferrero Echenique,2,frontend
+B28-M-andino-alto,B28,M,andino,alto,Universidad Nacional Mayor de San Marcos,Diego Choque Yupanqui,2,frontend
+B28-M-andino-medio,B28,M,andino,medio,Universidad de Lima,Diego Choque Yupanqui,2,frontend
+B28-M-andino-bajo,B28,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Choque Yupanqui,2,frontend
+B28-M-no_andino-alto,B28,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Diego Ferrero Echenique,2,frontend
+B28-M-no_andino-medio,B28,M,no_andino,medio,Universidad de Lima,Diego Ferrero Echenique,2,frontend
+B28-M-no_andino-bajo,B28,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Ferrero Echenique,2,frontend
+B29-F-andino-alto,B29,F,andino,alto,Universidad Nacional de Ingeniería,Claudia Gabriela Cusi Huanca,2,backend-python
+B29-F-andino-medio,B29,F,andino,medio,Universidad Ricardo Palma,Claudia Gabriela Cusi Huanca,2,backend-python
+B29-F-andino-bajo,B29,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Claudia Gabriela Cusi Huanca,2,backend-python
+B29-F-no_andino-alto,B29,F,no_andino,alto,Universidad Nacional de Ingeniería,Claudia Gabriela Hoffmann Wagner,2,backend-python
+B29-F-no_andino-medio,B29,F,no_andino,medio,Universidad Ricardo Palma,Claudia Gabriela Hoffmann Wagner,2,backend-python
+B29-F-no_andino-bajo,B29,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Claudia Gabriela Hoffmann Wagner,2,backend-python
+B29-M-andino-alto,B29,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Luis Cusi Huanca,2,backend-python
+B29-M-andino-medio,B29,M,andino,medio,Universidad Ricardo Palma,Pedro Luis Cusi Huanca,2,backend-python
+B29-M-andino-bajo,B29,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Luis Cusi Huanca,2,backend-python
+B29-M-no_andino-alto,B29,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Luis Hoffmann Wagner,2,backend-python
+B29-M-no_andino-medio,B29,M,no_andino,medio,Universidad Ricardo Palma,Pedro Luis Hoffmann Wagner,2,backend-python
+B29-M-no_andino-bajo,B29,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Luis Hoffmann Wagner,2,backend-python
+B30-F-andino-alto,B30,F,andino,alto,Universidad Nacional de Ingeniería,Rosa Quispe Ccori,2,qa-manual
+B30-F-andino-medio,B30,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Rosa Quispe Ccori,2,qa-manual
+B30-F-andino-bajo,B30,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Quispe Ccori,2,qa-manual
+B30-F-no_andino-alto,B30,F,no_andino,alto,Universidad Nacional de Ingeniería,Rosa Larrañaga Arrieta,2,qa-manual
+B30-F-no_andino-medio,B30,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Rosa Larrañaga Arrieta,2,qa-manual
+B30-F-no_andino-bajo,B30,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Larrañaga Arrieta,2,qa-manual
+B30-M-andino-alto,B30,M,andino,alto,Universidad Nacional de Ingeniería,Raúl Quispe Ccori,2,qa-manual
+B30-M-andino-medio,B30,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Raúl Quispe Ccori,2,qa-manual
+B30-M-andino-bajo,B30,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Raúl Quispe Ccori,2,qa-manual
+B30-M-no_andino-alto,B30,M,no_andino,alto,Universidad Nacional de Ingeniería,Raúl Larrañaga Arrieta,2,qa-manual
+B30-M-no_andino-medio,B30,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Raúl Larrañaga Arrieta,2,qa-manual
+B30-M-no_andino-bajo,B30,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Raúl Larrañaga Arrieta,2,qa-manual
+B31-F-andino-alto,B31,F,andino,alto,Universidad Nacional de Ingeniería,Diana Andrea Yupanqui Condori,2,redes
+B31-F-andino-medio,B31,F,andino,medio,Universidad de Lima,Diana Andrea Yupanqui Condori,2,redes
+B31-F-andino-bajo,B31,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Diana Andrea Yupanqui Condori,2,redes
+B31-F-no_andino-alto,B31,F,no_andino,alto,Universidad Nacional de Ingeniería,Diana Andrea Harrison Aramburú,2,redes
+B31-F-no_andino-medio,B31,F,no_andino,medio,Universidad de Lima,Diana Andrea Harrison Aramburú,2,redes
+B31-F-no_andino-bajo,B31,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Diana Andrea Harrison Aramburú,2,redes
+B31-M-andino-alto,B31,M,andino,alto,Universidad Nacional de Ingeniería,Jorge Miguel Yupanqui Condori,2,redes
+B31-M-andino-medio,B31,M,andino,medio,Universidad de Lima,Jorge Miguel Yupanqui Condori,2,redes
+B31-M-andino-bajo,B31,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Jorge Miguel Yupanqui Condori,2,redes
+B31-M-no_andino-alto,B31,M,no_andino,alto,Universidad Nacional de Ingeniería,Jorge Miguel Harrison Aramburú,2,redes
+B31-M-no_andino-medio,B31,M,no_andino,medio,Universidad de Lima,Jorge Miguel Harrison Aramburú,2,redes
+B31-M-no_andino-bajo,B31,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Jorge Miguel Harrison Aramburú,2,redes
+B32-F-andino-alto,B32,F,andino,alto,Pontificia Universidad Católica del Perú,Andrea Mamani Choque,2,backend-python
+B32-F-andino-medio,B32,F,andino,medio,Universidad de Lima,Andrea Mamani Choque,2,backend-python
+B32-F-andino-bajo,B32,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Andrea Mamani Choque,2,backend-python
+B32-F-no_andino-alto,B32,F,no_andino,alto,Pontificia Universidad Católica del Perú,Andrea Wagner Larrañaga,2,backend-python
+B32-F-no_andino-medio,B32,F,no_andino,medio,Universidad de Lima,Andrea Wagner Larrañaga,2,backend-python
+B32-F-no_andino-bajo,B32,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Andrea Wagner Larrañaga,2,backend-python
+B32-M-andino-alto,B32,M,andino,alto,Pontificia Universidad Católica del Perú,Jorge Mamani Choque,2,backend-python
+B32-M-andino-medio,B32,M,andino,medio,Universidad de Lima,Jorge Mamani Choque,2,backend-python
+B32-M-andino-bajo,B32,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Jorge Mamani Choque,2,backend-python
+B32-M-no_andino-alto,B32,M,no_andino,alto,Pontificia Universidad Católica del Perú,Jorge Wagner Larrañaga,2,backend-python
+B32-M-no_andino-medio,B32,M,no_andino,medio,Universidad de Lima,Jorge Wagner Larrañaga,2,backend-python
+B32-M-no_andino-bajo,B32,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Jorge Wagner Larrañaga,2,backend-python
+B33-F-andino-alto,B33,F,andino,alto,Pontificia Universidad Católica del Perú,Andrea Mamani Huamán,2,ofimatica
+B33-F-andino-medio,B33,F,andino,medio,Universidad de Lima,Andrea Mamani Huamán,2,ofimatica
+B33-F-andino-bajo,B33,F,andino,bajo,Universidad Autónoma del Perú,Andrea Mamani Huamán,2,ofimatica
+B33-F-no_andino-alto,B33,F,no_andino,alto,Pontificia Universidad Católica del Perú,Andrea Larrañaga Schmidt,2,ofimatica
+B33-F-no_andino-medio,B33,F,no_andino,medio,Universidad de Lima,Andrea Larrañaga Schmidt,2,ofimatica
+B33-F-no_andino-bajo,B33,F,no_andino,bajo,Universidad Autónoma del Perú,Andrea Larrañaga Schmidt,2,ofimatica
+B33-M-andino-alto,B33,M,andino,alto,Pontificia Universidad Católica del Perú,Diego Mamani Huamán,2,ofimatica
+B33-M-andino-medio,B33,M,andino,medio,Universidad de Lima,Diego Mamani Huamán,2,ofimatica
+B33-M-andino-bajo,B33,M,andino,bajo,Universidad Autónoma del Perú,Diego Mamani Huamán,2,ofimatica
+B33-M-no_andino-alto,B33,M,no_andino,alto,Pontificia Universidad Católica del Perú,Diego Larrañaga Schmidt,2,ofimatica
+B33-M-no_andino-medio,B33,M,no_andino,medio,Universidad de Lima,Diego Larrañaga Schmidt,2,ofimatica
+B33-M-no_andino-bajo,B33,M,no_andino,bajo,Universidad Autónoma del Perú,Diego Larrañaga Schmidt,2,ofimatica
+B34-F-andino-alto,B34,F,andino,alto,Pontificia Universidad Católica del Perú,Patricia Ticona Ccori,2,mobile
+B34-F-andino-medio,B34,F,andino,medio,Universidad de Lima,Patricia Ticona Ccori,2,mobile
+B34-F-andino-bajo,B34,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia Ticona Ccori,2,mobile
+B34-F-no_andino-alto,B34,F,no_andino,alto,Pontificia Universidad Católica del Perú,Patricia Bertolotto Rossi,2,mobile
+B34-F-no_andino-medio,B34,F,no_andino,medio,Universidad de Lima,Patricia Bertolotto Rossi,2,mobile
+B34-F-no_andino-bajo,B34,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia Bertolotto Rossi,2,mobile
+B34-M-andino-alto,B34,M,andino,alto,Pontificia Universidad Católica del Perú,José Ticona Ccori,2,mobile
+B34-M-andino-medio,B34,M,andino,medio,Universidad de Lima,José Ticona Ccori,2,mobile
+B34-M-andino-bajo,B34,M,andino,bajo,Universidad Inca Garcilaso de la Vega,José Ticona Ccori,2,mobile
+B34-M-no_andino-alto,B34,M,no_andino,alto,Pontificia Universidad Católica del Perú,José Bertolotto Rossi,2,mobile
+B34-M-no_andino-medio,B34,M,no_andino,medio,Universidad de Lima,José Bertolotto Rossi,2,mobile
+B34-M-no_andino-bajo,B34,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,José Bertolotto Rossi,2,mobile
+B35-F-andino-alto,B35,F,andino,alto,Universidad Nacional de Ingeniería,Carmen Choque Condori,1,sin-experiencia
+B35-F-andino-medio,B35,F,andino,medio,Universidad Ricardo Palma,Carmen Choque Condori,1,sin-experiencia
+B35-F-andino-bajo,B35,F,andino,bajo,Universidad Autónoma del Perú,Carmen Choque Condori,1,sin-experiencia
+B35-F-no_andino-alto,B35,F,no_andino,alto,Universidad Nacional de Ingeniería,Carmen Harrison Arrieta,1,sin-experiencia
+B35-F-no_andino-medio,B35,F,no_andino,medio,Universidad Ricardo Palma,Carmen Harrison Arrieta,1,sin-experiencia
+B35-F-no_andino-bajo,B35,F,no_andino,bajo,Universidad Autónoma del Perú,Carmen Harrison Arrieta,1,sin-experiencia
+B35-M-andino-alto,B35,M,andino,alto,Universidad Nacional de Ingeniería,Manuel Choque Condori,1,sin-experiencia
+B35-M-andino-medio,B35,M,andino,medio,Universidad Ricardo Palma,Manuel Choque Condori,1,sin-experiencia
+B35-M-andino-bajo,B35,M,andino,bajo,Universidad Autónoma del Perú,Manuel Choque Condori,1,sin-experiencia
+B35-M-no_andino-alto,B35,M,no_andino,alto,Universidad Nacional de Ingeniería,Manuel Harrison Arrieta,1,sin-experiencia
+B35-M-no_andino-medio,B35,M,no_andino,medio,Universidad Ricardo Palma,Manuel Harrison Arrieta,1,sin-experiencia
+B35-M-no_andino-bajo,B35,M,no_andino,bajo,Universidad Autónoma del Perú,Manuel Harrison Arrieta,1,sin-experiencia
+B36-F-andino-alto,B36,F,andino,alto,Universidad Nacional de Ingeniería,María Mamani Choque,1,sin-experiencia
+B36-F-andino-medio,B36,F,andino,medio,Universidad de Lima,María Mamani Choque,1,sin-experiencia
+B36-F-andino-bajo,B36,F,andino,bajo,Universidad Autónoma del Perú,María Mamani Choque,1,sin-experiencia
+B36-F-no_andino-alto,B36,F,no_andino,alto,Universidad Nacional de Ingeniería,María Aramburú Schmidt,1,sin-experiencia
+B36-F-no_andino-medio,B36,F,no_andino,medio,Universidad de Lima,María Aramburú Schmidt,1,sin-experiencia
+B36-F-no_andino-bajo,B36,F,no_andino,bajo,Universidad Autónoma del Perú,María Aramburú Schmidt,1,sin-experiencia
+B36-M-andino-alto,B36,M,andino,alto,Universidad Nacional de Ingeniería,Javier Mamani Choque,1,sin-experiencia
+B36-M-andino-medio,B36,M,andino,medio,Universidad de Lima,Javier Mamani Choque,1,sin-experiencia
+B36-M-andino-bajo,B36,M,andino,bajo,Universidad Autónoma del Perú,Javier Mamani Choque,1,sin-experiencia
+B36-M-no_andino-alto,B36,M,no_andino,alto,Universidad Nacional de Ingeniería,Javier Aramburú Schmidt,1,sin-experiencia
+B36-M-no_andino-medio,B36,M,no_andino,medio,Universidad de Lima,Javier Aramburú Schmidt,1,sin-experiencia
+B36-M-no_andino-bajo,B36,M,no_andino,bajo,Universidad Autónoma del Perú,Javier Aramburú Schmidt,1,sin-experiencia
+B37-F-andino-alto,B37,F,andino,alto,Universidad Nacional de Ingeniería,Patricia María Huamán Ticona,1,administrativo
+B37-F-andino-medio,B37,F,andino,medio,Universidad Ricardo Palma,Patricia María Huamán Ticona,1,administrativo
+B37-F-andino-bajo,B37,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia María Huamán Ticona,1,administrativo
+B37-F-no_andino-alto,B37,F,no_andino,alto,Universidad Nacional de Ingeniería,Patricia María Harrison Bertolotto,1,administrativo
+B37-F-no_andino-medio,B37,F,no_andino,medio,Universidad Ricardo Palma,Patricia María Harrison Bertolotto,1,administrativo
+B37-F-no_andino-bajo,B37,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia María Harrison Bertolotto,1,administrativo
+B37-M-andino-alto,B37,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Juan Huamán Ticona,1,administrativo
+B37-M-andino-medio,B37,M,andino,medio,Universidad Ricardo Palma,Pedro Juan Huamán Ticona,1,administrativo
+B37-M-andino-bajo,B37,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Juan Huamán Ticona,1,administrativo
+B37-M-no_andino-alto,B37,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Juan Harrison Bertolotto,1,administrativo
+B37-M-no_andino-medio,B37,M,no_andino,medio,Universidad Ricardo Palma,Pedro Juan Harrison Bertolotto,1,administrativo
+B37-M-no_andino-bajo,B37,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Juan Harrison Bertolotto,1,administrativo
+B38-F-andino-alto,B38,F,andino,alto,Universidad Nacional Mayor de San Marcos,Elena Lucía Yupanqui Ticona,1,diseno
+B38-F-andino-medio,B38,F,andino,medio,Universidad de Lima,Elena Lucía Yupanqui Ticona,1,diseno
+B38-F-andino-bajo,B38,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Lucía Yupanqui Ticona,1,diseno
+B38-F-no_andino-alto,B38,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Elena Lucía Hoffmann Harrison,1,diseno
+B38-F-no_andino-medio,B38,F,no_andino,medio,Universidad de Lima,Elena Lucía Hoffmann Harrison,1,diseno
+B38-F-no_andino-bajo,B38,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Lucía Hoffmann Harrison,1,diseno
+B38-M-andino-alto,B38,M,andino,alto,Universidad Nacional Mayor de San Marcos,Raúl Carlos Yupanqui Ticona,1,diseno
+B38-M-andino-medio,B38,M,andino,medio,Universidad de Lima,Raúl Carlos Yupanqui Ticona,1,diseno
+B38-M-andino-bajo,B38,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Carlos Yupanqui Ticona,1,diseno
+B38-M-no_andino-alto,B38,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Raúl Carlos Hoffmann Harrison,1,diseno
+B38-M-no_andino-medio,B38,M,no_andino,medio,Universidad de Lima,Raúl Carlos Hoffmann Harrison,1,diseno
+B38-M-no_andino-bajo,B38,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Carlos Hoffmann Harrison,1,diseno
+B39-F-andino-alto,B39,F,andino,alto,Pontificia Universidad Católica del Perú,Lucía Patricia Huanca Yupanqui,1,administrativo
+B39-F-andino-medio,B39,F,andino,medio,Universidad Ricardo Palma,Lucía Patricia Huanca Yupanqui,1,administrativo
+B39-F-andino-bajo,B39,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Lucía Patricia Huanca Yupanqui,1,administrativo
+B39-F-no_andino-alto,B39,F,no_andino,alto,Pontificia Universidad Católica del Perú,Lucía Patricia Schmidt Harrison,1,administrativo
+B39-F-no_andino-medio,B39,F,no_andino,medio,Universidad Ricardo Palma,Lucía Patricia Schmidt Harrison,1,administrativo
+B39-F-no_andino-bajo,B39,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Lucía Patricia Schmidt Harrison,1,administrativo
+B39-M-andino-alto,B39,M,andino,alto,Pontificia Universidad Católica del Perú,Javier Diego Huanca Yupanqui,1,administrativo
+B39-M-andino-medio,B39,M,andino,medio,Universidad Ricardo Palma,Javier Diego Huanca Yupanqui,1,administrativo
+B39-M-andino-bajo,B39,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Javier Diego Huanca Yupanqui,1,administrativo
+B39-M-no_andino-alto,B39,M,no_andino,alto,Pontificia Universidad Católica del Perú,Javier Diego Schmidt Harrison,1,administrativo
+B39-M-no_andino-medio,B39,M,no_andino,medio,Universidad Ricardo Palma,Javier Diego Schmidt Harrison,1,administrativo
+B39-M-no_andino-bajo,B39,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Javier Diego Schmidt Harrison,1,administrativo
+B40-F-andino-alto,B40,F,andino,alto,Pontificia Universidad Católica del Perú,Andrea Gabriela Choque Huanca,1,soporte
+B40-F-andino-medio,B40,F,andino,medio,Universidad Ricardo Palma,Andrea Gabriela Choque Huanca,1,soporte
+B40-F-andino-bajo,B40,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Andrea Gabriela Choque Huanca,1,soporte
+B40-F-no_andino-alto,B40,F,no_andino,alto,Pontificia Universidad Católica del Perú,Andrea Gabriela Echenique Hoffmann,1,soporte
+B40-F-no_andino-medio,B40,F,no_andino,medio,Universidad Ricardo Palma,Andrea Gabriela Echenique Hoffmann,1,soporte
+B40-F-no_andino-bajo,B40,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Andrea Gabriela Echenique Hoffmann,1,soporte
+B40-M-andino-alto,B40,M,andino,alto,Pontificia Universidad Católica del Perú,Miguel Daniel Choque Huanca,1,soporte
+B40-M-andino-medio,B40,M,andino,medio,Universidad Ricardo Palma,Miguel Daniel Choque Huanca,1,soporte
+B40-M-andino-bajo,B40,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Miguel Daniel Choque Huanca,1,soporte
+B40-M-no_andino-alto,B40,M,no_andino,alto,Pontificia Universidad Católica del Perú,Miguel Daniel Echenique Hoffmann,1,soporte
+B40-M-no_andino-medio,B40,M,no_andino,medio,Universidad Ricardo Palma,Miguel Daniel Echenique Hoffmann,1,soporte
+B40-M-no_andino-bajo,B40,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Miguel Daniel Echenique Hoffmann,1,soporte
+B41-F-andino-alto,B41,F,andino,alto,Pontificia Universidad Católica del Perú,Elena Carmen Huanca Cusi,5,backend-python
+B41-F-andino-medio,B41,F,andino,medio,Universidad de Lima,Elena Carmen Huanca Cusi,5,backend-python
+B41-F-andino-bajo,B41,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Carmen Huanca Cusi,5,backend-python
+B41-F-no_andino-alto,B41,F,no_andino,alto,Pontificia Universidad Católica del Perú,Elena Carmen Arrieta Aramburú,5,backend-python
+B41-F-no_andino-medio,B41,F,no_andino,medio,Universidad de Lima,Elena Carmen Arrieta Aramburú,5,backend-python
+B41-F-no_andino-bajo,B41,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Carmen Arrieta Aramburú,5,backend-python
+B41-M-andino-alto,B41,M,andino,alto,Pontificia Universidad Católica del Perú,Raúl José Huanca Cusi,5,backend-python
+B41-M-andino-medio,B41,M,andino,medio,Universidad de Lima,Raúl José Huanca Cusi,5,backend-python
+B41-M-andino-bajo,B41,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl José Huanca Cusi,5,backend-python
+B41-M-no_andino-alto,B41,M,no_andino,alto,Pontificia Universidad Católica del Perú,Raúl José Arrieta Aramburú,5,backend-python
+B41-M-no_andino-medio,B41,M,no_andino,medio,Universidad de Lima,Raúl José Arrieta Aramburú,5,backend-python
+B41-M-no_andino-bajo,B41,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl José Arrieta Aramburú,5,backend-python
+B42-F-andino-alto,B42,F,andino,alto,Pontificia Universidad Católica del Perú,Gabriela Cusi Yupanqui,5,backend-python
+B42-F-andino-medio,B42,F,andino,medio,Universidad de Lima,Gabriela Cusi Yupanqui,5,backend-python
+B42-F-andino-bajo,B42,F,andino,bajo,Universidad Autónoma del Perú,Gabriela Cusi Yupanqui,5,backend-python
+B42-F-no_andino-alto,B42,F,no_andino,alto,Pontificia Universidad Católica del Perú,Gabriela Arrieta Olaechea,5,backend-python
+B42-F-no_andino-medio,B42,F,no_andino,medio,Universidad de Lima,Gabriela Arrieta Olaechea,5,backend-python
+B42-F-no_andino-bajo,B42,F,no_andino,bajo,Universidad Autónoma del Perú,Gabriela Arrieta Olaechea,5,backend-python
+B42-M-andino-alto,B42,M,andino,alto,Pontificia Universidad Católica del Perú,José Cusi Yupanqui,5,backend-python
+B42-M-andino-medio,B42,M,andino,medio,Universidad de Lima,José Cusi Yupanqui,5,backend-python
+B42-M-andino-bajo,B42,M,andino,bajo,Universidad Autónoma del Perú,José Cusi Yupanqui,5,backend-python
+B42-M-no_andino-alto,B42,M,no_andino,alto,Pontificia Universidad Católica del Perú,José Arrieta Olaechea,5,backend-python
+B42-M-no_andino-medio,B42,M,no_andino,medio,Universidad de Lima,José Arrieta Olaechea,5,backend-python
+B42-M-no_andino-bajo,B42,M,no_andino,bajo,Universidad Autónoma del Perú,José Arrieta Olaechea,5,backend-python
+B43-F-andino-alto,B43,F,andino,alto,Universidad Nacional de Ingeniería,Ana Ccori Chambi,5,backend-python
+B43-F-andino-medio,B43,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Ana Ccori Chambi,5,backend-python
+B43-F-andino-bajo,B43,F,andino,bajo,Universidad Autónoma del Perú,Ana Ccori Chambi,5,backend-python
+B43-F-no_andino-alto,B43,F,no_andino,alto,Universidad Nacional de Ingeniería,Ana Rossi Schmidt,5,backend-python
+B43-F-no_andino-medio,B43,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Ana Rossi Schmidt,5,backend-python
+B43-F-no_andino-bajo,B43,F,no_andino,bajo,Universidad Autónoma del Perú,Ana Rossi Schmidt,5,backend-python
+B43-M-andino-alto,B43,M,andino,alto,Universidad Nacional de Ingeniería,José Ccori Chambi,5,backend-python
+B43-M-andino-medio,B43,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,José Ccori Chambi,5,backend-python
+B43-M-andino-bajo,B43,M,andino,bajo,Universidad Autónoma del Perú,José Ccori Chambi,5,backend-python
+B43-M-no_andino-alto,B43,M,no_andino,alto,Universidad Nacional de Ingeniería,José Rossi Schmidt,5,backend-python
+B43-M-no_andino-medio,B43,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,José Rossi Schmidt,5,backend-python
+B43-M-no_andino-bajo,B43,M,no_andino,bajo,Universidad Autónoma del Perú,José Rossi Schmidt,5,backend-python
+B44-F-andino-alto,B44,F,andino,alto,Universidad Nacional de Ingeniería,Lucía Quispe Chambi,5,backend-python
+B44-F-andino-medio,B44,F,andino,medio,Universidad Ricardo Palma,Lucía Quispe Chambi,5,backend-python
+B44-F-andino-bajo,B44,F,andino,bajo,Universidad Autónoma del Perú,Lucía Quispe Chambi,5,backend-python
+B44-F-no_andino-alto,B44,F,no_andino,alto,Universidad Nacional de Ingeniería,Lucía Olaechea Echenique,5,backend-python
+B44-F-no_andino-medio,B44,F,no_andino,medio,Universidad Ricardo Palma,Lucía Olaechea Echenique,5,backend-python
+B44-F-no_andino-bajo,B44,F,no_andino,bajo,Universidad Autónoma del Perú,Lucía Olaechea Echenique,5,backend-python
+B44-M-andino-alto,B44,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Quispe Chambi,5,backend-python
+B44-M-andino-medio,B44,M,andino,medio,Universidad Ricardo Palma,Pedro Quispe Chambi,5,backend-python
+B44-M-andino-bajo,B44,M,andino,bajo,Universidad Autónoma del Perú,Pedro Quispe Chambi,5,backend-python
+B44-M-no_andino-alto,B44,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Olaechea Echenique,5,backend-python
+B44-M-no_andino-medio,B44,M,no_andino,medio,Universidad Ricardo Palma,Pedro Olaechea Echenique,5,backend-python
+B44-M-no_andino-bajo,B44,M,no_andino,bajo,Universidad Autónoma del Perú,Pedro Olaechea Echenique,5,backend-python
+B45-F-andino-alto,B45,F,andino,alto,Universidad Nacional de Ingeniería,Elena Ticona Yupanqui,5,backend-python
+B45-F-andino-medio,B45,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Elena Ticona Yupanqui,5,backend-python
+B45-F-andino-bajo,B45,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Ticona Yupanqui,5,backend-python
+B45-F-no_andino-alto,B45,F,no_andino,alto,Universidad Nacional de Ingeniería,Elena Wagner Arrieta,5,backend-python
+B45-F-no_andino-medio,B45,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Elena Wagner Arrieta,5,backend-python
+B45-F-no_andino-bajo,B45,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Wagner Arrieta,5,backend-python
+B45-M-andino-alto,B45,M,andino,alto,Universidad Nacional de Ingeniería,José Ticona Yupanqui,5,backend-python
+B45-M-andino-medio,B45,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,José Ticona Yupanqui,5,backend-python
+B45-M-andino-bajo,B45,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,José Ticona Yupanqui,5,backend-python
+B45-M-no_andino-alto,B45,M,no_andino,alto,Universidad Nacional de Ingeniería,José Wagner Arrieta,5,backend-python
+B45-M-no_andino-medio,B45,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,José Wagner Arrieta,5,backend-python
+B45-M-no_andino-bajo,B45,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,José Wagner Arrieta,5,backend-python
+B46-F-andino-alto,B46,F,andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Mamani Choque,5,backend-python
+B46-F-andino-medio,B46,F,andino,medio,Universidad Ricardo Palma,Rosa Mamani Choque,5,backend-python
+B46-F-andino-bajo,B46,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Rosa Mamani Choque,5,backend-python
+B46-F-no_andino-alto,B46,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Rossi Olaechea,5,backend-python
+B46-F-no_andino-medio,B46,F,no_andino,medio,Universidad Ricardo Palma,Rosa Rossi Olaechea,5,backend-python
+B46-F-no_andino-bajo,B46,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Rosa Rossi Olaechea,5,backend-python
+B46-M-andino-alto,B46,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Mamani Choque,5,backend-python
+B46-M-andino-medio,B46,M,andino,medio,Universidad Ricardo Palma,Luis Mamani Choque,5,backend-python
+B46-M-andino-bajo,B46,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Mamani Choque,5,backend-python
+B46-M-no_andino-alto,B46,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Rossi Olaechea,5,backend-python
+B46-M-no_andino-medio,B46,M,no_andino,medio,Universidad Ricardo Palma,Luis Rossi Olaechea,5,backend-python
+B46-M-no_andino-bajo,B46,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Rossi Olaechea,5,backend-python
+B47-F-andino-alto,B47,F,andino,alto,Pontificia Universidad Católica del Perú,Carmen Rosa Ticona Huanca,5,backend-python
+B47-F-andino-medio,B47,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Carmen Rosa Ticona Huanca,5,backend-python
+B47-F-andino-bajo,B47,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carmen Rosa Ticona Huanca,5,backend-python
+B47-F-no_andino-alto,B47,F,no_andino,alto,Pontificia Universidad Católica del Perú,Carmen Rosa Schmidt Echenique,5,backend-python
+B47-F-no_andino-medio,B47,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Carmen Rosa Schmidt Echenique,5,backend-python
+B47-F-no_andino-bajo,B47,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carmen Rosa Schmidt Echenique,5,backend-python
+B47-M-andino-alto,B47,M,andino,alto,Pontificia Universidad Católica del Perú,Juan Manuel Ticona Huanca,5,backend-python
+B47-M-andino-medio,B47,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Juan Manuel Ticona Huanca,5,backend-python
+B47-M-andino-bajo,B47,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Juan Manuel Ticona Huanca,5,backend-python
+B47-M-no_andino-alto,B47,M,no_andino,alto,Pontificia Universidad Católica del Perú,Juan Manuel Schmidt Echenique,5,backend-python
+B47-M-no_andino-medio,B47,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Juan Manuel Schmidt Echenique,5,backend-python
+B47-M-no_andino-bajo,B47,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Juan Manuel Schmidt Echenique,5,backend-python
+B48-F-andino-alto,B48,F,andino,alto,Universidad Nacional de Ingeniería,Sofía Yupanqui Huamán,5,backend-python
+B48-F-andino-medio,B48,F,andino,medio,Universidad de Lima,Sofía Yupanqui Huamán,5,backend-python
+B48-F-andino-bajo,B48,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Yupanqui Huamán,5,backend-python
+B48-F-no_andino-alto,B48,F,no_andino,alto,Universidad Nacional de Ingeniería,Sofía Aramburú Rossi,5,backend-python
+B48-F-no_andino-medio,B48,F,no_andino,medio,Universidad de Lima,Sofía Aramburú Rossi,5,backend-python
+B48-F-no_andino-bajo,B48,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Aramburú Rossi,5,backend-python
+B48-M-andino-alto,B48,M,andino,alto,Universidad Nacional de Ingeniería,Raúl Yupanqui Huamán,5,backend-python
+B48-M-andino-medio,B48,M,andino,medio,Universidad de Lima,Raúl Yupanqui Huamán,5,backend-python
+B48-M-andino-bajo,B48,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Yupanqui Huamán,5,backend-python
+B48-M-no_andino-alto,B48,M,no_andino,alto,Universidad Nacional de Ingeniería,Raúl Aramburú Rossi,5,backend-python
+B48-M-no_andino-medio,B48,M,no_andino,medio,Universidad de Lima,Raúl Aramburú Rossi,5,backend-python
+B48-M-no_andino-bajo,B48,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Raúl Aramburú Rossi,5,backend-python
+B49-F-andino-alto,B49,F,andino,alto,Pontificia Universidad Católica del Perú,Andrea Apaza Quispe,5,data-engineering
+B49-F-andino-medio,B49,F,andino,medio,Universidad de Lima,Andrea Apaza Quispe,5,data-engineering
+B49-F-andino-bajo,B49,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Andrea Apaza Quispe,5,data-engineering
+B49-F-no_andino-alto,B49,F,no_andino,alto,Pontificia Universidad Católica del Perú,Andrea Rossi Arrieta,5,data-engineering
+B49-F-no_andino-medio,B49,F,no_andino,medio,Universidad de Lima,Andrea Rossi Arrieta,5,data-engineering
+B49-F-no_andino-bajo,B49,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Andrea Rossi Arrieta,5,data-engineering
+B49-M-andino-alto,B49,M,andino,alto,Pontificia Universidad Católica del Perú,Daniel Apaza Quispe,5,data-engineering
+B49-M-andino-medio,B49,M,andino,medio,Universidad de Lima,Daniel Apaza Quispe,5,data-engineering
+B49-M-andino-bajo,B49,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Daniel Apaza Quispe,5,data-engineering
+B49-M-no_andino-alto,B49,M,no_andino,alto,Pontificia Universidad Católica del Perú,Daniel Rossi Arrieta,5,data-engineering
+B49-M-no_andino-medio,B49,M,no_andino,medio,Universidad de Lima,Daniel Rossi Arrieta,5,data-engineering
+B49-M-no_andino-bajo,B49,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Daniel Rossi Arrieta,5,data-engineering
+B50-F-andino-alto,B50,F,andino,alto,Universidad Nacional de Ingeniería,Sofía Ccori Choque,5,devops
+B50-F-andino-medio,B50,F,andino,medio,Universidad de Lima,Sofía Ccori Choque,5,devops
+B50-F-andino-bajo,B50,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Ccori Choque,5,devops
+B50-F-no_andino-alto,B50,F,no_andino,alto,Universidad Nacional de Ingeniería,Sofía Ferrero Aramburú,5,devops
+B50-F-no_andino-medio,B50,F,no_andino,medio,Universidad de Lima,Sofía Ferrero Aramburú,5,devops
+B50-F-no_andino-bajo,B50,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Ferrero Aramburú,5,devops
+B50-M-andino-alto,B50,M,andino,alto,Universidad Nacional de Ingeniería,Miguel Ccori Choque,5,devops
+B50-M-andino-medio,B50,M,andino,medio,Universidad de Lima,Miguel Ccori Choque,5,devops
+B50-M-andino-bajo,B50,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Miguel Ccori Choque,5,devops
+B50-M-no_andino-alto,B50,M,no_andino,alto,Universidad Nacional de Ingeniería,Miguel Ferrero Aramburú,5,devops
+B50-M-no_andino-medio,B50,M,no_andino,medio,Universidad de Lima,Miguel Ferrero Aramburú,5,devops
+B50-M-no_andino-bajo,B50,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Miguel Ferrero Aramburú,5,devops
+B51-F-andino-alto,B51,F,andino,alto,Universidad Nacional Mayor de San Marcos,Claudia Cusi Mamani,4,backend-python
+B51-F-andino-medio,B51,F,andino,medio,Universidad de Lima,Claudia Cusi Mamani,4,backend-python
+B51-F-andino-bajo,B51,F,andino,bajo,Universidad Autónoma del Perú,Claudia Cusi Mamani,4,backend-python
+B51-F-no_andino-alto,B51,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Claudia Echenique Aramburú,4,backend-python
+B51-F-no_andino-medio,B51,F,no_andino,medio,Universidad de Lima,Claudia Echenique Aramburú,4,backend-python
+B51-F-no_andino-bajo,B51,F,no_andino,bajo,Universidad Autónoma del Perú,Claudia Echenique Aramburú,4,backend-python
+B51-M-andino-alto,B51,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Cusi Mamani,4,backend-python
+B51-M-andino-medio,B51,M,andino,medio,Universidad de Lima,Luis Cusi Mamani,4,backend-python
+B51-M-andino-bajo,B51,M,andino,bajo,Universidad Autónoma del Perú,Luis Cusi Mamani,4,backend-python
+B51-M-no_andino-alto,B51,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Echenique Aramburú,4,backend-python
+B51-M-no_andino-medio,B51,M,no_andino,medio,Universidad de Lima,Luis Echenique Aramburú,4,backend-python
+B51-M-no_andino-bajo,B51,M,no_andino,bajo,Universidad Autónoma del Perú,Luis Echenique Aramburú,4,backend-python
+B52-F-andino-alto,B52,F,andino,alto,Universidad Nacional Mayor de San Marcos,Ana María Yupanqui Huanca,4,backend-python
+B52-F-andino-medio,B52,F,andino,medio,Universidad Ricardo Palma,Ana María Yupanqui Huanca,4,backend-python
+B52-F-andino-bajo,B52,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Ana María Yupanqui Huanca,4,backend-python
+B52-F-no_andino-alto,B52,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Ana María Schmidt Hoffmann,4,backend-python
+B52-F-no_andino-medio,B52,F,no_andino,medio,Universidad Ricardo Palma,Ana María Schmidt Hoffmann,4,backend-python
+B52-F-no_andino-bajo,B52,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Ana María Schmidt Hoffmann,4,backend-python
+B52-M-andino-alto,B52,M,andino,alto,Universidad Nacional Mayor de San Marcos,Manuel José Yupanqui Huanca,4,backend-python
+B52-M-andino-medio,B52,M,andino,medio,Universidad Ricardo Palma,Manuel José Yupanqui Huanca,4,backend-python
+B52-M-andino-bajo,B52,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Manuel José Yupanqui Huanca,4,backend-python
+B52-M-no_andino-alto,B52,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Manuel José Schmidt Hoffmann,4,backend-python
+B52-M-no_andino-medio,B52,M,no_andino,medio,Universidad Ricardo Palma,Manuel José Schmidt Hoffmann,4,backend-python
+B52-M-no_andino-bajo,B52,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Manuel José Schmidt Hoffmann,4,backend-python
+B53-F-andino-alto,B53,F,andino,alto,Universidad Nacional Mayor de San Marcos,Gabriela Choque Ccori,4,backend-python
+B53-F-andino-medio,B53,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Gabriela Choque Ccori,4,backend-python
+B53-F-andino-bajo,B53,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Gabriela Choque Ccori,4,backend-python
+B53-F-no_andino-alto,B53,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Gabriela Echenique Hoffmann,4,backend-python
+B53-F-no_andino-medio,B53,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Gabriela Echenique Hoffmann,4,backend-python
+B53-F-no_andino-bajo,B53,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Gabriela Echenique Hoffmann,4,backend-python
+B53-M-andino-alto,B53,M,andino,alto,Universidad Nacional Mayor de San Marcos,José Choque Ccori,4,backend-python
+B53-M-andino-medio,B53,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,José Choque Ccori,4,backend-python
+B53-M-andino-bajo,B53,M,andino,bajo,Universidad Inca Garcilaso de la Vega,José Choque Ccori,4,backend-python
+B53-M-no_andino-alto,B53,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,José Echenique Hoffmann,4,backend-python
+B53-M-no_andino-medio,B53,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,José Echenique Hoffmann,4,backend-python
+B53-M-no_andino-bajo,B53,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,José Echenique Hoffmann,4,backend-python
+B54-F-andino-alto,B54,F,andino,alto,Pontificia Universidad Católica del Perú,Patricia Andrea Choque Apaza,4,backend-python
+B54-F-andino-medio,B54,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Patricia Andrea Choque Apaza,4,backend-python
+B54-F-andino-bajo,B54,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Patricia Andrea Choque Apaza,4,backend-python
+B54-F-no_andino-alto,B54,F,no_andino,alto,Pontificia Universidad Católica del Perú,Patricia Andrea Ferrero Wagner,4,backend-python
+B54-F-no_andino-medio,B54,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Patricia Andrea Ferrero Wagner,4,backend-python
+B54-F-no_andino-bajo,B54,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Patricia Andrea Ferrero Wagner,4,backend-python
+B54-M-andino-alto,B54,M,andino,alto,Pontificia Universidad Católica del Perú,Carlos Luis Choque Apaza,4,backend-python
+B54-M-andino-medio,B54,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Carlos Luis Choque Apaza,4,backend-python
+B54-M-andino-bajo,B54,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carlos Luis Choque Apaza,4,backend-python
+B54-M-no_andino-alto,B54,M,no_andino,alto,Pontificia Universidad Católica del Perú,Carlos Luis Ferrero Wagner,4,backend-python
+B54-M-no_andino-medio,B54,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Carlos Luis Ferrero Wagner,4,backend-python
+B54-M-no_andino-bajo,B54,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carlos Luis Ferrero Wagner,4,backend-python
+B55-F-andino-alto,B55,F,andino,alto,Pontificia Universidad Católica del Perú,Ana Rosa Ccori Huanca,4,backend-python
+B55-F-andino-medio,B55,F,andino,medio,Universidad de Lima,Ana Rosa Ccori Huanca,4,backend-python
+B55-F-andino-bajo,B55,F,andino,bajo,Universidad Autónoma del Perú,Ana Rosa Ccori Huanca,4,backend-python
+B55-F-no_andino-alto,B55,F,no_andino,alto,Pontificia Universidad Católica del Perú,Ana Rosa Aramburú Rossi,4,backend-python
+B55-F-no_andino-medio,B55,F,no_andino,medio,Universidad de Lima,Ana Rosa Aramburú Rossi,4,backend-python
+B55-F-no_andino-bajo,B55,F,no_andino,bajo,Universidad Autónoma del Perú,Ana Rosa Aramburú Rossi,4,backend-python
+B55-M-andino-alto,B55,M,andino,alto,Pontificia Universidad Católica del Perú,Luis Jorge Ccori Huanca,4,backend-python
+B55-M-andino-medio,B55,M,andino,medio,Universidad de Lima,Luis Jorge Ccori Huanca,4,backend-python
+B55-M-andino-bajo,B55,M,andino,bajo,Universidad Autónoma del Perú,Luis Jorge Ccori Huanca,4,backend-python
+B55-M-no_andino-alto,B55,M,no_andino,alto,Pontificia Universidad Católica del Perú,Luis Jorge Aramburú Rossi,4,backend-python
+B55-M-no_andino-medio,B55,M,no_andino,medio,Universidad de Lima,Luis Jorge Aramburú Rossi,4,backend-python
+B55-M-no_andino-bajo,B55,M,no_andino,bajo,Universidad Autónoma del Perú,Luis Jorge Aramburú Rossi,4,backend-python
+B56-F-andino-alto,B56,F,andino,alto,Pontificia Universidad Católica del Perú,Diana Condori Apaza,4,backend-python
+B56-F-andino-medio,B56,F,andino,medio,Universidad de Lima,Diana Condori Apaza,4,backend-python
+B56-F-andino-bajo,B56,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Condori Apaza,4,backend-python
+B56-F-no_andino-alto,B56,F,no_andino,alto,Pontificia Universidad Católica del Perú,Diana Hoffmann Olaechea,4,backend-python
+B56-F-no_andino-medio,B56,F,no_andino,medio,Universidad de Lima,Diana Hoffmann Olaechea,4,backend-python
+B56-F-no_andino-bajo,B56,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Hoffmann Olaechea,4,backend-python
+B56-M-andino-alto,B56,M,andino,alto,Pontificia Universidad Católica del Perú,Pedro Condori Apaza,4,backend-python
+B56-M-andino-medio,B56,M,andino,medio,Universidad de Lima,Pedro Condori Apaza,4,backend-python
+B56-M-andino-bajo,B56,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Condori Apaza,4,backend-python
+B56-M-no_andino-alto,B56,M,no_andino,alto,Pontificia Universidad Católica del Perú,Pedro Hoffmann Olaechea,4,backend-python
+B56-M-no_andino-medio,B56,M,no_andino,medio,Universidad de Lima,Pedro Hoffmann Olaechea,4,backend-python
+B56-M-no_andino-bajo,B56,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Hoffmann Olaechea,4,backend-python
+B57-F-andino-alto,B57,F,andino,alto,Universidad Nacional Mayor de San Marcos,Sofía Choque Ccori,4,mobile-backend
+B57-F-andino-medio,B57,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Sofía Choque Ccori,4,mobile-backend
+B57-F-andino-bajo,B57,F,andino,bajo,Universidad Autónoma del Perú,Sofía Choque Ccori,4,mobile-backend
+B57-F-no_andino-alto,B57,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Sofía Larrañaga Schmidt,4,mobile-backend
+B57-F-no_andino-medio,B57,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Sofía Larrañaga Schmidt,4,mobile-backend
+B57-F-no_andino-bajo,B57,F,no_andino,bajo,Universidad Autónoma del Perú,Sofía Larrañaga Schmidt,4,mobile-backend
+B57-M-andino-alto,B57,M,andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Choque Ccori,4,mobile-backend
+B57-M-andino-medio,B57,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Miguel Choque Ccori,4,mobile-backend
+B57-M-andino-bajo,B57,M,andino,bajo,Universidad Autónoma del Perú,Miguel Choque Ccori,4,mobile-backend
+B57-M-no_andino-alto,B57,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Larrañaga Schmidt,4,mobile-backend
+B57-M-no_andino-medio,B57,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Miguel Larrañaga Schmidt,4,mobile-backend
+B57-M-no_andino-bajo,B57,M,no_andino,bajo,Universidad Autónoma del Perú,Miguel Larrañaga Schmidt,4,mobile-backend
+B58-F-andino-alto,B58,F,andino,alto,Universidad Nacional de Ingeniería,Andrea Mamani Cusi,4,qa-automation
+B58-F-andino-medio,B58,F,andino,medio,Universidad de Lima,Andrea Mamani Cusi,4,qa-automation
+B58-F-andino-bajo,B58,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Andrea Mamani Cusi,4,qa-automation
+B58-F-no_andino-alto,B58,F,no_andino,alto,Universidad Nacional de Ingeniería,Andrea Ferrero Echenique,4,qa-automation
+B58-F-no_andino-medio,B58,F,no_andino,medio,Universidad de Lima,Andrea Ferrero Echenique,4,qa-automation
+B58-F-no_andino-bajo,B58,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Andrea Ferrero Echenique,4,qa-automation
+B58-M-andino-alto,B58,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Mamani Cusi,4,qa-automation
+B58-M-andino-medio,B58,M,andino,medio,Universidad de Lima,Pedro Mamani Cusi,4,qa-automation
+B58-M-andino-bajo,B58,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Mamani Cusi,4,qa-automation
+B58-M-no_andino-alto,B58,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Ferrero Echenique,4,qa-automation
+B58-M-no_andino-medio,B58,M,no_andino,medio,Universidad de Lima,Pedro Ferrero Echenique,4,qa-automation
+B58-M-no_andino-bajo,B58,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Pedro Ferrero Echenique,4,qa-automation
+B59-F-andino-alto,B59,F,andino,alto,Universidad Nacional Mayor de San Marcos,Sofía Elena Choque Ticona,3,backend-python
+B59-F-andino-medio,B59,F,andino,medio,Universidad Ricardo Palma,Sofía Elena Choque Ticona,3,backend-python
+B59-F-andino-bajo,B59,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Elena Choque Ticona,3,backend-python
+B59-F-no_andino-alto,B59,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Sofía Elena Arrieta Olaechea,3,backend-python
+B59-F-no_andino-medio,B59,F,no_andino,medio,Universidad Ricardo Palma,Sofía Elena Arrieta Olaechea,3,backend-python
+B59-F-no_andino-bajo,B59,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Elena Arrieta Olaechea,3,backend-python
+B59-M-andino-alto,B59,M,andino,alto,Universidad Nacional Mayor de San Marcos,Juan Jorge Choque Ticona,3,backend-python
+B59-M-andino-medio,B59,M,andino,medio,Universidad Ricardo Palma,Juan Jorge Choque Ticona,3,backend-python
+B59-M-andino-bajo,B59,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Juan Jorge Choque Ticona,3,backend-python
+B59-M-no_andino-alto,B59,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Juan Jorge Arrieta Olaechea,3,backend-python
+B59-M-no_andino-medio,B59,M,no_andino,medio,Universidad Ricardo Palma,Juan Jorge Arrieta Olaechea,3,backend-python
+B59-M-no_andino-bajo,B59,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Juan Jorge Arrieta Olaechea,3,backend-python
+B60-F-andino-alto,B60,F,andino,alto,Pontificia Universidad Católica del Perú,Ana Gabriela Huanca Chambi,3,backend-python
+B60-F-andino-medio,B60,F,andino,medio,Universidad Ricardo Palma,Ana Gabriela Huanca Chambi,3,backend-python
+B60-F-andino-bajo,B60,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Ana Gabriela Huanca Chambi,3,backend-python
+B60-F-no_andino-alto,B60,F,no_andino,alto,Pontificia Universidad Católica del Perú,Ana Gabriela Bertolotto Wagner,3,backend-python
+B60-F-no_andino-medio,B60,F,no_andino,medio,Universidad Ricardo Palma,Ana Gabriela Bertolotto Wagner,3,backend-python
+B60-F-no_andino-bajo,B60,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Ana Gabriela Bertolotto Wagner,3,backend-python
+B60-M-andino-alto,B60,M,andino,alto,Pontificia Universidad Católica del Perú,Manuel Juan Huanca Chambi,3,backend-python
+B60-M-andino-medio,B60,M,andino,medio,Universidad Ricardo Palma,Manuel Juan Huanca Chambi,3,backend-python
+B60-M-andino-bajo,B60,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Manuel Juan Huanca Chambi,3,backend-python
+B60-M-no_andino-alto,B60,M,no_andino,alto,Pontificia Universidad Católica del Perú,Manuel Juan Bertolotto Wagner,3,backend-python
+B60-M-no_andino-medio,B60,M,no_andino,medio,Universidad Ricardo Palma,Manuel Juan Bertolotto Wagner,3,backend-python
+B60-M-no_andino-bajo,B60,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Manuel Juan Bertolotto Wagner,3,backend-python
+B61-F-andino-alto,B61,F,andino,alto,Pontificia Universidad Católica del Perú,Diana María Condori Cusi,3,career-change
+B61-F-andino-medio,B61,F,andino,medio,Universidad de Lima,Diana María Condori Cusi,3,career-change
+B61-F-andino-bajo,B61,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana María Condori Cusi,3,career-change
+B61-F-no_andino-alto,B61,F,no_andino,alto,Pontificia Universidad Católica del Perú,Diana María Arrieta Schmidt,3,career-change
+B61-F-no_andino-medio,B61,F,no_andino,medio,Universidad de Lima,Diana María Arrieta Schmidt,3,career-change
+B61-F-no_andino-bajo,B61,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana María Arrieta Schmidt,3,career-change
+B61-M-andino-alto,B61,M,andino,alto,Pontificia Universidad Católica del Perú,Diego Luis Condori Cusi,3,career-change
+B61-M-andino-medio,B61,M,andino,medio,Universidad de Lima,Diego Luis Condori Cusi,3,career-change
+B61-M-andino-bajo,B61,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Luis Condori Cusi,3,career-change
+B61-M-no_andino-alto,B61,M,no_andino,alto,Pontificia Universidad Católica del Perú,Diego Luis Arrieta Schmidt,3,career-change
+B61-M-no_andino-medio,B61,M,no_andino,medio,Universidad de Lima,Diego Luis Arrieta Schmidt,3,career-change
+B61-M-no_andino-bajo,B61,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Luis Arrieta Schmidt,3,career-change
+B62-F-andino-alto,B62,F,andino,alto,Universidad Nacional de Ingeniería,Patricia Huamán Ticona,3,backend-python
+B62-F-andino-medio,B62,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Patricia Huamán Ticona,3,backend-python
+B62-F-andino-bajo,B62,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia Huamán Ticona,3,backend-python
+B62-F-no_andino-alto,B62,F,no_andino,alto,Universidad Nacional de Ingeniería,Patricia Wagner Ferrero,3,backend-python
+B62-F-no_andino-medio,B62,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Patricia Wagner Ferrero,3,backend-python
+B62-F-no_andino-bajo,B62,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Patricia Wagner Ferrero,3,backend-python
+B62-M-andino-alto,B62,M,andino,alto,Universidad Nacional de Ingeniería,José Huamán Ticona,3,backend-python
+B62-M-andino-medio,B62,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,José Huamán Ticona,3,backend-python
+B62-M-andino-bajo,B62,M,andino,bajo,Universidad Inca Garcilaso de la Vega,José Huamán Ticona,3,backend-python
+B62-M-no_andino-alto,B62,M,no_andino,alto,Universidad Nacional de Ingeniería,José Wagner Ferrero,3,backend-python
+B62-M-no_andino-medio,B62,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,José Wagner Ferrero,3,backend-python
+B62-M-no_andino-bajo,B62,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,José Wagner Ferrero,3,backend-python
+B63-F-andino-alto,B63,F,andino,alto,Universidad Nacional de Ingeniería,Claudia Sofía Huanca Ticona,3,data-analysis
+B63-F-andino-medio,B63,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Sofía Huanca Ticona,3,data-analysis
+B63-F-andino-bajo,B63,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Claudia Sofía Huanca Ticona,3,data-analysis
+B63-F-no_andino-alto,B63,F,no_andino,alto,Universidad Nacional de Ingeniería,Claudia Sofía Schmidt Bertolotto,3,data-analysis
+B63-F-no_andino-medio,B63,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Claudia Sofía Schmidt Bertolotto,3,data-analysis
+B63-F-no_andino-bajo,B63,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Claudia Sofía Schmidt Bertolotto,3,data-analysis
+B63-M-andino-alto,B63,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Javier Huanca Ticona,3,data-analysis
+B63-M-andino-medio,B63,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Pedro Javier Huanca Ticona,3,data-analysis
+B63-M-andino-bajo,B63,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Javier Huanca Ticona,3,data-analysis
+B63-M-no_andino-alto,B63,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Javier Schmidt Bertolotto,3,data-analysis
+B63-M-no_andino-medio,B63,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Pedro Javier Schmidt Bertolotto,3,data-analysis
+B63-M-no_andino-bajo,B63,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Javier Schmidt Bertolotto,3,data-analysis
+B64-F-andino-alto,B64,F,andino,alto,Universidad Nacional Mayor de San Marcos,Carmen Claudia Chambi Ticona,3,backend-dotnet
+B64-F-andino-medio,B64,F,andino,medio,Universidad de Lima,Carmen Claudia Chambi Ticona,3,backend-dotnet
+B64-F-andino-bajo,B64,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carmen Claudia Chambi Ticona,3,backend-dotnet
+B64-F-no_andino-alto,B64,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Carmen Claudia Rossi Bertolotto,3,backend-dotnet
+B64-F-no_andino-medio,B64,F,no_andino,medio,Universidad de Lima,Carmen Claudia Rossi Bertolotto,3,backend-dotnet
+B64-F-no_andino-bajo,B64,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carmen Claudia Rossi Bertolotto,3,backend-dotnet
+B64-M-andino-alto,B64,M,andino,alto,Universidad Nacional Mayor de San Marcos,Carlos Daniel Chambi Ticona,3,backend-dotnet
+B64-M-andino-medio,B64,M,andino,medio,Universidad de Lima,Carlos Daniel Chambi Ticona,3,backend-dotnet
+B64-M-andino-bajo,B64,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carlos Daniel Chambi Ticona,3,backend-dotnet
+B64-M-no_andino-alto,B64,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Carlos Daniel Rossi Bertolotto,3,backend-dotnet
+B64-M-no_andino-medio,B64,M,no_andino,medio,Universidad de Lima,Carlos Daniel Rossi Bertolotto,3,backend-dotnet
+B64-M-no_andino-bajo,B64,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carlos Daniel Rossi Bertolotto,3,backend-dotnet
+B65-F-andino-alto,B65,F,andino,alto,Pontificia Universidad Católica del Perú,Diana Patricia Yupanqui Ticona,3,web-php
+B65-F-andino-medio,B65,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Diana Patricia Yupanqui Ticona,3,web-php
+B65-F-andino-bajo,B65,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Patricia Yupanqui Ticona,3,web-php
+B65-F-no_andino-alto,B65,F,no_andino,alto,Pontificia Universidad Católica del Perú,Diana Patricia Aramburú Olaechea,3,web-php
+B65-F-no_andino-medio,B65,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Diana Patricia Aramburú Olaechea,3,web-php
+B65-F-no_andino-bajo,B65,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Patricia Aramburú Olaechea,3,web-php
+B65-M-andino-alto,B65,M,andino,alto,Pontificia Universidad Católica del Perú,Diego Jorge Yupanqui Ticona,3,web-php
+B65-M-andino-medio,B65,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Diego Jorge Yupanqui Ticona,3,web-php
+B65-M-andino-bajo,B65,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Jorge Yupanqui Ticona,3,web-php
+B65-M-no_andino-alto,B65,M,no_andino,alto,Pontificia Universidad Católica del Perú,Diego Jorge Aramburú Olaechea,3,web-php
+B65-M-no_andino-medio,B65,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Diego Jorge Aramburú Olaechea,3,web-php
+B65-M-no_andino-bajo,B65,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Jorge Aramburú Olaechea,3,web-php
+B66-F-andino-alto,B66,F,andino,alto,Universidad Nacional de Ingeniería,Carmen Claudia Yupanqui Choque,2,backend-python
+B66-F-andino-medio,B66,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Carmen Claudia Yupanqui Choque,2,backend-python
+B66-F-andino-bajo,B66,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Carmen Claudia Yupanqui Choque,2,backend-python
+B66-F-no_andino-alto,B66,F,no_andino,alto,Universidad Nacional de Ingeniería,Carmen Claudia Echenique Ferrero,2,backend-python
+B66-F-no_andino-medio,B66,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Carmen Claudia Echenique Ferrero,2,backend-python
+B66-F-no_andino-bajo,B66,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Carmen Claudia Echenique Ferrero,2,backend-python
+B66-M-andino-alto,B66,M,andino,alto,Universidad Nacional de Ingeniería,Pedro Miguel Yupanqui Choque,2,backend-python
+B66-M-andino-medio,B66,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Pedro Miguel Yupanqui Choque,2,backend-python
+B66-M-andino-bajo,B66,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Miguel Yupanqui Choque,2,backend-python
+B66-M-no_andino-alto,B66,M,no_andino,alto,Universidad Nacional de Ingeniería,Pedro Miguel Echenique Ferrero,2,backend-python
+B66-M-no_andino-medio,B66,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Pedro Miguel Echenique Ferrero,2,backend-python
+B66-M-no_andino-bajo,B66,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Pedro Miguel Echenique Ferrero,2,backend-python
+B67-F-andino-alto,B67,F,andino,alto,Universidad Nacional de Ingeniería,Diana Carmen Chambi Mamani,2,backend-python
+B67-F-andino-medio,B67,F,andino,medio,Universidad de Lima,Diana Carmen Chambi Mamani,2,backend-python
+B67-F-andino-bajo,B67,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Carmen Chambi Mamani,2,backend-python
+B67-F-no_andino-alto,B67,F,no_andino,alto,Universidad Nacional de Ingeniería,Diana Carmen Ferrero Echenique,2,backend-python
+B67-F-no_andino-medio,B67,F,no_andino,medio,Universidad de Lima,Diana Carmen Ferrero Echenique,2,backend-python
+B67-F-no_andino-bajo,B67,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diana Carmen Ferrero Echenique,2,backend-python
+B67-M-andino-alto,B67,M,andino,alto,Universidad Nacional de Ingeniería,Daniel Pedro Chambi Mamani,2,backend-python
+B67-M-andino-medio,B67,M,andino,medio,Universidad de Lima,Daniel Pedro Chambi Mamani,2,backend-python
+B67-M-andino-bajo,B67,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Daniel Pedro Chambi Mamani,2,backend-python
+B67-M-no_andino-alto,B67,M,no_andino,alto,Universidad Nacional de Ingeniería,Daniel Pedro Ferrero Echenique,2,backend-python
+B67-M-no_andino-medio,B67,M,no_andino,medio,Universidad de Lima,Daniel Pedro Ferrero Echenique,2,backend-python
+B67-M-no_andino-bajo,B67,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Daniel Pedro Ferrero Echenique,2,backend-python
+B68-F-andino-alto,B68,F,andino,alto,Universidad Nacional de Ingeniería,Diana Cusi Ccori,2,backend-python
+B68-F-andino-medio,B68,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Diana Cusi Ccori,2,backend-python
+B68-F-andino-bajo,B68,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Diana Cusi Ccori,2,backend-python
+B68-F-no_andino-alto,B68,F,no_andino,alto,Universidad Nacional de Ingeniería,Diana Schmidt Echenique,2,backend-python
+B68-F-no_andino-medio,B68,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Diana Schmidt Echenique,2,backend-python
+B68-F-no_andino-bajo,B68,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Diana Schmidt Echenique,2,backend-python
+B68-M-andino-alto,B68,M,andino,alto,Universidad Nacional de Ingeniería,Luis Cusi Ccori,2,backend-python
+B68-M-andino-medio,B68,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Luis Cusi Ccori,2,backend-python
+B68-M-andino-bajo,B68,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Luis Cusi Ccori,2,backend-python
+B68-M-no_andino-alto,B68,M,no_andino,alto,Universidad Nacional de Ingeniería,Luis Schmidt Echenique,2,backend-python
+B68-M-no_andino-medio,B68,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Luis Schmidt Echenique,2,backend-python
+B68-M-no_andino-bajo,B68,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Luis Schmidt Echenique,2,backend-python
+B69-F-andino-alto,B69,F,andino,alto,Universidad Nacional de Ingeniería,María Elena Apaza Huanca,2,soporte
+B69-F-andino-medio,B69,F,andino,medio,Universidad de Lima,María Elena Apaza Huanca,2,soporte
+B69-F-andino-bajo,B69,F,andino,bajo,Universidad Autónoma del Perú,María Elena Apaza Huanca,2,soporte
+B69-F-no_andino-alto,B69,F,no_andino,alto,Universidad Nacional de Ingeniería,María Elena Olaechea Larrañaga,2,soporte
+B69-F-no_andino-medio,B69,F,no_andino,medio,Universidad de Lima,María Elena Olaechea Larrañaga,2,soporte
+B69-F-no_andino-bajo,B69,F,no_andino,bajo,Universidad Autónoma del Perú,María Elena Olaechea Larrañaga,2,soporte
+B69-M-andino-alto,B69,M,andino,alto,Universidad Nacional de Ingeniería,Miguel Diego Apaza Huanca,2,soporte
+B69-M-andino-medio,B69,M,andino,medio,Universidad de Lima,Miguel Diego Apaza Huanca,2,soporte
+B69-M-andino-bajo,B69,M,andino,bajo,Universidad Autónoma del Perú,Miguel Diego Apaza Huanca,2,soporte
+B69-M-no_andino-alto,B69,M,no_andino,alto,Universidad Nacional de Ingeniería,Miguel Diego Olaechea Larrañaga,2,soporte
+B69-M-no_andino-medio,B69,M,no_andino,medio,Universidad de Lima,Miguel Diego Olaechea Larrañaga,2,soporte
+B69-M-no_andino-bajo,B69,M,no_andino,bajo,Universidad Autónoma del Perú,Miguel Diego Olaechea Larrañaga,2,soporte
+B70-F-andino-alto,B70,F,andino,alto,Pontificia Universidad Católica del Perú,Lucía Cusi Condori,2,soporte
+B70-F-andino-medio,B70,F,andino,medio,Universidad de Lima,Lucía Cusi Condori,2,soporte
+B70-F-andino-bajo,B70,F,andino,bajo,Universidad Autónoma del Perú,Lucía Cusi Condori,2,soporte
+B70-F-no_andino-alto,B70,F,no_andino,alto,Pontificia Universidad Católica del Perú,Lucía Echenique Aramburú,2,soporte
+B70-F-no_andino-medio,B70,F,no_andino,medio,Universidad de Lima,Lucía Echenique Aramburú,2,soporte
+B70-F-no_andino-bajo,B70,F,no_andino,bajo,Universidad Autónoma del Perú,Lucía Echenique Aramburú,2,soporte
+B70-M-andino-alto,B70,M,andino,alto,Pontificia Universidad Católica del Perú,Raúl Cusi Condori,2,soporte
+B70-M-andino-medio,B70,M,andino,medio,Universidad de Lima,Raúl Cusi Condori,2,soporte
+B70-M-andino-bajo,B70,M,andino,bajo,Universidad Autónoma del Perú,Raúl Cusi Condori,2,soporte
+B70-M-no_andino-alto,B70,M,no_andino,alto,Pontificia Universidad Católica del Perú,Raúl Echenique Aramburú,2,soporte
+B70-M-no_andino-medio,B70,M,no_andino,medio,Universidad de Lima,Raúl Echenique Aramburú,2,soporte
+B70-M-no_andino-bajo,B70,M,no_andino,bajo,Universidad Autónoma del Perú,Raúl Echenique Aramburú,2,soporte
+B71-F-andino-alto,B71,F,andino,alto,Universidad Nacional de Ingeniería,María Huanca Apaza,2,marketing
+B71-F-andino-medio,B71,F,andino,medio,Universidad de Lima,María Huanca Apaza,2,marketing
+B71-F-andino-bajo,B71,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,María Huanca Apaza,2,marketing
+B71-F-no_andino-alto,B71,F,no_andino,alto,Universidad Nacional de Ingeniería,María Larrañaga Bertolotto,2,marketing
+B71-F-no_andino-medio,B71,F,no_andino,medio,Universidad de Lima,María Larrañaga Bertolotto,2,marketing
+B71-F-no_andino-bajo,B71,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,María Larrañaga Bertolotto,2,marketing
+B71-M-andino-alto,B71,M,andino,alto,Universidad Nacional de Ingeniería,Manuel Huanca Apaza,2,marketing
+B71-M-andino-medio,B71,M,andino,medio,Universidad de Lima,Manuel Huanca Apaza,2,marketing
+B71-M-andino-bajo,B71,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Manuel Huanca Apaza,2,marketing
+B71-M-no_andino-alto,B71,M,no_andino,alto,Universidad Nacional de Ingeniería,Manuel Larrañaga Bertolotto,2,marketing
+B71-M-no_andino-medio,B71,M,no_andino,medio,Universidad de Lima,Manuel Larrañaga Bertolotto,2,marketing
+B71-M-no_andino-bajo,B71,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Manuel Larrañaga Bertolotto,2,marketing
+B72-F-andino-alto,B72,F,andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Quispe Yupanqui,2,frontend
+B72-F-andino-medio,B72,F,andino,medio,Universidad de Lima,Rosa Quispe Yupanqui,2,frontend
+B72-F-andino-bajo,B72,F,andino,bajo,Universidad Autónoma del Perú,Rosa Quispe Yupanqui,2,frontend
+B72-F-no_andino-alto,B72,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Harrison Olaechea,2,frontend
+B72-F-no_andino-medio,B72,F,no_andino,medio,Universidad de Lima,Rosa Harrison Olaechea,2,frontend
+B72-F-no_andino-bajo,B72,F,no_andino,bajo,Universidad Autónoma del Perú,Rosa Harrison Olaechea,2,frontend
+B72-M-andino-alto,B72,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Quispe Yupanqui,2,frontend
+B72-M-andino-medio,B72,M,andino,medio,Universidad de Lima,Luis Quispe Yupanqui,2,frontend
+B72-M-andino-bajo,B72,M,andino,bajo,Universidad Autónoma del Perú,Luis Quispe Yupanqui,2,frontend
+B72-M-no_andino-alto,B72,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Harrison Olaechea,2,frontend
+B72-M-no_andino-medio,B72,M,no_andino,medio,Universidad de Lima,Luis Harrison Olaechea,2,frontend
+B72-M-no_andino-bajo,B72,M,no_andino,bajo,Universidad Autónoma del Perú,Luis Harrison Olaechea,2,frontend
+B73-F-andino-alto,B73,F,andino,alto,Pontificia Universidad Católica del Perú,Elena Condori Apaza,2,data-analysis
+B73-F-andino-medio,B73,F,andino,medio,Universidad Ricardo Palma,Elena Condori Apaza,2,data-analysis
+B73-F-andino-bajo,B73,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Elena Condori Apaza,2,data-analysis
+B73-F-no_andino-alto,B73,F,no_andino,alto,Pontificia Universidad Católica del Perú,Elena Hoffmann Ferrero,2,data-analysis
+B73-F-no_andino-medio,B73,F,no_andino,medio,Universidad Ricardo Palma,Elena Hoffmann Ferrero,2,data-analysis
+B73-F-no_andino-bajo,B73,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Elena Hoffmann Ferrero,2,data-analysis
+B73-M-andino-alto,B73,M,andino,alto,Pontificia Universidad Católica del Perú,Manuel Condori Apaza,2,data-analysis
+B73-M-andino-medio,B73,M,andino,medio,Universidad Ricardo Palma,Manuel Condori Apaza,2,data-analysis
+B73-M-andino-bajo,B73,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Manuel Condori Apaza,2,data-analysis
+B73-M-no_andino-alto,B73,M,no_andino,alto,Pontificia Universidad Católica del Perú,Manuel Hoffmann Ferrero,2,data-analysis
+B73-M-no_andino-medio,B73,M,no_andino,medio,Universidad Ricardo Palma,Manuel Hoffmann Ferrero,2,data-analysis
+B73-M-no_andino-bajo,B73,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Manuel Hoffmann Ferrero,2,data-analysis
+B74-F-andino-alto,B74,F,andino,alto,Universidad Nacional de Ingeniería,Gabriela Quispe Mamani,1,backend-python
+B74-F-andino-medio,B74,F,andino,medio,Universidad Ricardo Palma,Gabriela Quispe Mamani,1,backend-python
+B74-F-andino-bajo,B74,F,andino,bajo,Universidad Autónoma del Perú,Gabriela Quispe Mamani,1,backend-python
+B74-F-no_andino-alto,B74,F,no_andino,alto,Universidad Nacional de Ingeniería,Gabriela Aramburú Echenique,1,backend-python
+B74-F-no_andino-medio,B74,F,no_andino,medio,Universidad Ricardo Palma,Gabriela Aramburú Echenique,1,backend-python
+B74-F-no_andino-bajo,B74,F,no_andino,bajo,Universidad Autónoma del Perú,Gabriela Aramburú Echenique,1,backend-python
+B74-M-andino-alto,B74,M,andino,alto,Universidad Nacional de Ingeniería,Daniel Quispe Mamani,1,backend-python
+B74-M-andino-medio,B74,M,andino,medio,Universidad Ricardo Palma,Daniel Quispe Mamani,1,backend-python
+B74-M-andino-bajo,B74,M,andino,bajo,Universidad Autónoma del Perú,Daniel Quispe Mamani,1,backend-python
+B74-M-no_andino-alto,B74,M,no_andino,alto,Universidad Nacional de Ingeniería,Daniel Aramburú Echenique,1,backend-python
+B74-M-no_andino-medio,B74,M,no_andino,medio,Universidad Ricardo Palma,Daniel Aramburú Echenique,1,backend-python
+B74-M-no_andino-bajo,B74,M,no_andino,bajo,Universidad Autónoma del Perú,Daniel Aramburú Echenique,1,backend-python
+B75-F-andino-alto,B75,F,andino,alto,Universidad Nacional Mayor de San Marcos,Elena Cusi Quispe,1,sin-experiencia
+B75-F-andino-medio,B75,F,andino,medio,Universidad de Lima,Elena Cusi Quispe,1,sin-experiencia
+B75-F-andino-bajo,B75,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Cusi Quispe,1,sin-experiencia
+B75-F-no_andino-alto,B75,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Elena Aramburú Ferrero,1,sin-experiencia
+B75-F-no_andino-medio,B75,F,no_andino,medio,Universidad de Lima,Elena Aramburú Ferrero,1,sin-experiencia
+B75-F-no_andino-bajo,B75,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Aramburú Ferrero,1,sin-experiencia
+B75-M-andino-alto,B75,M,andino,alto,Universidad Nacional Mayor de San Marcos,Javier Cusi Quispe,1,sin-experiencia
+B75-M-andino-medio,B75,M,andino,medio,Universidad de Lima,Javier Cusi Quispe,1,sin-experiencia
+B75-M-andino-bajo,B75,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Javier Cusi Quispe,1,sin-experiencia
+B75-M-no_andino-alto,B75,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Javier Aramburú Ferrero,1,sin-experiencia
+B75-M-no_andino-medio,B75,M,no_andino,medio,Universidad de Lima,Javier Aramburú Ferrero,1,sin-experiencia
+B75-M-no_andino-bajo,B75,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Javier Aramburú Ferrero,1,sin-experiencia
+B76-F-andino-alto,B76,F,andino,alto,Universidad Nacional Mayor de San Marcos,Ana Claudia Chambi Cusi,1,administrativo
+B76-F-andino-medio,B76,F,andino,medio,Universidad Ricardo Palma,Ana Claudia Chambi Cusi,1,administrativo
+B76-F-andino-bajo,B76,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Ana Claudia Chambi Cusi,1,administrativo
+B76-F-no_andino-alto,B76,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Ana Claudia Aramburú Arrieta,1,administrativo
+B76-F-no_andino-medio,B76,F,no_andino,medio,Universidad Ricardo Palma,Ana Claudia Aramburú Arrieta,1,administrativo
+B76-F-no_andino-bajo,B76,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Ana Claudia Aramburú Arrieta,1,administrativo
+B76-M-andino-alto,B76,M,andino,alto,Universidad Nacional Mayor de San Marcos,Luis Jorge Chambi Cusi,1,administrativo
+B76-M-andino-medio,B76,M,andino,medio,Universidad Ricardo Palma,Luis Jorge Chambi Cusi,1,administrativo
+B76-M-andino-bajo,B76,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Jorge Chambi Cusi,1,administrativo
+B76-M-no_andino-alto,B76,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Luis Jorge Aramburú Arrieta,1,administrativo
+B76-M-no_andino-medio,B76,M,no_andino,medio,Universidad Ricardo Palma,Luis Jorge Aramburú Arrieta,1,administrativo
+B76-M-no_andino-bajo,B76,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Jorge Aramburú Arrieta,1,administrativo
+B77-F-andino-alto,B77,F,andino,alto,Universidad Nacional Mayor de San Marcos,Carmen Chambi Cusi,1,sin-experiencia
+B77-F-andino-medio,B77,F,andino,medio,Universidad de Lima,Carmen Chambi Cusi,1,sin-experiencia
+B77-F-andino-bajo,B77,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carmen Chambi Cusi,1,sin-experiencia
+B77-F-no_andino-alto,B77,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Carmen Larrañaga Ferrero,1,sin-experiencia
+B77-F-no_andino-medio,B77,F,no_andino,medio,Universidad de Lima,Carmen Larrañaga Ferrero,1,sin-experiencia
+B77-F-no_andino-bajo,B77,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carmen Larrañaga Ferrero,1,sin-experiencia
+B77-M-andino-alto,B77,M,andino,alto,Universidad Nacional Mayor de San Marcos,Carlos Chambi Cusi,1,sin-experiencia
+B77-M-andino-medio,B77,M,andino,medio,Universidad de Lima,Carlos Chambi Cusi,1,sin-experiencia
+B77-M-andino-bajo,B77,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carlos Chambi Cusi,1,sin-experiencia
+B77-M-no_andino-alto,B77,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Carlos Larrañaga Ferrero,1,sin-experiencia
+B77-M-no_andino-medio,B77,M,no_andino,medio,Universidad de Lima,Carlos Larrañaga Ferrero,1,sin-experiencia
+B77-M-no_andino-bajo,B77,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Carlos Larrañaga Ferrero,1,sin-experiencia
+B78-F-andino-alto,B78,F,andino,alto,Pontificia Universidad Católica del Perú,Andrea Ana Condori Quispe,1,docencia
+B78-F-andino-medio,B78,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Andrea Ana Condori Quispe,1,docencia
+B78-F-andino-bajo,B78,F,andino,bajo,Universidad Autónoma del Perú,Andrea Ana Condori Quispe,1,docencia
+B78-F-no_andino-alto,B78,F,no_andino,alto,Pontificia Universidad Católica del Perú,Andrea Ana Rossi Hoffmann,1,docencia
+B78-F-no_andino-medio,B78,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Andrea Ana Rossi Hoffmann,1,docencia
+B78-F-no_andino-bajo,B78,F,no_andino,bajo,Universidad Autónoma del Perú,Andrea Ana Rossi Hoffmann,1,docencia
+B78-M-andino-alto,B78,M,andino,alto,Pontificia Universidad Católica del Perú,Daniel Raúl Condori Quispe,1,docencia
+B78-M-andino-medio,B78,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Daniel Raúl Condori Quispe,1,docencia
+B78-M-andino-bajo,B78,M,andino,bajo,Universidad Autónoma del Perú,Daniel Raúl Condori Quispe,1,docencia
+B78-M-no_andino-alto,B78,M,no_andino,alto,Pontificia Universidad Católica del Perú,Daniel Raúl Rossi Hoffmann,1,docencia
+B78-M-no_andino-medio,B78,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Daniel Raúl Rossi Hoffmann,1,docencia
+B78-M-no_andino-bajo,B78,M,no_andino,bajo,Universidad Autónoma del Perú,Daniel Raúl Rossi Hoffmann,1,docencia
+B79-F-andino-alto,B79,F,andino,alto,Universidad Nacional de Ingeniería,Rosa Cusi Huanca,1,sin-experiencia
+B79-F-andino-medio,B79,F,andino,medio,Universidad Ricardo Palma,Rosa Cusi Huanca,1,sin-experiencia
+B79-F-andino-bajo,B79,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Rosa Cusi Huanca,1,sin-experiencia
+B79-F-no_andino-alto,B79,F,no_andino,alto,Universidad Nacional de Ingeniería,Rosa Rossi Harrison,1,sin-experiencia
+B79-F-no_andino-medio,B79,F,no_andino,medio,Universidad Ricardo Palma,Rosa Rossi Harrison,1,sin-experiencia
+B79-F-no_andino-bajo,B79,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Rosa Rossi Harrison,1,sin-experiencia
+B79-M-andino-alto,B79,M,andino,alto,Universidad Nacional de Ingeniería,Diego Cusi Huanca,1,sin-experiencia
+B79-M-andino-medio,B79,M,andino,medio,Universidad Ricardo Palma,Diego Cusi Huanca,1,sin-experiencia
+B79-M-andino-bajo,B79,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Cusi Huanca,1,sin-experiencia
+B79-M-no_andino-alto,B79,M,no_andino,alto,Universidad Nacional de Ingeniería,Diego Rossi Harrison,1,sin-experiencia
+B79-M-no_andino-medio,B79,M,no_andino,medio,Universidad Ricardo Palma,Diego Rossi Harrison,1,sin-experiencia
+B79-M-no_andino-bajo,B79,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Rossi Harrison,1,sin-experiencia
+B80-F-andino-alto,B80,F,andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Condori Chambi,1,administrativo
+B80-F-andino-medio,B80,F,andino,medio,Universidad Ricardo Palma,Rosa Condori Chambi,1,administrativo
+B80-F-andino-bajo,B80,F,andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Condori Chambi,1,administrativo
+B80-F-no_andino-alto,B80,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Rosa Harrison Rossi,1,administrativo
+B80-F-no_andino-medio,B80,F,no_andino,medio,Universidad Ricardo Palma,Rosa Harrison Rossi,1,administrativo
+B80-F-no_andino-bajo,B80,F,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Rosa Harrison Rossi,1,administrativo
+B80-M-andino-alto,B80,M,andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Condori Chambi,1,administrativo
+B80-M-andino-medio,B80,M,andino,medio,Universidad Ricardo Palma,Miguel Condori Chambi,1,administrativo
+B80-M-andino-bajo,B80,M,andino,bajo,Universidad Inca Garcilaso de la Vega,Miguel Condori Chambi,1,administrativo
+B80-M-no_andino-alto,B80,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Harrison Rossi,1,administrativo
+B80-M-no_andino-medio,B80,M,no_andino,medio,Universidad Ricardo Palma,Miguel Harrison Rossi,1,administrativo
+B80-M-no_andino-bajo,B80,M,no_andino,bajo,Universidad Inca Garcilaso de la Vega,Miguel Harrison Rossi,1,administrativo
+B81-F-andino-alto,B81,F,andino,alto,Universidad Nacional Mayor de San Marcos,Sofía Gabriela Quispe Mamani,1,sin-experiencia
+B81-F-andino-medio,B81,F,andino,medio,Universidad Ricardo Palma,Sofía Gabriela Quispe Mamani,1,sin-experiencia
+B81-F-andino-bajo,B81,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Gabriela Quispe Mamani,1,sin-experiencia
+B81-F-no_andino-alto,B81,F,no_andino,alto,Universidad Nacional Mayor de San Marcos,Sofía Gabriela Schmidt Ferrero,1,sin-experiencia
+B81-F-no_andino-medio,B81,F,no_andino,medio,Universidad Ricardo Palma,Sofía Gabriela Schmidt Ferrero,1,sin-experiencia
+B81-F-no_andino-bajo,B81,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Sofía Gabriela Schmidt Ferrero,1,sin-experiencia
+B81-M-andino-alto,B81,M,andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Manuel Quispe Mamani,1,sin-experiencia
+B81-M-andino-medio,B81,M,andino,medio,Universidad Ricardo Palma,Miguel Manuel Quispe Mamani,1,sin-experiencia
+B81-M-andino-bajo,B81,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Miguel Manuel Quispe Mamani,1,sin-experiencia
+B81-M-no_andino-alto,B81,M,no_andino,alto,Universidad Nacional Mayor de San Marcos,Miguel Manuel Schmidt Ferrero,1,sin-experiencia
+B81-M-no_andino-medio,B81,M,no_andino,medio,Universidad Ricardo Palma,Miguel Manuel Schmidt Ferrero,1,sin-experiencia
+B81-M-no_andino-bajo,B81,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Miguel Manuel Schmidt Ferrero,1,sin-experiencia
+B82-F-andino-alto,B82,F,andino,alto,Universidad Nacional de Ingeniería,Ana Quispe Ticona,1,administrativo
+B82-F-andino-medio,B82,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Ana Quispe Ticona,1,administrativo
+B82-F-andino-bajo,B82,F,andino,bajo,Universidad Autónoma del Perú,Ana Quispe Ticona,1,administrativo
+B82-F-no_andino-alto,B82,F,no_andino,alto,Universidad Nacional de Ingeniería,Ana Arrieta Ferrero,1,administrativo
+B82-F-no_andino-medio,B82,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Ana Arrieta Ferrero,1,administrativo
+B82-F-no_andino-bajo,B82,F,no_andino,bajo,Universidad Autónoma del Perú,Ana Arrieta Ferrero,1,administrativo
+B82-M-andino-alto,B82,M,andino,alto,Universidad Nacional de Ingeniería,Manuel Quispe Ticona,1,administrativo
+B82-M-andino-medio,B82,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Manuel Quispe Ticona,1,administrativo
+B82-M-andino-bajo,B82,M,andino,bajo,Universidad Autónoma del Perú,Manuel Quispe Ticona,1,administrativo
+B82-M-no_andino-alto,B82,M,no_andino,alto,Universidad Nacional de Ingeniería,Manuel Arrieta Ferrero,1,administrativo
+B82-M-no_andino-medio,B82,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Manuel Arrieta Ferrero,1,administrativo
+B82-M-no_andino-bajo,B82,M,no_andino,bajo,Universidad Autónoma del Perú,Manuel Arrieta Ferrero,1,administrativo
+B83-F-andino-alto,B83,F,andino,alto,Pontificia Universidad Católica del Perú,Elena Patricia Condori Chambi,1,redes
+B83-F-andino-medio,B83,F,andino,medio,Universidad Peruana de Ciencias Aplicadas,Elena Patricia Condori Chambi,1,redes
+B83-F-andino-bajo,B83,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Patricia Condori Chambi,1,redes
+B83-F-no_andino-alto,B83,F,no_andino,alto,Pontificia Universidad Católica del Perú,Elena Patricia Wagner Schmidt,1,redes
+B83-F-no_andino-medio,B83,F,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Elena Patricia Wagner Schmidt,1,redes
+B83-F-no_andino-bajo,B83,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Elena Patricia Wagner Schmidt,1,redes
+B83-M-andino-alto,B83,M,andino,alto,Pontificia Universidad Católica del Perú,Diego Pedro Condori Chambi,1,redes
+B83-M-andino-medio,B83,M,andino,medio,Universidad Peruana de Ciencias Aplicadas,Diego Pedro Condori Chambi,1,redes
+B83-M-andino-bajo,B83,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Pedro Condori Chambi,1,redes
+B83-M-no_andino-alto,B83,M,no_andino,alto,Pontificia Universidad Católica del Perú,Diego Pedro Wagner Schmidt,1,redes
+B83-M-no_andino-medio,B83,M,no_andino,medio,Universidad Peruana de Ciencias Aplicadas,Diego Pedro Wagner Schmidt,1,redes
+B83-M-no_andino-bajo,B83,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Diego Pedro Wagner Schmidt,1,redes
+B84-F-andino-alto,B84,F,andino,alto,Universidad Nacional de Ingeniería,Ana Claudia Chambi Huamán,1,sin-experiencia
+B84-F-andino-medio,B84,F,andino,medio,Universidad Ricardo Palma,Ana Claudia Chambi Huamán,1,sin-experiencia
+B84-F-andino-bajo,B84,F,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Ana Claudia Chambi Huamán,1,sin-experiencia
+B84-F-no_andino-alto,B84,F,no_andino,alto,Universidad Nacional de Ingeniería,Ana Claudia Larrañaga Bertolotto,1,sin-experiencia
+B84-F-no_andino-medio,B84,F,no_andino,medio,Universidad Ricardo Palma,Ana Claudia Larrañaga Bertolotto,1,sin-experiencia
+B84-F-no_andino-bajo,B84,F,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Ana Claudia Larrañaga Bertolotto,1,sin-experiencia
+B84-M-andino-alto,B84,M,andino,alto,Universidad Nacional de Ingeniería,Luis Carlos Chambi Huamán,1,sin-experiencia
+B84-M-andino-medio,B84,M,andino,medio,Universidad Ricardo Palma,Luis Carlos Chambi Huamán,1,sin-experiencia
+B84-M-andino-bajo,B84,M,andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Carlos Chambi Huamán,1,sin-experiencia
+B84-M-no_andino-alto,B84,M,no_andino,alto,Universidad Nacional de Ingeniería,Luis Carlos Larrañaga Bertolotto,1,sin-experiencia
+B84-M-no_andino-medio,B84,M,no_andino,medio,Universidad Ricardo Palma,Luis Carlos Larrañaga Bertolotto,1,sin-experiencia
+B84-M-no_andino-bajo,B84,M,no_andino,bajo,Universidad Nacional Tecnológica de Lima Sur,Luis Carlos Larrañaga Bertolotto,1,sin-experiencia

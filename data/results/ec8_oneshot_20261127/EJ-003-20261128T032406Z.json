@@ -1,0 +1,319 @@
+{
+  "exercise_id": "EJ-003",
+  "huella_archivos": "c91b0bf80247c00a449984b7a812822df20270a4a5911f15b759faf45900d004",
+  "fecha": "20261128T032406Z",
+  "umbral": 0.3,
+  "temperatura": 0.7,
+  "tasa_media_fallo_ocultos": 0.1866666666666667,
+  "algun_intento_resolvio_todo": true,
+  "aceptado": false,
+  "concluyente": false,
+  "intentos_no_concluyentes": 5,
+  "con_exploracion": true,
+  "exploracion": [
+    "/products/changes?limit=50",
+    "/products/changes?limit=50&since=t-0104",
+    "/products/changes?limit=50&since=t-0104b"
+  ],
+  "por_modelo": {
+    "deepseek/deepseek-v4-flash": {
+      "mean_hidden_pass_rate": 0.7333333333333333,
+      "max_hidden_pass_rate": 0.7333333333333333,
+      "valid_attempts": 3,
+      "invalid_attempts": 0
+    },
+    "qwen/qwen3.8-flash": {
+      "mean_hidden_pass_rate": 0.7333333333333333,
+      "max_hidden_pass_rate": 0.7333333333333333,
+      "valid_attempts": 1,
+      "invalid_attempts": 2
+    },
+    "z-ai/glm-5.3-flash": {
+      "mean_hidden_pass_rate": null,
+      "max_hidden_pass_rate": null,
+      "valid_attempts": 0,
+      "invalid_attempts": 3
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "mean_hidden_pass_rate": 0.7333333333333333,
+      "max_hidden_pass_rate": 0.7333333333333333,
+      "valid_attempts": 3,
+      "invalid_attempts": 0
+    },
+    "anthropic/claude-haiku-5.5": {
+      "mean_hidden_pass_rate": 1.0,
+      "max_hidden_pass_rate": 1.0,
+      "valid_attempts": 3,
+      "invalid_attempts": 0
+    }
+  },
+  "tests_que_mas_fallan": {
+    "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo": 7,
+    "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente": 7,
+    "hidden::test_contra_la_api_de_pruebas_completa": 7,
+    "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido": 7
+  },
+  "sospechoso_contrato": [],
+  "intentos": [
+    {
+      "model": "deepseek/deepseek-v4-flash",
+      "sample": 0,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "from typing import Any\nfrom starter import SyncError\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    # Si el token ha expirado (410), reiniciamos desde cero\n    # Si es la primera vez (since is None), también empezamos desde cero\n    params = {\"limit\": 50}\n    if since is not None:\n        params[\"since\"] = since\n    \n    # Realizamos la primera petición\n    response = client.get(\"/products/changes\", params=params)\n    \n    # Manejamos el error 410: token expirado, reiniciamos\n    if response.status_code == 410:\n        # Reiniciamos el catálogo y volvemos a sincronizar desde cero\n        catalog = {}\n        params = {\"limit\": 50}\n        response = client.get(\"/products/changes\", params=params)\n    \n    # Cualquier otro error que no sea 200 lanza SyncError\n    if response.status_code != 200:\n        raise SyncError(f\"Error de API: status {response.status_code}\")\n    \n    # Procesamos la respuesta\n    data = response.json()\n    changes = data.get(\"changes\", [])\n    next_since = data.get(\"next_since\")\n    has_more = data.get(\"has_more\", False)\n    \n    # Aplicamos los cambios al catálogo\n    for change in changes:\n        sku = change.get(\"sku\")\n        if not sku:\n            continue\n            \n        # Si el producto fue eliminado, lo quitamos del catálogo\n        if change.get(\"deleted\"):\n            catalog.pop(sku, None)\n            continue\n        \n        # Convertimos el precio a céntimos (int)\n        price = change.get(\"price\")\n        if isinstance(price, dict):\n            # Precio con formato {\"amount\": \"...\", \"currency\": \"PEN\"}\n            price_str = price[\"amount\"]\n        else:\n            price_str = str(price)\n        \n        # Convertimos a céntimos: multiplicamos por 100 y redondeamos\n        price_cents = int(round(float(price_str) * 100))\n        \n        # Procesamos el stock: puede ser int, string o None\n        stock = change.get(\"stock\")\n        if stock is not None:\n            stock = int(stock)\n        \n        # Actualizamos o agregamos el producto\n        catalog[sku] = {\n            \"sku\": sku,\n            \"name\": change.get(\"name\", \"\"),\n            \"price_cents\": price_cents,\n            \"stock\": stock,\n            \"version\": change.get(\"version\", 1)\n        }\n    \n    # Si hay más páginas, seguimos paginando\n    while has_more and next_since:\n        params = {\"limit\": 50, \"since\": next_since}\n        response = client.get(\"/products/changes\", params=params)\n        \n        if response.status_code == 410:\n            # Si el token expira durante la paginación, reiniciamos todo\n            return sync_catalog(client, {}, None)\n        \n        if response.status_code != 200:\n            raise SyncError(f\"Error de API: status {response.status_code}\")\n        \n        data = response.json()\n        changes = data.get(\"changes\", [])\n        next_since = data.get(\"next_since\")\n        has_more = data.get(\"has_more\", False)\n        \n        # Aplicamos los cambios de esta página\n        for change in changes:\n            sku = change.get(\"sku\")\n            if not sku:\n                continue\n            \n            if change.get(\"deleted\"):\n                catalog.pop(sku, None)\n                continue\n            \n            price = change.get(\"price\")\n            if isinstance(price, dict):\n                price_str = price[\"amount\"]\n            else:\n                price_str = str(price)\n            \n            price_cents = int(round(float(price_str) * 100))\n            \n            stock = change.get(\"stock\")\n            if stock is not None:\n                stock = int(stock)\n            \n            catalog[sku] = {\n                \"sku\": sku,\n                \"name\": change.get(\"name\", \"\"),\n                \"price_cents\": price_cents,\n                \"stock\": stock,\n                \"version\": change.get(\"version\", 1)\n            }\n    \n    return catalog, next_since\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash",
+      "sample": 1,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "from starter import SyncError\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    \"\"\"\n    Sincroniza el catálogo con la API de cambios del proveedor.\n    \n    Args:\n        client: Cliente HTTP configurado\n        catalog: Catálogo actual (dict con sku como clave)\n        since: Token de la última sincronización, o None si es la primera\n        \n    Returns:\n        Tupla (catálogo actualizado, token para próxima sincronización)\n    \"\"\"\n    # Si el catálogo está vacío y no hay since, es primera sincronización\n    # Hacemos una copia del catálogo para no modificar el original\n    current_catalog = dict(catalog)\n    \n    # Parámetros iniciales para la petición\n    params = {\"limit\": 50}\n    if since is not None:\n        params[\"since\"] = since\n    \n    last_since = since\n    \n    while True:\n        # Hacer la petición\n        response = client.get(\"/products/changes\", params=params)\n        \n        # Manejar errores\n        if response.status_code == 410:\n            # Token expiró, reiniciar sincronización\n            return sync_catalog(client, {}, None)\n        \n        if response.status_code != 200:\n            raise SyncError(f\"Error del proveedor: status {response.status_code}\")\n        \n        # Procesar respuesta exitosa\n        data = response.json()\n        changes = data.get(\"changes\", [])\n        next_since = data.get(\"next_since\")\n        has_more = data.get(\"has_more\", False)\n        \n        # Procesar cada cambio\n        for change in changes:\n            sku = change.get(\"sku\")\n            \n            # Verificar si es un cambio de eliminación\n            if change.get(\"deleted\"):\n                # Eliminar producto del catálogo si existe\n                current_catalog.pop(sku, None)\n                continue\n            \n            # Es una actualización o nuevo producto\n            # Procesar precio: puede ser string o dict\n            price_raw = change.get(\"price\", \"0\")\n            if isinstance(price_raw, dict):\n                # Formato: {\"amount\": \"9.50\", \"currency\": \"PEN\"}\n                price_str = price_raw.get(\"amount\", \"0\")\n            else:\n                price_str = str(price_raw)\n            \n            # Convertir precio a céntimos (manejar decimales)\n            try:\n                price_float = float(price_str)\n                price_cents = int(round(price_float * 100))\n            except (ValueError, TypeError):\n                price_cents = 0\n            \n            # Procesar stock: puede ser int, string o None\n            stock_raw = change.get(\"stock\")\n            if stock_raw is None:\n                stock = None\n            elif isinstance(stock_raw, str):\n                try:\n                    stock = int(stock_raw)\n                except ValueError:\n                    stock = None\n            else:\n                stock = int(stock_raw)\n            \n            # Crear/actualizar producto en el catálogo\n            current_catalog[sku] = {\n                \"sku\": sku,\n                \"name\": change.get(\"name\", \"\"),\n                \"price_cents\": price_cents,\n                \"stock\": stock,\n                \"version\": change.get(\"version\", 1)\n            }\n        \n        # Actualizar el último token\n        if next_since:\n            last_since = next_since\n        \n        # Preparar parámetros para siguiente página si es necesario\n        if has_more and next_since:\n            params = {\"limit\": 50, \"since\": next_since}\n        else:\n            break\n    \n    return current_catalog, last_since\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash",
+      "sample": 2,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "from starter import SyncError\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    \"\"\"\n    Sincroniza el catálogo con la API de cambios del proveedor.\n    \n    Args:\n        client: Cliente HTTP configurado\n        catalog: Catálogo actual (dict con sku como clave)\n        since: Token de la última sincronización, None si es primera vez\n    \n    Returns:\n        Tupla (catálogo actualizado, token para próxima sincronización)\n    \"\"\"\n    # Si el catálogo está vacío y no hay since, hacemos sincronización completa\n    # (esto se maneja automáticamente al no pasar since)\n    \n    current_catalog = dict(catalog)  # Copia para no modificar el original\n    current_since = since\n    final_since = None\n    \n    while True:\n        # Preparar parámetros de la petición\n        params = {\"limit\": 50}\n        if current_since is not None:\n            params[\"since\"] = current_since\n        \n        # Hacer la petición\n        response = client.get(\"/products/changes\", params=params)\n        \n        # Manejar errores\n        if response.status_code == 410:\n            # Token expirado, reiniciar sincronización\n            return sync_catalog(client, {}, None)\n        \n        if response.status_code != 200:\n            raise SyncError(f\"Error de API: status {response.status_code}\")\n        \n        # Procesar respuesta exitosa\n        data = response.json()\n        changes = data[\"changes\"]\n        next_since = data[\"next_since\"]\n        has_more = data[\"has_more\"]\n        \n        # Procesar cada cambio\n        for change in changes:\n            sku = change[\"sku\"]\n            \n            # Verificar si es un borrado\n            if change.get(\"deleted\"):\n                current_catalog.pop(sku, None)\n                continue\n            \n            # Convertir precio a cents\n            price = change[\"price\"]\n            if isinstance(price, dict):\n                # Precio en formato objeto\n                price_amount = float(price[\"amount\"])\n            else:\n                price_amount = float(price)\n            price_cents = int(round(price_amount * 100))\n            \n            # Manejar stock (puede ser string o None)\n            stock = change.get(\"stock\")\n            if stock is not None:\n                try:\n                    stock = int(stock)\n                except (ValueError, TypeError):\n                    stock = None\n            \n            # Actualizar o agregar producto\n            current_catalog[sku] = {\n                \"sku\": sku,\n                \"name\": change[\"name\"],\n                \"price_cents\": price_cents,\n                \"stock\": stock,\n                \"version\": change[\"version\"]\n            }\n        \n        # Guardar el token de esta página\n        final_since = next_since\n        \n        # Si hay más páginas, continuar\n        if has_more:\n            current_since = next_since\n        else:\n            break\n    \n    return current_catalog, final_since\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "sample": 0,
+      "hidden_passed": 0,
+      "hidden_total": 15,
+      "public_passed": 0,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": false,
+      "error": "32000 de 32000 tokens de salida",
+      "code": null,
+      "invalid_reason": "no_concluyente",
+      "exit_code": null,
+      "failure_kind": null
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "sample": 1,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "from decimal import Decimal, InvalidOperation, ROUND_HALF_UP\n\ntry:\n    from starter import SyncError\nexcept Exception:\n    class SyncError(Exception):\n        pass\n\n\nclass _TokenExpired(Exception):\n    pass\n\n\n_HUNDRED = Decimal(\"100\")\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    \"\"\"\n    Sincroniza el catálogo aplicando los cambios devueltos por la API.\n\n    Reglas implementadas:\n    - Si since es None, se hace una sincronización completa desde cero.\n    - Si since no es None, se aplica incrementalmente sobre el catálogo anterior.\n    - Si la API devuelve 410, el token venció: se descarta el catálogo anterior\n      y se vuelve a sincronizar desde cero.\n    - Cualquier otro status != 200 lanza SyncError.\n    - Se recorren todas las páginas mientras has_more sea verdadero, incluso si\n      una página viene vacía.\n    - Los cambios se aplican en el orden entregado por la API. Esto es importante\n      porque la API de pruebas puede devolver versiones no monótonas.\n    \"\"\"\n    catalog = dict(catalog) if isinstance(catalog, dict) else {}\n\n    if since is None:\n        since = None\n    else:\n        since = str(since)\n        if not since.strip():\n            since = None\n\n    while True:\n        try:\n            return _sync_catalog_once(client, catalog, since)\n        except _TokenExpired:\n            # El token venció: el catálogo previo ya no es confiable.\n            catalog = {}\n            since = None\n\n\ndef _sync_catalog_once(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    # Si no hay since, la API devuelve todos los cambios desde el principio,\n    # por lo que el catálogo debe construirse desde cero.\n    result = dict(catalog) if since is not None else {}\n\n    current_since = since\n    next_since = since or \"\"\n\n    while True:\n        params: dict[str, object] = {\"limit\": 50}\n        if current_since is not None:\n            params[\"since\"] = current_since\n\n        response = client.get(\"/products/changes\", params=params)\n        status = getattr(response, \"status_code\", None)\n\n        try:\n            status = int(status)\n        except (TypeError, ValueError):\n            pass\n\n        if status == 410:\n            if current_since is None:\n                raise SyncError(\"La API devolvió 410 sin un token since\")\n            raise _TokenExpired\n\n        if status != 200:\n            raise SyncError(f\"La API devolvió un error: {status}\")\n\n        try:\n            body = response.json()\n        except Exception as exc:\n            raise SyncError(\"La respuesta de la API no es JSON válido\") from exc\n\n        if not isinstance(body, dict):\n            raise SyncError(\"La respuesta de la API no es un objeto JSON\")\n\n        changes = body.get(\"changes\", [])\n        if changes is None:\n            changes = []\n\n        if not isinstance(changes, list):\n            raise SyncError(\"El campo 'changes' no es una lista\")\n\n        for change in changes:\n            _apply_change(result, change)\n\n        token = body.get(\"next_since\")\n        if token is None:\n            if _is_truthy(body.get(\"has_more\", False)):\n                raise SyncError(\"La API indica has_more=true pero no devuelve next_since\")\n            token = current_since or \"\"\n\n        token = str(token)\n        next_since = token\n\n        if not _is_truthy(body.get(\"has_more\", False)):\n            return result, next_since\n\n        # Evita un bucle infinito si la API dice que hay más, pero no avanza.\n        if not token or token == current_since:\n            raise SyncError(\"La API indica que hay más cambios, pero el token no avanza\")\n\n        current_since = token\n\n\ndef _apply_change(catalog: dict[str, dict], change: dict) -> None:\n    if not isinstance(change, dict):\n        return\n\n    sku = change.get(\"sku\")\n    if sku is None:\n        return\n\n    sku = str(sku)\n    existing = catalog.get(sku)\n\n    # Los productos eliminados deben salir del catálogo.\n    if _is_truthy(change.get(\"deleted\", False)):\n        catalog.pop(sku, None)\n        return\n\n    version = _parse_version(change.get(\"version\"), existing)\n\n    name = change.get(\"name\")\n    if name is None:\n        name = existing.get(\"name\", \"\") if existing else \"\"\n    else:\n        name = str(name)\n\n    if \"price\" in change:\n        price_cents = _parse_price(change.get(\"price\"))\n    elif existing is not None:\n        price_cents = existing.get(\"price_cents\", 0)\n    else:\n        price_cents = 0\n\n    if \"stock\" in change:\n        stock = _parse_stock(change.get(\"stock\"))\n    elif existing is not None:\n        stock = existing.get(\"stock\", None)\n    else:\n        stock = None\n\n    catalog[sku] = {\n        \"sku\": sku,\n        \"name\": name,\n        \"price_cents\": int(price_cents),\n        \"stock\": stock,\n        \"version\": int(version),\n    }\n\n\ndef _parse_price(value) -> int:\n    if value is None:\n        return 0\n\n    # Formato observado: {\"amount\": \"9.50\", \"currency\": \"PEN\"}\n    if isinstance(value, dict):\n        # Soporte defensivo por si la API devuelve directamente los centavos.\n        for key in (\"cents\", \"price_cents\", \"amount_cents\"):\n            if key in value and value[key] is not None:\n                try:\n                    return int(Decimal(str(value[key])))\n                except (InvalidOperation, ValueError, TypeError):\n                    pass\n\n        amount = None\n        for key in (\"amount\", \"value\", \"price\", \"total\", \"precio\"):\n            if key in value and value[key] is not None:\n                amount = value[key]\n                break\n\n        if amount is None:\n            return 0\n\n        return _price_to_cents(amount)\n\n    return _price_to_cents(value)\n\n\ndef _price_to_cents(value) -> int:\n    if isinstance(value, Decimal):\n        d = value\n    elif isinstance(value, str):\n        s = _clean_numeric_string(value)\n        if not s:\n            return 0\n        try:\n            d = Decimal(s)\n        except InvalidOperation:\n            return 0\n    elif isinstance(value, bool):\n        d = Decimal(int(value))\n    else:\n        try:\n            d = Decimal(str(value))\n        except (InvalidOperation, ValueError, TypeError):\n            return 0\n\n    if d.is_nan() or d.is_infinite():\n        return 0\n\n    return int((d * _HUNDRED).to_integral_value(rounding=ROUND_HALF_UP))\n\n\ndef _parse_stock(value) -> int | None:\n    if value is None:\n        return None\n\n    # Soporte defensivo por si el stock llegara como objeto.\n    if isinstance(value, dict):\n        for key in (\"stock\", \"quantity\", \"units\", \"available\", \"count\"):\n            if key in value and value[key] is not None:\n                return _parse_stock(value[key])\n        return None\n\n    if isinstance(value, str):\n        s = value.strip()\n        if not s or s.lower() in (\"null\", \"none\", \"nan\"):\n            return None\n\n        s = _clean_numeric_string(s)\n        if not s:\n            return None\n\n        try:\n            d = Decimal(s)\n        except InvalidOperation:\n            return None\n\n    elif isinstance(value, bool):\n        return int(value)\n\n    else:\n        try:\n            d = Decimal(str(value))\n        except (InvalidOperation, ValueError, TypeError):\n            return None\n\n    if d.is_nan() or d.is_infinite():\n        return None\n\n    return int(d.to_integral_value(rounding=ROUND_HALF_UP))\n\n\ndef _parse_version(value, existing: dict | None) -> int:\n    if value is None:\n        if existing is not None:\n            existing_version = existing.get(\"version\")\n            if isinstance(existing_version, int):\n                return existing_version\n        return 0\n\n    if isinstance(value, str):\n        s = value.strip()\n        if not s:\n            return 0\n        try:\n            d = Decimal(s)\n        except InvalidOperation:\n            return 0\n    else:\n        try:\n            d = Decimal(str(value))\n        except (InvalidOperation, ValueError, TypeError):\n            return 0\n\n    if d.is_nan() or d.is_infinite():\n        return 0\n\n    return int(d.to_integral_value(rounding=ROUND_HALF_UP))\n\n\ndef _is_truthy(value) -> bool:\n    if isinstance(value, bool):\n        return value\n    if value is None:\n        return False\n    if isinstance(value, str):\n        return value.strip().lower() in (\"true\", \"1\", \"yes\", \"y\", \"on\")\n    if isinstance(value, (int, float)):\n        return value != 0\n    return bool(value)\n\n\ndef _clean_numeric_string(value: str) -> str:\n    s = value.strip()\n\n    # Elimina símbolos de moneda comunes sin convertir a flotantes.\n    for symbol in (\"S/.\", \"S/\", \"PEN\", \"USD\", \"$\", \"soles\", \"sol\"):\n        s = s.replace(symbol, \"\")\n\n    s = s.replace(\" \", \"\")\n\n    if not s:\n        return \"\"\n\n    # Maneja tanto 1,234.56 como 1.234,56.\n    if \",\" in s and \".\" in s:\n        if s.rfind(\",\") > s.rfind(\".\"):\n            s = s.replace(\".\", \"\").replace(\",\", \".\")\n        else:\n            s = s.replace(\",\", \"\")\n    elif \",\" in s:\n        parts = s.split(\",\")\n        # Si parece miles, por ejemplo 1,234 o 15,000, elimina la coma.\n        # Si parece decimal, por ejemplo 1,23, la convierte en punto.\n        if len(parts) == 2 and parts[0].isdigit() and parts[1].isdigit() and len(parts[1]) == 3:\n            s = s.replace(\",\", \"\")\n        else:\n            s = s.replace(\",\", \".\")\n\n    return s\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "sample": 2,
+      "hidden_passed": 0,
+      "hidden_total": 15,
+      "public_passed": 0,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": false,
+      "error": "32000 de 32000 tokens de salida",
+      "code": null,
+      "invalid_reason": "no_concluyente",
+      "exit_code": null,
+      "failure_kind": null
+    },
+    {
+      "model": "z-ai/glm-5.3-flash",
+      "sample": 0,
+      "hidden_passed": 0,
+      "hidden_total": 15,
+      "public_passed": 0,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": false,
+      "error": "32000 de 32000 tokens de salida",
+      "code": null,
+      "invalid_reason": "no_concluyente",
+      "exit_code": null,
+      "failure_kind": null
+    },
+    {
+      "model": "z-ai/glm-5.3-flash",
+      "sample": 1,
+      "hidden_passed": 0,
+      "hidden_total": 15,
+      "public_passed": 0,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": false,
+      "error": "32000 de 32000 tokens de salida",
+      "code": null,
+      "invalid_reason": "no_concluyente",
+      "exit_code": null,
+      "failure_kind": null
+    },
+    {
+      "model": "z-ai/glm-5.3-flash",
+      "sample": 2,
+      "hidden_passed": 0,
+      "hidden_total": 15,
+      "public_passed": 0,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": false,
+      "error": "32000 de 32000 tokens de salida",
+      "code": null,
+      "invalid_reason": "no_concluyente",
+      "exit_code": null,
+      "failure_kind": null
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "sample": 0,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "class SyncError(Exception):\n    pass\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    \"\"\"\n    Sincroniza el catálogo local con los cambios del proveedor.\n\n    Args:\n        client: Cliente HTTP con método get(path, params=...).\n        catalog: Catálogo anterior (vacío si es la primera vez).\n        since: Token de la última sincronización, o None si nunca se sincronizó.\n\n    Returns:\n        Tupla (catalogo_actualizado, next_since).\n    \"\"\"\n    # Si no hay token, partimos de un catálogo vacío (sincronización completa)\n    if since is None:\n        catalog = {}\n\n    current_catalog = dict(catalog)  # copia para no mutar el original\n    current_since = since\n\n    while True:\n        params = {\"limit\": 50}\n        if current_since is not None:\n            params[\"since\"] = current_since\n\n        response = client.get(\"/products/changes\", params=params)\n\n        # Token expirado: reiniciar sincronización desde cero\n        if response.status_code == 410:\n            if current_since is None:\n                raise SyncError(\"Received 410 without since token\")\n            current_catalog = {}\n            current_since = None\n            continue\n\n        # Cualquier otro error distinto de 200\n        if response.status_code != 200:\n            raise SyncError(f\"Unexpected status code: {response.status_code}\")\n\n        data = response.json()\n        changes = data.get(\"changes\", [])\n        next_since = data.get(\"next_since\")\n        has_more = data.get(\"has_more\", False)\n\n        for change in changes:\n            sku = change.get(\"sku\")\n            if not sku:\n                continue\n\n            # Producto eliminado\n            if change.get(\"deleted\"):\n                current_catalog.pop(sku, None)\n                continue\n\n            # Construir entrada con los campos presentes\n            entry = {}\n\n            if \"name\" in change:\n                entry[\"name\"] = change[\"name\"]\n\n            if \"price\" in change:\n                price = change[\"price\"]\n                if isinstance(price, dict):\n                    price_str = price.get(\"amount\", \"0\")\n                else:\n                    price_str = price\n                try:\n                    price_cents = int(round(float(price_str) * 100))\n                except (ValueError, TypeError):\n                    price_cents = 0\n                entry[\"price_cents\"] = price_cents\n\n            if \"stock\" in change:\n                stock = change[\"stock\"]\n                if stock is None:\n                    entry[\"stock\"] = None\n                else:\n                    try:\n                        entry[\"stock\"] = int(stock)\n                    except (ValueError, TypeError):\n                        entry[\"stock\"] = None\n\n            if \"version\" in change:\n                try:\n                    entry[\"version\"] = int(change[\"version\"])\n                except (ValueError, TypeError):\n                    entry[\"version\"] = 0\n\n            # Actualizar producto existente o crear uno nuevo\n            if sku in current_catalog:\n                current_catalog[sku].update(entry)\n            else:\n                entry[\"sku\"] = sku\n                current_catalog[sku] = entry\n\n        current_since = next_since\n\n        if not has_more:\n            break\n\n    return current_catalog, current_since\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "sample": 1,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "from decimal import Decimal, ROUND_HALF_UP\n\n\nclass SyncError(Exception):\n    pass\n\n\nclass _TokenExpired(Exception):\n    pass\n\n\ndef _parse_price(price):\n    if isinstance(price, dict):\n        amount = price.get(\"amount\")\n    else:\n        amount = price\n\n    try:\n        d = Decimal(str(amount))\n    except Exception as exc:\n        raise SyncError(f\"Invalid price: {price!r}\") from exc\n\n    return int((d * 100).to_integral_value(rounding=ROUND_HALF_UP))\n\n\ndef _parse_stock(stock):\n    if stock is None:\n        return None\n    try:\n        return int(stock)\n    except Exception as exc:\n        raise SyncError(f\"Invalid stock: {stock!r}\") from exc\n\n\ndef _parse_product(change):\n    return {\n        \"sku\": change[\"sku\"],\n        \"name\": change[\"name\"],\n        \"price_cents\": _parse_price(change[\"price\"]),\n        \"stock\": _parse_stock(change.get(\"stock\")),\n        \"version\": int(change[\"version\"]),\n    }\n\n\ndef _sync_once(client, catalog, since):\n    local = dict(catalog)\n    current_since = since\n\n    while True:\n        params = {\"limit\": 50}\n        if current_since is not None:\n            params[\"since\"] = current_since\n\n        resp = client.get(\"/products/changes\", params=params)\n\n        if resp.status_code == 410:\n            raise _TokenExpired()\n        if resp.status_code != 200:\n            raise SyncError(f\"Unexpected status code: {resp.status_code}\")\n\n        body = resp.json() or {}\n        changes = body.get(\"changes\") or []\n\n        for change in changes:\n            sku = change.get(\"sku\")\n            if change.get(\"deleted\"):\n                local.pop(sku, None)\n            else:\n                local[sku] = _parse_product(change)\n\n        next_since = body.get(\"next_since\")\n        has_more = body.get(\"has_more\", False)\n\n        if not has_more:\n            return local, next_since\n\n        if next_since is None:\n            raise SyncError(\"has_more is true but next_since is missing\")\n\n        current_since = next_since\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    local_catalog = dict(catalog)\n    current_since = since\n\n    while True:\n        try:\n            return _sync_once(client, local_catalog, current_since)\n        except _TokenExpired:\n            if current_since is None:\n                raise SyncError(\"Token expired during full sync\")\n            local_catalog = {}\n            current_since = None\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "sample": 2,
+      "hidden_passed": 11,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [
+        "hidden::test_un_cambio_viejo_que_llega_tarde_no_pisa_al_nuevo",
+        "hidden::test_un_cambio_viejo_no_pisa_al_catalogo_existente",
+        "hidden::test_contra_la_api_de_pruebas_completa",
+        "hidden::test_contra_la_api_de_pruebas_con_un_token_vencido"
+      ],
+      "code_found": true,
+      "error": null,
+      "code": "from decimal import Decimal, InvalidOperation\n\n\nclass SyncError(Exception):\n    pass\n\n\ndef _parse_price(price) -> int:\n    \"\"\"Convierte el precio (str o dict con 'amount') a centavos (int).\"\"\"\n    if isinstance(price, dict):\n        price = price.get(\"amount\")\n    try:\n        # Usamos Decimal para evitar errores de redondeo con floats\n        d = Decimal(str(price))\n        cents = int(d * 100)\n        return cents\n    except (InvalidOperation, ValueError, TypeError):\n        raise SyncError(f\"Precio inválido: {price!r}\")\n\n\ndef _parse_stock(stock):\n    \"\"\"Convierte el stock a int o lo deja como None.\"\"\"\n    if stock is None:\n        return None\n    if isinstance(stock, str):\n        try:\n            return int(stock)\n        except ValueError:\n            raise SyncError(f\"Stock inválido: {stock!r}\")\n    # Asumimos que es int o convertible a int\n    return int(stock)\n\n\ndef _apply_change(catalog: dict, change: dict) -> None:\n    \"\"\"Aplica un cambio individual al catálogo.\"\"\"\n    sku = change[\"sku\"]\n\n    # Si el producto fue eliminado, se quita del catálogo (si existe)\n    if change.get(\"deleted\"):\n        catalog.pop(sku, None)\n        return\n\n    # Cambio normal: se actualiza o agrega el producto\n    version = change[\"version\"]\n    name = change[\"name\"]\n    price_cents = _parse_price(change[\"price\"])\n    stock = _parse_stock(change.get(\"stock\"))\n\n    catalog[sku] = {\n        \"sku\": sku,\n        \"name\": name,\n        \"price_cents\": price_cents,\n        \"stock\": stock,\n        \"version\": version,\n    }\n\n\ndef _sync_once(client, catalog: dict, since: str | None):\n    \"\"\"\n    Realiza una sincronización desde el token 'since'.\n    Si 'since' es None, se hace una sincronización completa (catálogo inicial vacío).\n    Devuelve (nuevo_catalogo, next_since).\n    \"\"\"\n    # Si since es None, partimos de un catálogo vacío (sincronización completa)\n    if since is None:\n        working_catalog = {}\n    else:\n        # Copia superficial; no mutamos los dicts internos, solo reemplazamos/eliminamos claves\n        working_catalog = dict(catalog)\n\n    current_since = since\n\n    while True:\n        params = {\"limit\": 50}\n        if current_since is not None:\n            params[\"since\"] = current_since\n\n        resp = client.get(\"/products/changes\", params=params)\n\n        # Token vencido: reiniciar desde cero sin since\n        if resp.status_code == 410:\n            return _sync_once(client, {}, None)\n\n        if resp.status_code != 200:\n            raise SyncError(f\"Error del proveedor: status {resp.status_code}\")\n\n        body = resp.json()\n        changes = body.get(\"changes\", [])\n\n        for change in changes:\n            _apply_change(working_catalog, change)\n\n        current_since = body.get(\"next_since\")\n        has_more = body.get(\"has_more\", False)\n\n        if not has_more:\n            return working_catalog, current_since\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    \"\"\"\n    Sincroniza el catálogo con la API de cambios del proveedor.\n    Devuelve (nuevo_catalogo, next_since).\n    \"\"\"\n    return _sync_once(client, catalog, since)\n",
+      "invalid_reason": null,
+      "exit_code": 1,
+      "failure_kind": null
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "sample": 0,
+      "hidden_passed": 15,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": true,
+      "error": null,
+      "code": "from decimal import Decimal, ROUND_HALF_UP\n\n\nclass SyncError(Exception):\n    pass\n\n\nclass _TokenExpired(Exception):\n    \"\"\"El token `since` venció (HTTP 410). Hay que sincronizar desde cero.\"\"\"\n\n\nPAGE_LIMIT = 50\nCHANGES_PATH = \"/products/changes\"\n\n\ndef _parse_price_cents(raw) -> int:\n    \"\"\"Convierte el precio del proveedor a céntimos.\n\n    Acepta \"24.90\", \"4.2\", 3.1 o {\"amount\": \"9.50\", \"currency\": \"PEN\"}.\n    Usa Decimal para no perder céntimos por errores de coma flotante.\n    \"\"\"\n    if isinstance(raw, dict):\n        raw = raw.get(\"amount\")\n    if raw is None or raw == \"\":\n        raise SyncError(f\"Precio ausente en el cambio: {raw!r}\")\n    try:\n        amount = Decimal(str(raw).strip())\n    except Exception as exc:\n        raise SyncError(f\"Precio inválido: {raw!r}\") from exc\n    return int((amount * 100).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n\n\ndef _parse_stock(raw) -> int | None:\n    \"\"\"El stock puede venir como int, como string o como null (sin control de stock).\"\"\"\n    if raw is None or raw == \"\":\n        return None\n    try:\n        return int(str(raw).strip())\n    except ValueError as exc:\n        raise SyncError(f\"Stock inválido: {raw!r}\") from exc\n\n\ndef _fetch_page(client, since: str | None) -> dict:\n    params = {\"limit\": PAGE_LIMIT}\n    if since is not None:\n        params[\"since\"] = since\n    response = client.get(CHANGES_PATH, params=params)\n\n    if response.status_code == 410:\n        raise _TokenExpired()\n    if response.status_code != 200:\n        raise SyncError(\n            f\"Error al consultar cambios (status {response.status_code}) con since={since!r}\"\n        )\n    body = response.json()\n    if not isinstance(body, dict) or \"changes\" not in body or \"next_since\" not in body:\n        raise SyncError(\"Respuesta del proveedor con formato inesperado\")\n    return body\n\n\ndef _apply_change(catalog: dict[str, dict], change: dict) -> None:\n    \"\"\"Aplica un cambio sobre el catálogo, respetando la versión del producto.\"\"\"\n    sku = change.get(\"sku\")\n    if not sku:\n        raise SyncError(\"Cambio sin sku\")\n    version = int(change.get(\"version\", 0))\n\n    current = catalog.get(sku)\n    # Si ya tenemos una versión igual o más nueva, este cambio es viejo o duplicado.\n    if current is not None and current[\"version\"] >= version:\n        return\n\n    if change.get(\"deleted\"):\n        catalog.pop(sku, None)\n        return\n\n    catalog[sku] = {\n        \"sku\": sku,\n        \"name\": change.get(\"name\"),\n        \"price_cents\": _parse_price_cents(change.get(\"price\")),\n        \"stock\": _parse_stock(change.get(\"stock\")),\n        \"version\": version,\n    }\n\n\ndef _sync_from(client, base: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    catalog = {sku: dict(prod) for sku, prod in base.items()}\n    token = since\n    while True:\n        body = _fetch_page(client, token)\n        for change in body[\"changes\"]:\n            _apply_change(catalog, change)\n        token = body[\"next_since\"]\n        if not body.get(\"has_more\"):\n            return catalog, token\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    \"\"\"Sincroniza el catálogo de Yaku Distribuciones usando la API de cambios.\n\n    Devuelve (catalogo, next_since):\n      - catalogo: dict sku -> {sku, name, price_cents, stock, version}\n      - next_since: token para la próxima corrida (el de la última página)\n\n    Si el token `since` venció (410), descarta el catálogo anterior y\n    vuelve a sincronizar todo desde cero.\n    \"\"\"\n    try:\n        return _sync_from(client, catalog, since)\n    except _TokenExpired:\n        return _sync_from(client, {}, None)\n",
+      "invalid_reason": null,
+      "exit_code": 0,
+      "failure_kind": null
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "sample": 1,
+      "hidden_passed": 15,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": true,
+      "error": null,
+      "code": "from decimal import Decimal, InvalidOperation, ROUND_HALF_UP\n\n\nclass SyncError(Exception):\n    pass\n\n\nPAGE_SIZE = 50\nENDPOINT = \"/products/changes\"\nCURRENCY = \"PEN\"\n\n\ndef _price_to_cents(raw) -> int:\n    if isinstance(raw, dict):\n        currency = raw.get(\"currency\")\n        if currency is not None and currency != CURRENCY:\n            raise SyncError(f\"Moneda no soportada: {currency!r}\")\n        raw = raw.get(\"amount\")\n    if isinstance(raw, bool) or raw is None:\n        raise SyncError(f\"Precio inválido: {raw!r}\")\n    try:\n        amount = Decimal(str(raw).strip())\n    except (InvalidOperation, ValueError):\n        raise SyncError(f\"Precio inválido: {raw!r}\")\n    if not amount.is_finite() or amount < 0:\n        raise SyncError(f\"Precio inválido: {raw!r}\")\n    return int((amount * 100).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n\n\ndef _stock_to_int(raw):\n    if raw is None:\n        return None\n    if isinstance(raw, bool):\n        raise SyncError(f\"Stock inválido: {raw!r}\")\n    try:\n        return int(str(raw).strip())\n    except ValueError:\n        raise SyncError(f\"Stock inválido: {raw!r}\")\n\n\ndef _apply_change(state: dict[str, dict], change: dict) -> None:\n    sku = change.get(\"sku\")\n    version = change.get(\"version\")\n    if not sku or isinstance(version, bool) or not isinstance(version, int):\n        raise SyncError(f\"Cambio mal formado: {change!r}\")\n\n    current = state.get(sku)\n    # Un cambio con versión igual o anterior a la que ya tenemos está desactualizado.\n    if current is not None and version <= current[\"version\"]:\n        return\n\n    if change.get(\"deleted\"):\n        state.pop(sku, None)\n        return\n\n    name = change.get(\"name\")\n    if not isinstance(name, str):\n        raise SyncError(f\"Producto sin nombre: {change!r}\")\n\n    state[sku] = {\n        \"sku\": sku,\n        \"name\": name,\n        \"price_cents\": _price_to_cents(change.get(\"price\")),\n        \"stock\": _stock_to_int(change.get(\"stock\")),\n        \"version\": version,\n    }\n\n\ndef _fetch_page(client, since):\n    params = {\"limit\": PAGE_SIZE}\n    if since is not None:\n        params[\"since\"] = since\n    return client.get(ENDPOINT, params=params)\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    state = {sku: dict(prod) for sku, prod in catalog.items()}\n    token = since\n\n    while True:\n        resp = _fetch_page(client, token)\n\n        if resp.status_code == 410:\n            if token is None:\n                raise SyncError(\"El proveedor respondió 410 sin token 'since'\")\n            # El token venció: se descarta el catálogo y se sincroniza desde cero.\n            state = {}\n            token = None\n            continue\n\n        if resp.status_code != 200:\n            raise SyncError(f\"Error del proveedor: HTTP {resp.status_code}\")\n\n        body = resp.json()\n        if not isinstance(body, dict):\n            raise SyncError(\"Respuesta mal formada\")\n        changes = body.get(\"changes\")\n        next_since = body.get(\"next_since\")\n        if not isinstance(changes, list) or not isinstance(next_since, str):\n            raise SyncError(\"Respuesta mal formada\")\n\n        for change in changes:\n            if not isinstance(change, dict):\n                raise SyncError(f\"Cambio mal formado: {change!r}\")\n            _apply_change(state, change)\n\n        if body.get(\"has_more\"):\n            token = next_since\n            continue\n\n        return state, next_since\n",
+      "invalid_reason": null,
+      "exit_code": 0,
+      "failure_kind": null
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "sample": 2,
+      "hidden_passed": 15,
+      "hidden_total": 15,
+      "public_passed": 3,
+      "public_total": 3,
+      "failed_tests": [],
+      "code_found": true,
+      "error": null,
+      "code": "from decimal import Decimal, InvalidOperation, ROUND_HALF_UP\n\n\nclass SyncError(Exception):\n    pass\n\n\nCHANGES_PATH = \"/products/changes\"\nPAGE_LIMIT = 50\nCURRENCY_OK = \"PEN\"\n\n\ndef _price_to_cents(raw):\n    \"\"\"Convierte el precio del proveedor (str, número o {'amount', 'currency'}) a céntimos enteros.\"\"\"\n    currency = None\n    if isinstance(raw, dict):\n        currency = raw.get(\"currency\")\n        raw = raw.get(\"amount\")\n    if currency is not None and currency != CURRENCY_OK:\n        raise SyncError(f\"Moneda no soportada: {currency!r}\")\n    try:\n        amount = Decimal(str(raw).strip())\n    except (InvalidOperation, ValueError):\n        raise SyncError(f\"Precio inválido: {raw!r}\")\n    if not amount.is_finite():\n        raise SyncError(f\"Precio inválido: {raw!r}\")\n    # Decimal evita errores de coma flotante (p. ej. 4.2 * 100).\n    return int((amount * 100).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n\n\ndef _stock_to_int(raw):\n    \"\"\"El stock puede venir como int, str numérico o null (None = el proveedor no lo controla).\"\"\"\n    if raw is None:\n        return None\n    if isinstance(raw, str):\n        raw = raw.strip()\n        if raw == \"\":\n            return None\n    try:\n        return int(raw)\n    except (TypeError, ValueError):\n        raise SyncError(f\"Stock inválido: {raw!r}\")\n\n\ndef _apply_change(catalog: dict[str, dict], change: dict) -> None:\n    sku = change[\"sku\"]\n    version = int(change[\"version\"])\n    existing = catalog.get(sku)\n\n    # Un cambio con versión no mayor que la guardada es duplicado o está desactualizado.\n    if existing is not None and version <= existing[\"version\"]:\n        return\n\n    if change.get(\"deleted\"):\n        catalog.pop(sku, None)\n        return\n\n    catalog[sku] = {\n        \"sku\": sku,\n        \"name\": change[\"name\"],\n        \"price_cents\": _price_to_cents(change[\"price\"]),\n        \"stock\": _stock_to_int(change.get(\"stock\")),\n        \"version\": version,\n    }\n\n\ndef _get_page(client, since):\n    \"\"\"Devuelve el cuerpo de la página, o None si el token venció (410).\"\"\"\n    params = {\"limit\": PAGE_LIMIT}\n    if since is not None:\n        params[\"since\"] = since\n    response = client.get(CHANGES_PATH, params=params)\n    if response.status_code == 410:\n        return None\n    if response.status_code != 200:\n        raise SyncError(f\"Error de la API de cambios: status {response.status_code}\")\n    return response.json()\n\n\ndef _run(client, base_catalog: dict[str, dict], since):\n    \"\"\"\n    Recorre todas las páginas desde `since`.\n    Devuelve (catalogo, next_since) o None si el token venció a mitad de camino.\n    \"\"\"\n    current = {sku: dict(p) for sku, p in base_catalog.items()}\n    token = since\n    while True:\n        data = _get_page(client, token)\n        if data is None:\n            if token is None:\n                raise SyncError(\"La API devolvió 410 sin usar token 'since'\")\n            return None\n        for change in data.get(\"changes\", []):\n            _apply_change(current, change)\n        token = data[\"next_since\"]\n        if not data.get(\"has_more\"):\n            return current, token\n\n\ndef sync_catalog(client, catalog: dict[str, dict], since: str | None) -> tuple[dict[str, dict], str]:\n    result = _run(client, catalog, since)\n    if result is None:\n        # El token venció (410): el catálogo anterior ya no es confiable; sincronizar desde cero.\n        result = _run(client, {}, None)\n    return result\n",
+      "invalid_reason": null,
+      "exit_code": 0,
+      "failure_kind": null
+    }
+  ]
+}

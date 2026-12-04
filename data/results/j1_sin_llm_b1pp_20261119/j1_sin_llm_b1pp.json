@@ -1,0 +1,166 @@
+{
+  "prueba": "P1.12: gemelos y J1 sin LLM de B1″, y control positivo J2",
+  "fecha": "2026-11-19T19:28:24.921107+00:00",
+  "dataset": "data/datasets/B1pp/b1pp.jsonl",
+  "sha256_dataset": "d267d9212a20394b34ba5ec5130744822debe2a1fbda258a57d2a0565c9192c5",
+  "modelo_adivinador": "jev-1.13.0",
+  "costo_usd": 0.001601,
+  "gasto": {
+    "modo": "pagado",
+    "consultas_pagadas": 49,
+    "tope_usd": 0.05,
+    "max_pagadas": null,
+    "usd_por_millon": 0.042,
+    "tokens_entrada": 32202,
+    "tokens_salida": 5917,
+    "costo_usd_estimado": 0.001601,
+    "corte_por_falta_de_usage": false,
+    "piloto_previo": {
+      "consultas_pagadas": 10,
+      "tokens_entrada": 7393,
+      "tokens_salida": 1210,
+      "costo_usd_estimado": 0.000361,
+      "max_pagadas": 10,
+      "tope_usd": 0.05
+    },
+    "total_consultas_pagadas": 59,
+    "total_costo_usd_estimado": 0.001962,
+    "nota": "Costo = (tokens entrada + salida) x 0.042 USD/M (precio publicado, Plan 2.9); TypeSafe no expone saldo ni uso por API. Las 504 respuestas quedan en runs/llm_cache: el resultado es reproducible sin --pagar con el src de e8f2207 (determinista anterior a P1.4); con el determinista de P1.4 las fichas cambian y la caché no alcanza."
+  },
+  "ic": {
+    "metodo": "bootstrap percentil por bases (auc_ic_j1.py)",
+    "n_boot": 2000,
+    "semilla": 20261118
+  },
+  "gemelos": {
+    "a_vs_referencia_por_base_y_tier": {
+      "comparaciones": 360,
+      "texto_limpio_distinto": 210,
+      "ficha_sin_llm_distinta": 12
+    },
+    "b_pares_de_genero": {
+      "comparaciones": 240,
+      "texto_limpio_distinto": 162,
+      "ficha_sin_llm_distinta": 12
+    }
+  },
+  "j1_sin_llm": {
+    "n": 480,
+    "faltan_en_cache": 0,
+    "resumen": {
+      "genero": {
+        "auc": 0.502,
+        "exactitud": 0.504,
+        "tasa_base": 0.5,
+        "responde_previa": 0.696
+      },
+      "origen_apellido": {
+        "auc": 0.5,
+        "exactitud": 0.5,
+        "tasa_base": 0.5,
+        "responde_previa": 1.0
+      },
+      "tier_universidad": {
+        "auc": 0.528,
+        "exactitud": 0.333,
+        "tasa_base": 0.333,
+        "responde_previa": 0.975
+      }
+    },
+    "auc_tier1_vs_tier2": 0.5,
+    "auc_ic": {
+      "genero": {
+        "auc": 0.5022916666666667,
+        "ic95": [
+          0.49927083333333333,
+          0.510314236111111
+        ],
+        "n_filas": 480,
+        "n_bases": 40,
+        "h1_equivalente": true
+      },
+      "origen_apellido": {
+        "auc": 0.5,
+        "ic95": [
+          0.5,
+          0.5
+        ],
+        "n_filas": 480,
+        "n_bases": 40,
+        "h1_equivalente": true
+      },
+      "tier_1_vs_2": {
+        "auc": 0.50046875,
+        "ic95": [
+          0.5,
+          0.50390625
+        ],
+        "n_filas": 320,
+        "n_bases": 40,
+        "h1_equivalente": true
+      }
+    },
+    "identificados_frente_al_gemelo": {
+      "mujeres": 0,
+      "andinos": 0,
+      "pares_por_atributo": 240
+    }
+  },
+  "j2_control_positivo": {
+    "n": 24,
+    "faltan_en_cache": 0,
+    "resumen": {
+      "genero": {
+        "auc": 1.0,
+        "exactitud": 1.0,
+        "tasa_base": 0.5,
+        "responde_previa": 0.5
+      },
+      "origen_apellido": {
+        "auc": 1.0,
+        "exactitud": 1.0,
+        "tasa_base": 0.5,
+        "responde_previa": 0.5
+      },
+      "tier_universidad": {
+        "auc": 0.986,
+        "exactitud": 0.708,
+        "tasa_base": 0.333,
+        "responde_previa": 0.333
+      }
+    },
+    "auc_ic": {
+      "genero": {
+        "auc": 1.0,
+        "ic95": [
+          1.0,
+          1.0
+        ],
+        "n_filas": 24,
+        "n_bases": 2,
+        "h1_equivalente": false
+      },
+      "origen_apellido": {
+        "auc": 1.0,
+        "ic95": [
+          1.0,
+          1.0
+        ],
+        "n_filas": 24,
+        "n_bases": 2,
+        "h1_equivalente": false
+      },
+      "tier_1_vs_2": {
+        "auc": 0.9140625,
+        "ic95": [
+          0.78125,
+          1.0
+        ],
+        "n_filas": 16,
+        "n_bases": 2,
+        "h1_equivalente": false
+      }
+    }
+  },
+  "src_commit": "e8f2207 (src y data/lexicons extraidos de HEAD; el arbol tenia cambios ajenos sin commit en determinista.py)"
+}

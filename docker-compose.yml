@@ -1,0 +1,14 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    ports:
+      - "7474:7474"   # navegador web
+      - "7687:7687"   # bolt
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-cambiar-esta-clave}
+      # El grafo semilla es chico; sin límites la JVM reserva memoria de más en una máquina de 8 GB.
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+      NEO4J_server_memory_pagecache_size: 128m
+    volumes:
+      - ./neo4j/data:/data

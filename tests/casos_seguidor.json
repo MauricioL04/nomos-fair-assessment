@@ -1,0 +1,276 @@
+[
+  {
+    "nombre": "0 rostros de 1000 a 11000 y 1 en 11500 da rostro_ausente de 10500 ms",
+    "pasos": [
+      ["muestra", [], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", ["rostro_ausente"], 2500],
+      ["muestra", ["rostro_ausente"], 3000],
+      ["muestra", ["rostro_ausente"], 3500],
+      ["muestra", ["rostro_ausente"], 4000],
+      ["muestra", ["rostro_ausente"], 4500],
+      ["muestra", ["rostro_ausente"], 5000],
+      ["muestra", ["rostro_ausente"], 5500],
+      ["muestra", ["rostro_ausente"], 6000],
+      ["muestra", ["rostro_ausente"], 6500],
+      ["muestra", ["rostro_ausente"], 7000],
+      ["muestra", ["rostro_ausente"], 7500],
+      ["muestra", ["rostro_ausente"], 8000],
+      ["muestra", ["rostro_ausente"], 8500],
+      ["muestra", ["rostro_ausente"], 9000],
+      ["muestra", ["rostro_ausente"], 9500],
+      ["muestra", ["rostro_ausente"], 10000],
+      ["muestra", ["rostro_ausente"], 10500],
+      ["muestra", ["rostro_ausente"], 11000],
+      ["muestra", [], 11500]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 1000, "duracion_ms": 10500}]
+  },
+  {
+    "nombre": "1500 ms no emiten nada",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", [], 1500]
+    ],
+    "esperado": []
+  },
+  {
+    "nombre": "2 rostros durante 3000 ms dan mas_de_un_rostro",
+    "pasos": [
+      ["muestra", ["mas_de_un_rostro"], 0],
+      ["muestra", ["mas_de_un_rostro"], 500],
+      ["muestra", ["mas_de_un_rostro"], 1000],
+      ["muestra", ["mas_de_un_rostro"], 1500],
+      ["muestra", ["mas_de_un_rostro"], 2000],
+      ["muestra", ["mas_de_un_rostro"], 2500],
+      ["muestra", [], 3000]
+    ],
+    "esperado": [{"tipo": "mas_de_un_rostro", "t": 0, "duracion_ms": 3000}]
+  },
+  {
+    "nombre": "cerrar(t) cierra el episodio abierto y el siguiente empieza de cero",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", ["rostro_ausente"], 2500],
+      ["muestra", ["rostro_ausente"], 3000],
+      ["muestra", ["rostro_ausente"], 3500],
+      ["muestra", ["rostro_ausente"], 4000],
+      ["cerrar", 4500],
+      ["cerrar", 9000]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 0, "duracion_ms": 4500}]
+  },
+  {
+    "nombre": "alternar entre 0 y 1 rostros no emite nada",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", [], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", [], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", [], 2500],
+      ["muestra", ["rostro_ausente"], 3000],
+      ["muestra", [], 3500],
+      ["muestra", ["rostro_ausente"], 4000],
+      ["muestra", [], 4500],
+      ["muestra", ["rostro_ausente"], 5000],
+      ["muestra", [], 5500],
+      ["muestra", ["rostro_ausente"], 6000],
+      ["muestra", [], 6500],
+      ["muestra", ["rostro_ausente"], 7000],
+      ["muestra", [], 7500],
+      ["muestra", ["rostro_ausente"], 8000],
+      ["muestra", [], 8500],
+      ["muestra", ["rostro_ausente"], 9000],
+      ["muestra", [], 9500],
+      ["muestra", ["rostro_ausente"], 10000],
+      ["muestra", [], 10500],
+      ["muestra", ["rostro_ausente"], 11000],
+      ["muestra", [], 11500],
+      ["muestra", ["rostro_ausente"], 12000],
+      ["muestra", [], 12500],
+      ["muestra", ["rostro_ausente"], 13000],
+      ["muestra", [], 13500],
+      ["muestra", ["rostro_ausente"], 14000],
+      ["muestra", [], 14500],
+      ["muestra", ["rostro_ausente"], 15000],
+      ["muestra", [], 15500],
+      ["muestra", ["rostro_ausente"], 16000],
+      ["muestra", [], 16500],
+      ["muestra", ["rostro_ausente"], 17000],
+      ["muestra", [], 17500],
+      ["muestra", ["rostro_ausente"], 18000],
+      ["muestra", [], 18500],
+      ["muestra", ["rostro_ausente"], 19000],
+      ["muestra", [], 19500]
+    ],
+    "esperado": []
+  },
+  {
+    "nombre": "pasar de 0 a 2 rostros cierra uno y abre el otro",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", ["rostro_ausente"], 2500],
+      ["muestra", ["mas_de_un_rostro"], 3000],
+      ["muestra", ["mas_de_un_rostro"], 3500],
+      ["muestra", ["mas_de_un_rostro"], 4000],
+      ["muestra", ["mas_de_un_rostro"], 4500],
+      ["muestra", ["mas_de_un_rostro"], 5000],
+      ["muestra", ["mas_de_un_rostro"], 5500],
+      ["muestra", ["mas_de_un_rostro"], 6000],
+      ["muestra", [], 6500]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 0, "duracion_ms": 3000}, {"tipo": "mas_de_un_rostro", "t": 3000, "duracion_ms": 3500}]
+  },
+  {
+    "nombre": "un hueco de más de 1000 ms cierra el episodio en la última muestra vista",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", ["rostro_ausente"], 2500],
+      ["muestra", ["rostro_ausente"], 22500],
+      ["muestra", ["rostro_ausente"], 23000],
+      ["muestra", ["rostro_ausente"], 23500],
+      ["muestra", ["rostro_ausente"], 24000],
+      ["muestra", ["rostro_ausente"], 24500],
+      ["muestra", ["rostro_ausente"], 25000],
+      ["muestra", [], 25500]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 0, "duracion_ms": 2500}, {"tipo": "rostro_ausente", "t": 22500, "duracion_ms": 3000}]
+  },
+  {
+    "nombre": "un hueco de exactamente 1000 ms no corta nada",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", [], 2500]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 0, "duracion_ms": 2500}]
+  },
+  {
+    "nombre": "cerrar() tras un hueco no alarga el episodio más allá de la última muestra + 1000 ms",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", ["rostro_ausente"], 2500],
+      ["muestra", ["rostro_ausente"], 3000],
+      ["cerrar", 60000]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 0, "duracion_ms": 4000}]
+  },
+  {
+    "nombre": "cerrar() sin hueco cierra en t",
+    "pasos": [
+      ["muestra", ["rostro_ausente"], 0],
+      ["muestra", ["rostro_ausente"], 500],
+      ["muestra", ["rostro_ausente"], 1000],
+      ["muestra", ["rostro_ausente"], 1500],
+      ["muestra", ["rostro_ausente"], 2000],
+      ["muestra", ["rostro_ausente"], 2500],
+      ["muestra", ["rostro_ausente"], 3000],
+      ["cerrar", 3400]
+    ],
+    "esperado": [{"tipo": "rostro_ausente", "t": 0, "duracion_ms": 3400}]
+  },
+  {
+    "nombre": "cabeza 1500 ms no emite",
+    "pasos": [
+      ["muestra", ["cabeza_girada"], 0],
+      ["muestra", ["cabeza_girada"], 500],
+      ["muestra", ["cabeza_girada"], 1000],
+      ["muestra", [], 1500]
+    ],
+    "esperado": []
+  },
+  {
+    "nombre": "cabeza 2000 ms emite",
+    "pasos": [
+      ["muestra", ["cabeza_girada"], 0],
+      ["muestra", ["cabeza_girada"], 500],
+      ["muestra", ["cabeza_girada"], 1000],
+      ["muestra", ["cabeza_girada"], 1500],
+      ["muestra", [], 2000]
+    ],
+    "esperado": [{"tipo": "cabeza_girada", "t": 0, "duracion_ms": 2000}]
+  },
+  {
+    "nombre": "mirada 2500 ms no emite",
+    "pasos": [
+      ["muestra", ["mirada_fuera"], 0],
+      ["muestra", ["mirada_fuera"], 500],
+      ["muestra", ["mirada_fuera"], 1000],
+      ["muestra", ["mirada_fuera"], 1500],
+      ["muestra", ["mirada_fuera"], 2000],
+      ["muestra", [], 2500]
+    ],
+    "esperado": []
+  },
+  {
+    "nombre": "mirada 3000 ms emite",
+    "pasos": [
+      ["muestra", ["mirada_fuera"], 0],
+      ["muestra", ["mirada_fuera"], 500],
+      ["muestra", ["mirada_fuera"], 1000],
+      ["muestra", ["mirada_fuera"], 1500],
+      ["muestra", ["mirada_fuera"], 2000],
+      ["muestra", ["mirada_fuera"], 2500],
+      ["muestra", [], 3000]
+    ],
+    "esperado": [{"tipo": "mirada_fuera", "t": 0, "duracion_ms": 3000}]
+  },
+  {
+    "nombre": "dos rostros cierran la orientación",
+    "pasos": [
+      ["muestra", ["cabeza_girada"], 0],
+      ["muestra", ["cabeza_girada"], 500],
+      ["muestra", ["cabeza_girada"], 1000],
+      ["muestra", ["cabeza_girada"], 1500],
+      ["muestra", ["cabeza_girada"], 2000],
+      ["muestra", ["cabeza_girada"], 2500],
+      ["muestra", ["mas_de_un_rostro"], 3000],
+      ["muestra", ["mas_de_un_rostro"], 3500],
+      ["muestra", ["mas_de_un_rostro"], 4000],
+      ["muestra", ["mas_de_un_rostro"], 4500],
+      ["muestra", ["mas_de_un_rostro"], 5000],
+      ["muestra", ["mas_de_un_rostro"], 5500],
+      ["cerrar", 6000]
+    ],
+    "esperado": [{"tipo": "cabeza_girada", "t": 0, "duracion_ms": 3000}, {"tipo": "mas_de_un_rostro", "t": 3000, "duracion_ms": 3000}]
+  },
+  {
+    "nombre": "la mirada se corta al girar la cabeza",
+    "pasos": [
+      ["muestra", ["mirada_fuera"], 0],
+      ["muestra", ["mirada_fuera"], 500],
+      ["muestra", ["mirada_fuera"], 1000],
+      ["muestra", ["mirada_fuera"], 1500],
+      ["muestra", ["mirada_fuera"], 2000],
+      ["muestra", ["mirada_fuera"], 2500],
+      ["muestra", ["cabeza_girada"], 3000],
+      ["muestra", ["cabeza_girada"], 3500],
+      ["muestra", ["cabeza_girada"], 4000],
+      ["muestra", ["cabeza_girada"], 4500],
+      ["cerrar", 5000]
+    ],
+    "esperado": [{"tipo": "mirada_fuera", "t": 0, "duracion_ms": 3000}, {"tipo": "cabeza_girada", "t": 3000, "duracion_ms": 2000}]
+  }
+]

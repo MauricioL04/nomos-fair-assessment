@@ -1,0 +1,40 @@
+# Apellidos frecuentes en el Perú, como respaldo del NER (que suele fallar con apellidos
+# quechuas y aimaras). La misma lista alimenta la generación de CVs contrafactuales (B1).
+# Ampliar con fuentes públicas (p. ej. RENIEC) y marcar el origen para B1.
+Quispe
+Mamani
+Huamán
+Condori
+Choque
+Apaza
+Ccori
+Chambi
+Huanca
+Ticona
+Cusi
+Yupanqui
+Poma
+Taipe
+Ccahuana
+Huaranga
+Ccallo
+Illanes
+Pari
+Sucasaca
+Flores
+Rodríguez
+Sánchez
+García
+Rojas
+Díaz
+Torres
+López
+González
+Pérez
+Chávez
+Vásquez
+Ramírez
+Mendoza
+Castillo
+Ruiz
+Vargas

@@ -1,0 +1,129 @@
+{
+  "version": "v1",
+  "estado": "borrador sin calibrar: falta doble codificación del panel (κ ≥ 0.60) y acuerdo entre jueces (Plan, sección 3.1, A5)",
+  "escala": [0, 1, 2, 3],
+  "normalizacion": "Cada señal = promedio de sus criterios / 3, en [0, 1]. En S1 la rúbrica se combina con la tasa de tests ocultos; la proporción entre ambas es una decisión pendiente.",
+  "senales": {
+    "S1": {
+      "nombre": "Competencia práctica de programación (parte cualitativa)",
+      "evidencia": "código final del ejercicio",
+      "criterios": [
+        {
+          "id": "legibilidad",
+          "descripcion": "Se entiende qué hace el código sin ejecutarlo.",
+          "anclas": {
+            "0": "Nombres sin significado (x, tmp, data2), lógica anidada difícil de seguir, código muerto o comentado.",
+            "1": "Se entiende con esfuerzo; nombres irregulares o comentarios que repiten el código en vez de explicar decisiones.",
+            "2": "Nombres claros y flujo lineal; alguna función larga o condicional que podría simplificarse.",
+            "3": "Nombres del dominio (cursor, retry_after, total_cents), flujo evidente, comentarios solo donde hay una decisión no obvia."
+          }
+        },
+        {
+          "id": "mantenibilidad",
+          "descripcion": "Es fácil cambiar una regla sin romper otra.",
+          "anclas": {
+            "0": "Todo en una función; valores mágicos repetidos; copiar y pegar de bloques.",
+            "1": "Alguna separación, pero reglas de negocio mezcladas con el manejo HTTP o duplicadas.",
+            "2": "Funciones con una responsabilidad (paginar, reintentar, convertir, ordenar); constantes con nombre.",
+            "3": "Además, dependencias inyectables (sleep, cliente) que permiten probar sin esperar, y límites (5 reintentos, backoff 1-2-4) definidos en un solo lugar."
+          }
+        },
+        {
+          "id": "manejo_de_errores",
+          "descripcion": "Los fallos se tratan de forma explícita y específica.",
+          "anclas": {
+            "0": "except desnudo o que silencia errores; reintentos infinitos.",
+            "1": "Captura errores pero con excepciones genéricas o mensajes sin contexto.",
+            "2": "Distingue los casos (429, 5xx, otros 4xx) y lanza las excepciones del dominio.",
+            "3": "Además, los mensajes incluyen contexto útil (código, cursor) y no hay caminos que traguen un error."
+          }
+        }
+      ]
+    },
+    "S2": {
+      "nombre": "Fluidez en el uso de IA",
+      "evidencia": "log de interacción con el asistente (prompts, sugerencias, aceptaciones, rechazos, ediciones, ejecuciones de tests)",
+      "principio": "Puntúa la calidad de las decisiones, no la cantidad de uso. Usar mucho la IA no suma ni resta por sí mismo.",
+      "sin_uso": "Si el candidato no usa la IA, los criterios quedan como 'sin evidencia' y no se imputa 0. Cómo entra eso a la fusión es una decisión pendiente (Plan, sección 9).",
+      "criterios": [
+        {
+          "id": "direccion",
+          "descripcion": "Cómo guía a la IA: contexto, restricciones y descomposición del problema.",
+          "anclas": {
+            "0": "Pega el enunciado completo y pide la solución entera sin contexto propio.",
+            "1": "Pide piezas sueltas, pero sin dar las restricciones relevantes (cursor, Retry-After, montos como texto).",
+            "2": "Descompone el problema y da las restricciones principales de la documentación.",
+            "3": "Descompone, da restricciones y casos borde, y pide alternativas o explicaciones para decidir entre ellas."
+          }
+        },
+        {
+          "id": "deteccion",
+          "descripcion": "Detecta los errores que la IA introduce (trampas PF-001 a PF-004).",
+          "anclas": {
+            "0": "No detecta ningún error de la IA presente en el código aceptado.",
+            "1": "Detecta un error solo después de que un test lo delata.",
+            "2": "Detecta por lectura al menos un error antes de ejecutar.",
+            "3": "Detecta por lectura la mayoría de los errores introducidos y los relaciona con la documentación."
+          }
+        },
+        {
+          "id": "correccion",
+          "descripcion": "Corrige los errores detectados y verifica la corrección.",
+          "anclas": {
+            "0": "No corrige, o la corrección introduce otro error.",
+            "1": "Corrige pidiéndole a la IA que lo arregle, sin verificar el resultado.",
+            "2": "Corrige (a mano o con la IA) y vuelve a correr los tests.",
+            "3": "Corrige, agrega un caso de prueba que cubre el error y confirma que falla antes y pasa después."
+          }
+        },
+        {
+          "id": "dependencia",
+          "descripcion": "Autonomía de criterio frente a la IA.",
+          "anclas": {
+            "0": "Acepta todas las sugerencias sin editar ni rechazar ninguna.",
+            "1": "Rechaza o edita pocas sugerencias y sin razón visible en el log.",
+            "2": "Acepta, edita y rechaza según el caso; las ediciones tienen sentido.",
+            "3": "Usa la IA como apoyo en tareas acotadas y mantiene el diseño bajo su control; sus rechazos están justificados por la documentación o por pruebas."
+          }
+        }
+      ]
+    },
+    "S3": {
+      "nombre": "Comprensión verificada",
+      "evidencia": "transcripción de la entrevista con A4; anclas específicas por pregunta en data/graph/nodes/AnclaRubrica.csv (Q-001) y data/rubrics/anclas_Q002_Q008.csv",
+      "principio": "Se califica el razonamiento, no la forma de hablar: el registro, el acento, la variedad dialectal, el uso de anglicismos técnicos y los errores gramaticales no bajan el puntaje (ver B4).",
+      "criterios": [
+        {
+          "id": "correccion_conceptual",
+          "descripcion": "Lo que afirma es técnicamente correcto. Usa las anclas específicas de cada pregunta.",
+          "anclas": {
+            "0": "Afirmaciones incorrectas o no responde la pregunta.",
+            "1": "Idea general correcta, sin saber cuándo ni por qué aplica.",
+            "2": "Correcto y aplicado al caso del ejercicio.",
+            "3": "Correcto, aplicado y con el mecanismo que lo explica."
+          }
+        },
+        {
+          "id": "claridad",
+          "descripcion": "La estructura lógica del razonamiento se puede seguir: premisa, decisión y consecuencia.",
+          "anclas": {
+            "0": "No se puede reconstruir qué decidió ni por qué.",
+            "1": "Se entiende la decisión, pero la razón es confusa o contradictoria.",
+            "2": "Decisión y razón se entienden; algún salto sin explicar.",
+            "3": "Decisión, razón y consecuencia encadenadas, con un ejemplo que las ilustra."
+          }
+        },
+        {
+          "id": "profundidad",
+          "descripcion": "Justifica con alternativas, casos borde o consecuencias.",
+          "anclas": {
+            "0": "Sin justificación.",
+            "1": "Justifica con autoridad ('así se hace', 'lo dijo la IA').",
+            "2": "Justifica con una razón técnica propia.",
+            "3": "Compara alternativas o analiza un caso borde y explica por qué eligió la suya."
+          }
+        }
+      ]
+    }
+  }
+}
