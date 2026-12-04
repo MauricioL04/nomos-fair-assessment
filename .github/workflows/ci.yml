@@ -21,7 +21,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - run: pip install -e ".[dev,analysis]"
+      - run: pip install -e ".[dev,analysis,nlp]"
+      - run: python -m spacy download es_core_news_lg
       - run: ruff check .
-      # Docker-backed tests need the sandbox image; NER tests skip without the nlp extra.
+      # Docker-backed tests need the sandbox image and are left out.
       - run: pytest -m "not docker_real"

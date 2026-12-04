@@ -7,12 +7,13 @@ Code, comments and the interface are in Spanish. Issues and pull requests are we
 Python 3.12 is required. Docker is only needed for the sandbox and Neo4j.
 
 ```bash
-pip install -e ".[dev,analysis]"
+pip install -e ".[dev,analysis,nlp]"
+python -m spacy download es_core_news_lg
 ruff check .
 pytest -m "not docker_real"
 ```
 
-Tests that need the local NER model are skipped unless you also install the `nlp` extra and `es_core_news_lg` (see the [README](README.md#quick-start)).
+Some regression tests require the local NER model, so install it before running the suite.
 
 ## Before editing
 
